@@ -1,0 +1,166 @@
+{
+  "fingerprint": "93d9532b9bce1f8c",
+  "training_config": {
+    "n_folds": 5,
+    "fold_seed": 2027,
+    "support_seed": 2028,
+    "budgets": [
+      10,
+      20,
+      40
+    ],
+    "min_query_pos": 1,
+    "min_query_neg": 1
+  },
+  "logs": {
+    "B20": {
+      "budget": 20,
+      "background_users": 324,
+      "eligible_users": 130,
+      "excluded_users": 194,
+      "rows": 12517,
+      "query_positive_rows": 9284,
+      "query_negative_rows": 3233,
+      "rows_on_movies_without_oof_rating": 0.1134,
+      "rows_per_fold": {
+        "0": 1746,
+        "1": 4577,
+        "2": 1559,
+        "3": 2890,
+        "4": 1745
+      },
+      "users_per_fold": {
+        "0": 20,
+        "1": 28,
+        "2": 23,
+        "3": 32,
+        "4": 27
+      }
+    }
+  },
+  "entries": {
+    "hybrid|full8|B20|ridge=0|nonneg=False": {
+      "kind": "hybrid",
+      "distance": "full8",
+      "budget": 20,
+      "coef": [
+        -0.04611410335976219,
+        0.2824436566216049,
+        3.8093480433078373
+      ],
+      "ridge": 0.0,
+      "nonneg": false,
+      "meta": {
+        "n_rows": 12517,
+        "n_users": 130,
+        "weights": "user_balanced N/(U n_u)",
+        "total_weight": 12517.0,
+        "weighted_train_rmse": 1.182344832261025
+      }
+    },
+    "learned_quadratic|full8|B20|ridge=0|nonneg=False": {
+      "kind": "learned_quadratic",
+      "distance": "full8",
+      "budget": 20,
+      "coef": [
+        0.3105597981797073,
+        0.0007968659644496137,
+        0.9481971672900724,
+        0.3172881401862735,
+        0.256378542726445,
+        0.05346025123370687,
+        0.041387853778403004,
+        0.03611086261281767,
+        0.2771517104142702,
+        4.1851935452674365
+      ],
+      "ridge": 0.0,
+      "nonneg": false,
+      "meta": {
+        "n_rows": 12517,
+        "n_users": 130,
+        "weights": "user_balanced N/(U n_u)",
+        "total_weight": 12517.0,
+        "weighted_train_rmse": 1.1664639292689343
+      }
+    },
+    "learned_quadratic|full8|B20|ridge=10|nonneg=False": {
+      "kind": "learned_quadratic",
+      "distance": "full8",
+      "budget": 20,
+      "coef": [
+        0.30663972567768744,
+        0.0038896578029071417,
+        0.9263653444966634,
+        0.3108551731008851,
+        0.25055697857097026,
+        0.05347890612442191,
+        0.04132702485232635,
+        0.03623798800554089,
+        0.27723593914788164,
+        4.176516303651725
+      ],
+      "ridge": 10.0,
+      "nonneg": false,
+      "meta": {
+        "n_rows": 12517,
+        "n_users": 130,
+        "weights": "user_balanced N/(U n_u)",
+        "total_weight": 12517.0,
+        "weighted_train_rmse": 1.1664724378360423
+      }
+    },
+    "learned_quadratic|full8|B20|ridge=100|nonneg=False": {
+      "kind": "learned_quadratic",
+      "distance": "full8",
+      "budget": 20,
+      "coef": [
+        0.2742602834131252,
+        0.02386412211855327,
+        0.7683331320572557,
+        0.2629437152298861,
+        0.20805625079729856,
+        0.0535904763587638,
+        0.040862442502225434,
+        0.03724243063377383,
+        0.2775854731614936,
+        4.1121697951006775
+      ],
+      "ridge": 100.0,
+      "nonneg": false,
+      "meta": {
+        "n_rows": 12517,
+        "n_users": 130,
+        "weights": "user_balanced N/(U n_u)",
+        "total_weight": 12517.0,
+        "weighted_train_rmse": 1.167052097263117
+      }
+    },
+    "learned_quadratic|full8|B20|ridge=1000|nonneg=False": {
+      "kind": "learned_quadratic",
+      "distance": "full8",
+      "budget": 20,
+      "coef": [
+        0.1283533777695127,
+        0.04234654582677689,
+        0.28936955779823015,
+        0.10521781282590202,
+        0.07699987115564307,
+        0.05308664708838522,
+        0.03894122862038488,
+        0.04225874954443224,
+        0.26988913238737694,
+        3.9023524743297804
+      ],
+      "ridge": 1000.0,
+      "nonneg": false,
+      "meta": {
+        "n_rows": 12517,
+        "n_users": 130,
+        "weights": "user_balanced N/(U n_u)",
+        "total_weight": 12517.0,
+        "weighted_train_rmse": 1.1750012591145496
+      }
+    }
+  }
+}

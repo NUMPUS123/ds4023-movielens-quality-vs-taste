@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/Users/pengruichen/Desktop/STUDY/ML project/ds4023_no_pca/diagnostic_larger_dataset_ml1m_2026-12-03/part_b_project_method_ml1m.py", line 165, in <module>
+    main()
+    ~~~~^^
+  File "/Users/pengruichen/Desktop/STUDY/ML project/ds4023_no_pca/diagnostic_larger_dataset_ml1m_2026-12-03/part_b_project_method_ml1m.py", line 145, in main
+    "recvae_empty_histories": int(cov.empty.sum()),
+                                  ^^^^^^^^^^^^^
+AttributeError: 'bool' object has no attribute 'sum'

@@ -1,0 +1,27 @@
+{
+  "rows": 13560,
+  "keys_unique": true,
+  "all_finite": true,
+  "user_seed_sets": 201,
+  "user_seed_sets_match_saved": true,
+  "candidate_counts_match_saved": true,
+  "candidate_ids_equal_original_split": true,
+  "test_counts_match_original_e1": true,
+  "auc_rows_compared_user_seed": 603,
+  "auc_max_abs_diff_user_seed": 0.0,
+  "auc_exactly_equal_user_seed": true,
+  "auc_max_abs_diff_user_level": 0.0,
+  "mean_auc": {
+    "Original LQ λ=100 (frozen)": 0.7145802688566542,
+    "Pure collaborative (ItemKNN cf)": 0.6557531770382712,
+    "Blend α=0.5": 0.72108317258195
+  },
+  "mean_auc_saved": {
+    "Original LQ λ=100 (frozen)": 0.7145802688566542,
+    "Pure collaborative (ItemKNN cf)": 0.6557531770382713,
+    "Blend α=0.5": 0.7210831725819501
+  },
+  "mean_auc_max_abs_diff": 1.1102230246251565e-16,
+  "tolerance": 1e-12,
+  "ALL_CHECKS_PASS": true
+}

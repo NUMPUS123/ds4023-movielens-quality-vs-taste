@@ -1,0 +1,1609 @@
+seed,userId,role,budget,label,auc,n_test_pos,n_test_neg
+0,4,validation,20,Quality (mean_rating),0.5259026687598116,26,49
+0,4,validation,20,Original LQ λ=100 (frozen),0.5894819466248038,26,49
+0,4,validation,20,Pure collaborative (ItemKNN cf),0.49607535321821034,26,49
+0,4,validation,20,Blend α=0,0.5894819466248038,26,49
+0,4,validation,20,Blend α=0.1,0.5729984301412873,26,49
+0,4,validation,20,Blend α=0.25,0.5612244897959183,26,49
+0,4,validation,20,Blend α=0.5,0.5510204081632653,26,49
+0,4,validation,20,Blend α=1,0.5463108320251178,26,49
+0,11,validation,20,Quality (mean_rating),0.825,8,5
+0,11,validation,20,Original LQ λ=100 (frozen),0.775,8,5
+0,11,validation,20,Pure collaborative (ItemKNN cf),0.8,8,5
+0,11,validation,20,Blend α=0,0.775,8,5
+0,11,validation,20,Blend α=0.1,0.775,8,5
+0,11,validation,20,Blend α=0.25,0.775,8,5
+0,11,validation,20,Blend α=0.5,0.775,8,5
+0,11,validation,20,Blend α=1,0.8,8,5
+0,20,validation,20,Quality (mean_rating),0.767578125,24,32
+0,20,validation,20,Original LQ λ=100 (frozen),0.7473958333333334,24,32
+0,20,validation,20,Pure collaborative (ItemKNN cf),0.6484375,24,32
+0,20,validation,20,Blend α=0,0.7473958333333334,24,32
+0,20,validation,20,Blend α=0.1,0.7526041666666666,24,32
+0,20,validation,20,Blend α=0.25,0.7565104166666666,24,32
+0,20,validation,20,Blend α=0.5,0.7591145833333334,24,32
+0,20,validation,20,Blend α=1,0.76171875,24,32
+0,21,validation,20,Quality (mean_rating),0.518336070060208,29,63
+0,21,validation,20,Original LQ λ=100 (frozen),0.6819923371647509,29,63
+0,21,validation,20,Pure collaborative (ItemKNN cf),0.7123700054734537,29,63
+0,21,validation,20,Blend α=0,0.6819923371647509,29,63
+0,21,validation,20,Blend α=0.1,0.6869184455391352,29,63
+0,21,validation,20,Blend α=0.25,0.692391899288451,29,63
+0,21,validation,20,Blend α=0.5,0.6951286261631089,29,63
+0,21,validation,20,Blend α=1,0.7033388067870826,29,63
+0,22,validation,20,Quality (mean_rating),0.7113702623906706,7,49
+0,22,validation,20,Original LQ λ=100 (frozen),0.7346938775510204,7,49
+0,22,validation,20,Pure collaborative (ItemKNN cf),0.6647230320699709,7,49
+0,22,validation,20,Blend α=0,0.7346938775510204,7,49
+0,22,validation,20,Blend α=0.1,0.7463556851311953,7,49
+0,22,validation,20,Blend α=0.25,0.7434402332361516,7,49
+0,22,validation,20,Blend α=0.5,0.7376093294460642,7,49
+0,22,validation,20,Blend α=1,0.7288629737609329,7,49
+0,28,validation,20,Quality (mean_rating),0.7120406189555126,22,94
+0,28,validation,20,Original LQ λ=100 (frozen),0.6329787234042553,22,94
+0,28,validation,20,Pure collaborative (ItemKNN cf),0.5720502901353965,22,94
+0,28,validation,20,Blend α=0,0.6329787234042553,22,94
+0,28,validation,20,Blend α=0.1,0.6353965183752418,22,94
+0,28,validation,20,Blend α=0.25,0.6392649903288201,22,94
+0,28,validation,20,Blend α=0.5,0.6416827852998066,22,94
+0,28,validation,20,Blend α=1,0.6421663442940039,22,94
+0,31,validation,20,Quality (mean_rating),0.5714285714285714,7,5
+0,31,validation,20,Original LQ λ=100 (frozen),0.5428571428571428,7,5
+0,31,validation,20,Pure collaborative (ItemKNN cf),0.5142857142857142,7,5
+0,31,validation,20,Blend α=0,0.5428571428571428,7,5
+0,31,validation,20,Blend α=0.1,0.5428571428571428,7,5
+0,31,validation,20,Blend α=0.25,0.5428571428571428,7,5
+0,31,validation,20,Blend α=0.5,0.5714285714285714,7,5
+0,31,validation,20,Blend α=1,0.5714285714285714,7,5
+0,45,validation,20,Quality (mean_rating),0.8148148148148148,54,33
+0,45,validation,20,Original LQ λ=100 (frozen),0.8630751964085297,54,33
+0,45,validation,20,Pure collaborative (ItemKNN cf),0.6902356902356902,54,33
+0,45,validation,20,Blend α=0,0.8630751964085297,54,33
+0,45,validation,20,Blend α=0.1,0.8658810325476992,54,33
+0,45,validation,20,Blend α=0.25,0.8658810325476992,54,33
+0,45,validation,20,Blend α=0.5,0.8692480359147026,54,33
+0,45,validation,20,Blend α=1,0.8664421997755332,54,33
+0,51,validation,20,Quality (mean_rating),0.6798780487804879,41,40
+0,51,validation,20,Original LQ λ=100 (frozen),0.6926829268292682,41,40
+0,51,validation,20,Pure collaborative (ItemKNN cf),0.5655487804878049,41,40
+0,51,validation,20,Blend α=0,0.6926829268292682,41,40
+0,51,validation,20,Blend α=0.1,0.6920731707317073,41,40
+0,51,validation,20,Blend α=0.25,0.6945121951219512,41,40
+0,51,validation,20,Blend α=0.5,0.6932926829268292,41,40
+0,51,validation,20,Blend α=1,0.6878048780487804,41,40
+0,59,validation,20,Quality (mean_rating),0.6666666666666666,18,6
+0,59,validation,20,Original LQ λ=100 (frozen),0.8333333333333334,18,6
+0,59,validation,20,Pure collaborative (ItemKNN cf),0.5879629629629629,18,6
+0,59,validation,20,Blend α=0,0.8333333333333334,18,6
+0,59,validation,20,Blend α=0.1,0.7777777777777778,18,6
+0,59,validation,20,Blend α=0.25,0.7685185185185185,18,6
+0,59,validation,20,Blend α=0.5,0.7314814814814815,18,6
+0,59,validation,20,Blend α=1,0.7222222222222222,18,6
+0,63,validation,20,Quality (mean_rating),0.736231884057971,30,23
+0,63,validation,20,Original LQ λ=100 (frozen),0.6376811594202898,30,23
+0,63,validation,20,Pure collaborative (ItemKNN cf),0.6115942028985507,30,23
+0,63,validation,20,Blend α=0,0.6376811594202898,30,23
+0,63,validation,20,Blend α=0.1,0.644927536231884,30,23
+0,63,validation,20,Blend α=0.25,0.6579710144927536,30,23
+0,63,validation,20,Blend α=0.5,0.6710144927536232,30,23
+0,63,validation,20,Blend α=1,0.6681159420289855,30,23
+0,68,validation,20,Quality (mean_rating),0.614204081632653,70,175
+0,68,validation,20,Original LQ λ=100 (frozen),0.5696326530612245,70,175
+0,68,validation,20,Pure collaborative (ItemKNN cf),0.5810612244897959,70,175
+0,68,validation,20,Blend α=0,0.5696326530612245,70,175
+0,68,validation,20,Blend α=0.1,0.5722448979591837,70,175
+0,68,validation,20,Blend α=0.25,0.5755102040816327,70,175
+0,68,validation,20,Blend α=0.5,0.5813061224489796,70,175
+0,68,validation,20,Blend α=1,0.590530612244898,70,175
+0,73,validation,20,Quality (mean_rating),0.7069943289224953,23,23
+0,73,validation,20,Original LQ λ=100 (frozen),0.7145557655954632,23,23
+0,73,validation,20,Pure collaborative (ItemKNN cf),0.6767485822306238,23,23
+0,73,validation,20,Blend α=0,0.7145557655954632,23,23
+0,73,validation,20,Blend α=0.1,0.7296786389413988,23,23
+0,73,validation,20,Blend α=0.25,0.7410207939508506,23,23
+0,73,validation,20,Blend α=0.5,0.7523629489603024,23,23
+0,73,validation,20,Blend α=1,0.7618147448015122,23,23
+0,79,validation,20,Quality (mean_rating),0.5227272727272727,11,4
+0,79,validation,20,Original LQ λ=100 (frozen),0.5681818181818182,11,4
+0,79,validation,20,Pure collaborative (ItemKNN cf),0.38636363636363635,11,4
+0,79,validation,20,Blend α=0,0.5681818181818182,11,4
+0,79,validation,20,Blend α=0.1,0.5454545454545454,11,4
+0,79,validation,20,Blend α=0.25,0.5454545454545454,11,4
+0,79,validation,20,Blend α=0.5,0.5681818181818182,11,4
+0,79,validation,20,Blend α=1,0.5454545454545454,11,4
+0,84,validation,20,Quality (mean_rating),0.8651960784313726,34,6
+0,84,validation,20,Original LQ λ=100 (frozen),0.8725490196078431,34,6
+0,84,validation,20,Pure collaborative (ItemKNN cf),0.7745098039215687,34,6
+0,84,validation,20,Blend α=0,0.8725490196078431,34,6
+0,84,validation,20,Blend α=0.1,0.8774509803921569,34,6
+0,84,validation,20,Blend α=0.25,0.8774509803921569,34,6
+0,84,validation,20,Blend α=0.5,0.8921568627450981,34,6
+0,84,validation,20,Blend α=1,0.9019607843137255,34,6
+0,89,validation,20,Quality (mean_rating),0.4264867237217468,49,93
+0,89,validation,20,Original LQ λ=100 (frozen),0.7518104015799868,49,93
+0,89,validation,20,Pure collaborative (ItemKNN cf),0.48836954136493305,49,93
+0,89,validation,20,Blend α=0,0.7518104015799868,49,93
+0,89,validation,20,Blend α=0.1,0.7529076146587668,49,93
+0,89,validation,20,Blend α=0.25,0.7518104015799868,49,93
+0,89,validation,20,Blend α=0.5,0.7504937458854509,49,93
+0,89,validation,20,Blend α=1,0.7454465657230634,49,93
+0,108,validation,20,Quality (mean_rating),0.7571428571428571,10,7
+0,108,validation,20,Original LQ λ=100 (frozen),0.8,10,7
+0,108,validation,20,Pure collaborative (ItemKNN cf),0.65,10,7
+0,108,validation,20,Blend α=0,0.8,10,7
+0,108,validation,20,Blend α=0.1,0.8142857142857143,10,7
+0,108,validation,20,Blend α=0.25,0.8142857142857143,10,7
+0,108,validation,20,Blend α=0.5,0.8142857142857143,10,7
+0,108,validation,20,Blend α=1,0.8142857142857143,10,7
+0,111,validation,20,Quality (mean_rating),0.570169640890064,51,89
+0,111,validation,20,Original LQ λ=100 (frozen),0.6492619519717999,51,89
+0,111,validation,20,Pure collaborative (ItemKNN cf),0.4976867151354924,51,89
+0,111,validation,20,Blend α=0,0.6492619519717999,51,89
+0,111,validation,20,Blend α=0.1,0.6466181978409341,51,89
+0,111,validation,20,Blend α=0.25,0.6479400749063671,51,89
+0,111,validation,20,Blend α=0.5,0.6428728794888742,51,89
+0,111,validation,20,Blend α=1,0.6256884776382463,51,89
+0,116,validation,20,Quality (mean_rating),0.46153846153846156,8,13
+0,116,validation,20,Original LQ λ=100 (frozen),0.5096153846153846,8,13
+0,116,validation,20,Pure collaborative (ItemKNN cf),0.3894230769230769,8,13
+0,116,validation,20,Blend α=0,0.5096153846153846,8,13
+0,116,validation,20,Blend α=0.1,0.5,8,13
+0,116,validation,20,Blend α=0.25,0.5192307692307693,8,13
+0,116,validation,20,Blend α=0.5,0.5288461538461539,8,13
+0,116,validation,20,Blend α=1,0.5096153846153846,8,13
+0,135,validation,20,Quality (mean_rating),0.8679442508710802,35,41
+0,135,validation,20,Original LQ λ=100 (frozen),0.8599303135888502,35,41
+0,135,validation,20,Pure collaborative (ItemKNN cf),0.7038327526132404,35,41
+0,135,validation,20,Blend α=0,0.8599303135888502,35,41
+0,135,validation,20,Blend α=0.1,0.8585365853658536,35,41
+0,135,validation,20,Blend α=0.25,0.8550522648083624,35,41
+0,135,validation,20,Blend α=0.5,0.8494773519163763,35,41
+0,135,validation,20,Blend α=1,0.8445993031358885,35,41
+0,143,validation,20,Quality (mean_rating),0.23308270676691728,7,19
+0,143,validation,20,Original LQ λ=100 (frozen),0.2706766917293233,7,19
+0,143,validation,20,Pure collaborative (ItemKNN cf),0.39097744360902253,7,19
+0,143,validation,20,Blend α=0,0.2706766917293233,7,19
+0,143,validation,20,Blend α=0.1,0.2706766917293233,7,19
+0,143,validation,20,Blend α=0.25,0.2706766917293233,7,19
+0,143,validation,20,Blend α=0.5,0.2556390977443609,7,19
+0,143,validation,20,Blend α=1,0.2706766917293233,7,19
+0,144,validation,20,Quality (mean_rating),0.7878787878787878,11,3
+0,144,validation,20,Original LQ λ=100 (frozen),0.9393939393939394,11,3
+0,144,validation,20,Pure collaborative (ItemKNN cf),0.6666666666666666,11,3
+0,144,validation,20,Blend α=0,0.9393939393939394,11,3
+0,144,validation,20,Blend α=0.1,0.8484848484848485,11,3
+0,144,validation,20,Blend α=0.25,0.7878787878787878,11,3
+0,144,validation,20,Blend α=0.5,0.7878787878787878,11,3
+0,144,validation,20,Blend α=1,0.7272727272727273,11,3
+0,156,validation,20,Quality (mean_rating),0.7630312750601443,43,29
+0,156,validation,20,Original LQ λ=100 (frozen),0.6760224538893344,43,29
+0,156,validation,20,Pure collaborative (ItemKNN cf),0.6808340016038492,43,29
+0,156,validation,20,Blend α=0,0.6760224538893344,43,29
+0,156,validation,20,Blend α=0.1,0.6760224538893344,43,29
+0,156,validation,20,Blend α=0.25,0.6744186046511628,43,29
+0,156,validation,20,Blend α=0.5,0.673616680032077,43,29
+0,156,validation,20,Blend α=1,0.6792301523656776,43,29
+0,159,validation,20,Quality (mean_rating),0.5357142857142857,8,21
+0,159,validation,20,Original LQ λ=100 (frozen),0.4642857142857143,8,21
+0,159,validation,20,Pure collaborative (ItemKNN cf),0.5476190476190477,8,21
+0,159,validation,20,Blend α=0,0.4642857142857143,8,21
+0,159,validation,20,Blend α=0.1,0.48214285714285715,8,21
+0,159,validation,20,Blend α=0.25,0.5119047619047619,8,21
+0,159,validation,20,Blend α=0.5,0.5357142857142857,8,21
+0,159,validation,20,Blend α=1,0.5297619047619048,8,21
+0,183,validation,20,Quality (mean_rating),0.65625,8,4
+0,183,validation,20,Original LQ λ=100 (frozen),0.59375,8,4
+0,183,validation,20,Pure collaborative (ItemKNN cf),0.671875,8,4
+0,183,validation,20,Blend α=0,0.59375,8,4
+0,183,validation,20,Blend α=0.1,0.625,8,4
+0,183,validation,20,Blend α=0.25,0.65625,8,4
+0,183,validation,20,Blend α=0.5,0.65625,8,4
+0,183,validation,20,Blend α=1,0.65625,8,4
+0,195,validation,20,Quality (mean_rating),0.6590909090909091,22,25
+0,195,validation,20,Original LQ λ=100 (frozen),0.6618181818181819,22,25
+0,195,validation,20,Pure collaborative (ItemKNN cf),0.6454545454545455,22,25
+0,195,validation,20,Blend α=0,0.6618181818181819,22,25
+0,195,validation,20,Blend α=0.1,0.6690909090909091,22,25
+0,195,validation,20,Blend α=0.25,0.6763636363636364,22,25
+0,195,validation,20,Blend α=0.5,0.6836363636363636,22,25
+0,195,validation,20,Blend α=1,0.6818181818181818,22,25
+0,198,validation,20,Quality (mean_rating),0.6920289855072463,24,46
+0,198,validation,20,Original LQ λ=100 (frozen),0.6820652173913043,24,46
+0,198,validation,20,Pure collaborative (ItemKNN cf),0.7246376811594203,24,46
+0,198,validation,20,Blend α=0,0.6820652173913043,24,46
+0,198,validation,20,Blend α=0.1,0.697463768115942,24,46
+0,198,validation,20,Blend α=0.25,0.7137681159420289,24,46
+0,198,validation,20,Blend α=0.5,0.7137681159420289,24,46
+0,198,validation,20,Blend α=1,0.717391304347826,24,46
+0,203,validation,20,Quality (mean_rating),0.6666666666666666,5,3
+0,203,validation,20,Original LQ λ=100 (frozen),0.6,5,3
+0,203,validation,20,Pure collaborative (ItemKNN cf),0.6666666666666666,5,3
+0,203,validation,20,Blend α=0,0.6,5,3
+0,203,validation,20,Blend α=0.1,0.6,5,3
+0,203,validation,20,Blend α=0.25,0.6,5,3
+0,203,validation,20,Blend α=0.5,0.6,5,3
+0,203,validation,20,Blend α=1,0.6,5,3
+0,210,validation,20,Quality (mean_rating),0.6714975845410628,23,9
+0,210,validation,20,Original LQ λ=100 (frozen),0.8647342995169082,23,9
+0,210,validation,20,Pure collaborative (ItemKNN cf),0.7391304347826086,23,9
+0,210,validation,20,Blend α=0,0.8647342995169082,23,9
+0,210,validation,20,Blend α=0.1,0.8647342995169082,23,9
+0,210,validation,20,Blend α=0.25,0.8599033816425121,23,9
+0,210,validation,20,Blend α=0.5,0.8454106280193237,23,9
+0,210,validation,20,Blend α=1,0.8454106280193237,23,9
+0,234,validation,20,Quality (mean_rating),0.7738095238095238,21,36
+0,234,validation,20,Original LQ λ=100 (frozen),0.7248677248677249,21,36
+0,234,validation,20,Pure collaborative (ItemKNN cf),0.6309523809523809,21,36
+0,234,validation,20,Blend α=0,0.7248677248677249,21,36
+0,234,validation,20,Blend α=0.1,0.7248677248677249,21,36
+0,234,validation,20,Blend α=0.25,0.7275132275132276,21,36
+0,234,validation,20,Blend α=0.5,0.7354497354497355,21,36
+0,234,validation,20,Blend α=1,0.7526455026455027,21,36
+0,240,validation,20,Quality (mean_rating),0.22916666666666666,16,3
+0,240,validation,20,Original LQ λ=100 (frozen),0.5,16,3
+0,240,validation,20,Pure collaborative (ItemKNN cf),0.4583333333333333,16,3
+0,240,validation,20,Blend α=0,0.5,16,3
+0,240,validation,20,Blend α=0.1,0.5,16,3
+0,240,validation,20,Blend α=0.25,0.4791666666666667,16,3
+0,240,validation,20,Blend α=0.5,0.4583333333333333,16,3
+0,240,validation,20,Blend α=1,0.5,16,3
+0,282,validation,20,Quality (mean_rating),0.833976833976834,37,7
+0,282,validation,20,Original LQ λ=100 (frozen),0.8803088803088803,37,7
+0,282,validation,20,Pure collaborative (ItemKNN cf),0.7258687258687259,37,7
+0,282,validation,20,Blend α=0,0.8803088803088803,37,7
+0,282,validation,20,Blend α=0.1,0.8803088803088803,37,7
+0,282,validation,20,Blend α=0.25,0.8918918918918919,37,7
+0,282,validation,20,Blend α=0.5,0.8957528957528957,37,7
+0,282,validation,20,Blend α=1,0.9034749034749034,37,7
+0,294,validation,20,Quality (mean_rating),0.741198752228164,22,204
+0,294,validation,20,Original LQ λ=100 (frozen),0.7018716577540107,22,204
+0,294,validation,20,Pure collaborative (ItemKNN cf),0.5490196078431373,22,204
+0,294,validation,20,Blend α=0,0.7018716577540107,22,204
+0,294,validation,20,Blend α=0.1,0.7027629233511586,22,204
+0,294,validation,20,Blend α=0.25,0.7038770053475936,22,204
+0,294,validation,20,Blend α=0.5,0.7085561497326203,22,204
+0,294,validation,20,Blend α=1,0.7065508021390374,22,204
+0,295,validation,20,Quality (mean_rating),0.85,5,8
+0,295,validation,20,Original LQ λ=100 (frozen),0.85,5,8
+0,295,validation,20,Pure collaborative (ItemKNN cf),0.9,5,8
+0,295,validation,20,Blend α=0,0.85,5,8
+0,295,validation,20,Blend α=0.1,0.875,5,8
+0,295,validation,20,Blend α=0.25,0.875,5,8
+0,295,validation,20,Blend α=0.5,0.875,5,8
+0,295,validation,20,Blend α=1,0.9,5,8
+0,304,validation,20,Quality (mean_rating),0.5099431818181818,32,22
+0,304,validation,20,Original LQ λ=100 (frozen),0.5553977272727273,32,22
+0,304,validation,20,Pure collaborative (ItemKNN cf),0.5426136363636364,32,22
+0,304,validation,20,Blend α=0,0.5553977272727273,32,22
+0,304,validation,20,Blend α=0.1,0.5539772727272727,32,22
+0,304,validation,20,Blend α=0.25,0.5539772727272727,32,22
+0,304,validation,20,Blend α=0.5,0.5596590909090909,32,22
+0,304,validation,20,Blend α=1,0.5482954545454546,32,22
+0,317,validation,20,Quality (mean_rating),0.6590909090909091,22,23
+0,317,validation,20,Original LQ λ=100 (frozen),0.6304347826086957,22,23
+0,317,validation,20,Pure collaborative (ItemKNN cf),0.6482213438735178,22,23
+0,317,validation,20,Blend α=0,0.6304347826086957,22,23
+0,317,validation,20,Blend α=0.1,0.6324110671936759,22,23
+0,317,validation,20,Blend α=0.25,0.6482213438735178,22,23
+0,317,validation,20,Blend α=0.5,0.6521739130434783,22,23
+0,317,validation,20,Blend α=1,0.6640316205533597,22,23
+0,339,validation,20,Quality (mean_rating),0.4669811320754717,53,4
+0,339,validation,20,Original LQ λ=100 (frozen),0.7452830188679245,53,4
+0,339,validation,20,Pure collaborative (ItemKNN cf),0.5117924528301887,53,4
+0,339,validation,20,Blend α=0,0.7452830188679245,53,4
+0,339,validation,20,Blend α=0.1,0.7594339622641509,53,4
+0,339,validation,20,Blend α=0.25,0.7547169811320755,53,4
+0,339,validation,20,Blend α=0.5,0.7311320754716981,53,4
+0,339,validation,20,Blend α=1,0.7405660377358491,53,4
+0,356,validation,20,Quality (mean_rating),0.85,38,5
+0,356,validation,20,Original LQ λ=100 (frozen),0.7473684210526316,38,5
+0,356,validation,20,Pure collaborative (ItemKNN cf),0.6947368421052632,38,5
+0,356,validation,20,Blend α=0,0.7473684210526316,38,5
+0,356,validation,20,Blend α=0.1,0.7526315789473684,38,5
+0,356,validation,20,Blend α=0.25,0.7578947368421053,38,5
+0,356,validation,20,Blend α=0.5,0.7684210526315789,38,5
+0,356,validation,20,Blend α=1,0.7842105263157895,38,5
+0,367,validation,20,Quality (mean_rating),0.5978260869565217,26,23
+0,367,validation,20,Original LQ λ=100 (frozen),0.6287625418060201,26,23
+0,367,validation,20,Pure collaborative (ItemKNN cf),0.6220735785953178,26,23
+0,367,validation,20,Blend α=0,0.6287625418060201,26,23
+0,367,validation,20,Blend α=0.1,0.6337792642140468,26,23
+0,367,validation,20,Blend α=0.25,0.6454849498327759,26,23
+0,367,validation,20,Blend α=0.5,0.6521739130434783,26,23
+0,367,validation,20,Blend α=1,0.6438127090301003,26,23
+0,368,validation,20,Quality (mean_rating),0.9362068965517242,16,145
+0,368,validation,20,Original LQ λ=100 (frozen),0.9831896551724137,16,145
+0,368,validation,20,Pure collaborative (ItemKNN cf),0.936853448275862,16,145
+0,368,validation,20,Blend α=0,0.9831896551724137,16,145
+0,368,validation,20,Blend α=0.1,0.9827586206896551,16,145
+0,368,validation,20,Blend α=0.25,0.9814655172413793,16,145
+0,368,validation,20,Blend α=0.5,0.9810344827586207,16,145
+0,368,validation,20,Blend α=1,0.9775862068965517,16,145
+0,377,validation,20,Quality (mean_rating),0.6428571428571429,17,7
+0,377,validation,20,Original LQ λ=100 (frozen),0.47058823529411764,17,7
+0,377,validation,20,Pure collaborative (ItemKNN cf),0.5672268907563025,17,7
+0,377,validation,20,Blend α=0,0.47058823529411764,17,7
+0,377,validation,20,Blend α=0.1,0.47058823529411764,17,7
+0,377,validation,20,Blend α=0.25,0.48739495798319327,17,7
+0,377,validation,20,Blend α=0.5,0.5042016806722689,17,7
+0,377,validation,20,Blend α=1,0.5294117647058824,17,7
+0,381,validation,20,Quality (mean_rating),0.649269875608437,43,43
+0,381,validation,20,Original LQ λ=100 (frozen),0.6733369388858843,43,43
+0,381,validation,20,Pure collaborative (ItemKNN cf),0.5886965927528394,43,43
+0,381,validation,20,Blend α=0,0.6733369388858843,43,43
+0,381,validation,20,Blend α=0.1,0.6744186046511628,43,43
+0,381,validation,20,Blend α=0.25,0.678745267712277,43,43
+0,381,validation,20,Blend α=0.5,0.6836127636560303,43,43
+0,381,validation,20,Blend α=1,0.6825310978907517,43,43
+0,382,validation,20,Quality (mean_rating),0.8517316017316018,22,42
+0,382,validation,20,Original LQ λ=100 (frozen),0.9880952380952381,22,42
+0,382,validation,20,Pure collaborative (ItemKNN cf),0.8506493506493507,22,42
+0,382,validation,20,Blend α=0,0.9880952380952381,22,42
+0,382,validation,20,Blend α=0.1,0.987012987012987,22,42
+0,382,validation,20,Blend α=0.25,0.9880952380952381,22,42
+0,382,validation,20,Blend α=0.5,0.987012987012987,22,42
+0,382,validation,20,Blend α=1,0.9880952380952381,22,42
+0,398,validation,20,Quality (mean_rating),0.8095238095238095,7,3
+0,398,validation,20,Original LQ λ=100 (frozen),0.6666666666666666,7,3
+0,398,validation,20,Pure collaborative (ItemKNN cf),0.5238095238095238,7,3
+0,398,validation,20,Blend α=0,0.6666666666666666,7,3
+0,398,validation,20,Blend α=0.1,0.6666666666666666,7,3
+0,398,validation,20,Blend α=0.25,0.6666666666666666,7,3
+0,398,validation,20,Blend α=0.5,0.6666666666666666,7,3
+0,398,validation,20,Blend α=1,0.6666666666666666,7,3
+0,408,validation,20,Quality (mean_rating),0.48412698412698413,21,3
+0,408,validation,20,Original LQ λ=100 (frozen),0.4126984126984127,21,3
+0,408,validation,20,Pure collaborative (ItemKNN cf),0.5793650793650794,21,3
+0,408,validation,20,Blend α=0,0.4126984126984127,21,3
+0,408,validation,20,Blend α=0.1,0.4126984126984127,21,3
+0,408,validation,20,Blend α=0.25,0.4126984126984127,21,3
+0,408,validation,20,Blend α=0.5,0.42857142857142855,21,3
+0,408,validation,20,Blend α=1,0.4126984126984127,21,3
+0,414,validation,20,Quality (mean_rating),0.7656707127295362,245,459
+0,414,validation,20,Original LQ λ=100 (frozen),0.7441287626161576,245,459
+0,414,validation,20,Pure collaborative (ItemKNN cf),0.642505891245387,245,459
+0,414,validation,20,Blend α=0,0.7441287626161576,245,459
+0,414,validation,20,Blend α=0.1,0.7473700591347651,245,459
+0,414,validation,20,Blend α=0.25,0.7524387532790894,245,459
+0,414,validation,20,Blend α=0.5,0.7590547330043128,245,459
+0,414,validation,20,Blend α=1,0.7685785425281224,245,459
+0,424,validation,20,Quality (mean_rating),0.6018518518518519,12,9
+0,424,validation,20,Original LQ λ=100 (frozen),0.7222222222222222,12,9
+0,424,validation,20,Pure collaborative (ItemKNN cf),0.6481481481481481,12,9
+0,424,validation,20,Blend α=0,0.7222222222222222,12,9
+0,424,validation,20,Blend α=0.1,0.7129629629629629,12,9
+0,424,validation,20,Blend α=0.25,0.6944444444444444,12,9
+0,424,validation,20,Blend α=0.5,0.6759259259259259,12,9
+0,424,validation,20,Blend α=1,0.6574074074074074,12,9
+0,427,validation,20,Quality (mean_rating),0.8789473684210526,5,19
+0,427,validation,20,Original LQ λ=100 (frozen),0.8526315789473684,5,19
+0,427,validation,20,Pure collaborative (ItemKNN cf),0.8473684210526315,5,19
+0,427,validation,20,Blend α=0,0.8526315789473684,5,19
+0,427,validation,20,Blend α=0.1,0.8631578947368421,5,19
+0,427,validation,20,Blend α=0.25,0.8736842105263158,5,19
+0,427,validation,20,Blend α=0.5,0.8842105263157894,5,19
+0,427,validation,20,Blend α=1,0.8842105263157894,5,19
+0,437,validation,20,Quality (mean_rating),0.8866666666666667,15,10
+0,437,validation,20,Original LQ λ=100 (frozen),0.88,15,10
+0,437,validation,20,Pure collaborative (ItemKNN cf),0.62,15,10
+0,437,validation,20,Blend α=0,0.88,15,10
+0,437,validation,20,Blend α=0.1,0.8866666666666667,15,10
+0,437,validation,20,Blend α=0.25,0.8866666666666667,15,10
+0,437,validation,20,Blend α=0.5,0.8933333333333333,15,10
+0,437,validation,20,Blend α=1,0.8933333333333333,15,10
+0,446,validation,20,Quality (mean_rating),1.0,5,11
+0,446,validation,20,Original LQ λ=100 (frozen),0.9454545454545454,5,11
+0,446,validation,20,Pure collaborative (ItemKNN cf),0.6545454545454545,5,11
+0,446,validation,20,Blend α=0,0.9454545454545454,5,11
+0,446,validation,20,Blend α=0.1,0.9454545454545454,5,11
+0,446,validation,20,Blend α=0.25,0.8909090909090909,5,11
+0,446,validation,20,Blend α=0.5,0.8727272727272727,5,11
+0,446,validation,20,Blend α=1,0.8,5,11
+0,462,validation,20,Quality (mean_rating),0.5560253699788583,43,77
+0,462,validation,20,Original LQ λ=100 (frozen),0.792358803986711,43,77
+0,462,validation,20,Pure collaborative (ItemKNN cf),0.43446088794926,43,77
+0,462,validation,20,Blend α=0,0.792358803986711,43,77
+0,462,validation,20,Blend α=0.1,0.7905466626396859,43,77
+0,462,validation,20,Blend α=0.25,0.7845061914829357,43,77
+0,462,validation,20,Blend α=0.5,0.7700090607067351,43,77
+0,462,validation,20,Blend α=1,0.7382965871337964,43,77
+0,464,validation,20,Quality (mean_rating),0.8235294117647058,16,17
+0,464,validation,20,Original LQ λ=100 (frozen),0.9044117647058824,16,17
+0,464,validation,20,Pure collaborative (ItemKNN cf),0.8014705882352942,16,17
+0,464,validation,20,Blend α=0,0.9044117647058824,16,17
+0,464,validation,20,Blend α=0.1,0.9044117647058824,16,17
+0,464,validation,20,Blend α=0.25,0.9007352941176471,16,17
+0,464,validation,20,Blend α=0.5,0.8970588235294118,16,17
+0,464,validation,20,Blend α=1,0.8970588235294118,16,17
+0,466,validation,20,Quality (mean_rating),0.4888888888888889,15,3
+0,466,validation,20,Original LQ λ=100 (frozen),0.5111111111111111,15,3
+0,466,validation,20,Pure collaborative (ItemKNN cf),0.5333333333333333,15,3
+0,466,validation,20,Blend α=0,0.5111111111111111,15,3
+0,466,validation,20,Blend α=0.1,0.5111111111111111,15,3
+0,466,validation,20,Blend α=0.25,0.5333333333333333,15,3
+0,466,validation,20,Blend α=0.5,0.5333333333333333,15,3
+0,466,validation,20,Blend α=1,0.5111111111111111,15,3
+0,482,validation,20,Quality (mean_rating),0.6160714285714286,14,24
+0,482,validation,20,Original LQ λ=100 (frozen),0.8422619047619048,14,24
+0,482,validation,20,Pure collaborative (ItemKNN cf),0.8883928571428571,14,24
+0,482,validation,20,Blend α=0,0.8422619047619048,14,24
+0,482,validation,20,Blend α=0.1,0.8452380952380952,14,24
+0,482,validation,20,Blend α=0.25,0.8601190476190477,14,24
+0,482,validation,20,Blend α=0.5,0.8630952380952381,14,24
+0,482,validation,20,Blend α=1,0.8898809523809523,14,24
+0,486,validation,20,Quality (mean_rating),0.8095238095238095,7,3
+0,486,validation,20,Original LQ λ=100 (frozen),0.8571428571428571,7,3
+0,486,validation,20,Pure collaborative (ItemKNN cf),0.9523809523809523,7,3
+0,486,validation,20,Blend α=0,0.8571428571428571,7,3
+0,486,validation,20,Blend α=0.1,0.8571428571428571,7,3
+0,486,validation,20,Blend α=0.25,0.9047619047619048,7,3
+0,486,validation,20,Blend α=0.5,0.9523809523809523,7,3
+0,486,validation,20,Blend α=1,0.9523809523809523,7,3
+0,490,validation,20,Quality (mean_rating),0.957983193277311,7,17
+0,490,validation,20,Original LQ λ=100 (frozen),0.9915966386554622,7,17
+0,490,validation,20,Pure collaborative (ItemKNN cf),0.9747899159663865,7,17
+0,490,validation,20,Blend α=0,0.9915966386554622,7,17
+0,490,validation,20,Blend α=0.1,1.0,7,17
+0,490,validation,20,Blend α=0.25,1.0,7,17
+0,490,validation,20,Blend α=0.5,1.0,7,17
+0,490,validation,20,Blend α=1,1.0,7,17
+0,497,validation,20,Quality (mean_rating),0.52,5,10
+0,497,validation,20,Original LQ λ=100 (frozen),0.68,5,10
+0,497,validation,20,Pure collaborative (ItemKNN cf),0.45,5,10
+0,497,validation,20,Blend α=0,0.68,5,10
+0,497,validation,20,Blend α=0.1,0.64,5,10
+0,497,validation,20,Blend α=0.25,0.6,5,10
+0,497,validation,20,Blend α=0.5,0.52,5,10
+0,497,validation,20,Blend α=1,0.48,5,10
+0,510,validation,20,Quality (mean_rating),0.944,5,25
+0,510,validation,20,Original LQ λ=100 (frozen),0.928,5,25
+0,510,validation,20,Pure collaborative (ItemKNN cf),0.88,5,25
+0,510,validation,20,Blend α=0,0.928,5,25
+0,510,validation,20,Blend α=0.1,0.928,5,25
+0,510,validation,20,Blend α=0.25,0.92,5,25
+0,510,validation,20,Blend α=0.5,0.928,5,25
+0,510,validation,20,Blend α=1,0.92,5,25
+0,522,validation,20,Quality (mean_rating),0.8504273504273504,26,18
+0,522,validation,20,Original LQ λ=100 (frozen),0.8162393162393162,26,18
+0,522,validation,20,Pure collaborative (ItemKNN cf),0.8803418803418803,26,18
+0,522,validation,20,Blend α=0,0.8162393162393162,26,18
+0,522,validation,20,Blend α=0.1,0.8290598290598291,26,18
+0,522,validation,20,Blend α=0.25,0.8376068376068376,26,18
+0,522,validation,20,Blend α=0.5,0.8461538461538461,26,18
+0,522,validation,20,Blend α=1,0.8739316239316239,26,18
+0,527,validation,20,Quality (mean_rating),0.5238095238095238,28,9
+0,527,validation,20,Original LQ λ=100 (frozen),0.6825396825396826,28,9
+0,527,validation,20,Pure collaborative (ItemKNN cf),0.5634920634920635,28,9
+0,527,validation,20,Blend α=0,0.6825396825396826,28,9
+0,527,validation,20,Blend α=0.1,0.6865079365079365,28,9
+0,527,validation,20,Blend α=0.25,0.6865079365079365,28,9
+0,527,validation,20,Blend α=0.5,0.6706349206349206,28,9
+0,527,validation,20,Blend α=1,0.6349206349206349,28,9
+0,537,validation,20,Quality (mean_rating),0.5,7,4
+0,537,validation,20,Original LQ λ=100 (frozen),0.5,7,4
+0,537,validation,20,Pure collaborative (ItemKNN cf),0.5714285714285714,7,4
+0,537,validation,20,Blend α=0,0.5,7,4
+0,537,validation,20,Blend α=0.1,0.5,7,4
+0,537,validation,20,Blend α=0.25,0.5,7,4
+0,537,validation,20,Blend α=0.5,0.5,7,4
+0,537,validation,20,Blend α=1,0.5,7,4
+0,561,validation,20,Quality (mean_rating),0.7449494949494949,36,55
+0,561,validation,20,Original LQ λ=100 (frozen),0.7813131313131313,36,55
+0,561,validation,20,Pure collaborative (ItemKNN cf),0.6916666666666667,36,55
+0,561,validation,20,Blend α=0,0.7813131313131313,36,55
+0,561,validation,20,Blend α=0.1,0.7888888888888889,36,55
+0,561,validation,20,Blend α=0.25,0.795959595959596,36,55
+0,561,validation,20,Blend α=0.5,0.8025252525252525,36,55
+0,561,validation,20,Blend α=1,0.807070707070707,36,55
+0,570,validation,20,Quality (mean_rating),0.945054945054945,13,7
+0,570,validation,20,Original LQ λ=100 (frozen),0.9340659340659341,13,7
+0,570,validation,20,Pure collaborative (ItemKNN cf),0.9120879120879121,13,7
+0,570,validation,20,Blend α=0,0.9340659340659341,13,7
+0,570,validation,20,Blend α=0.1,0.945054945054945,13,7
+0,570,validation,20,Blend α=0.25,0.945054945054945,13,7
+0,570,validation,20,Blend α=0.5,0.9560439560439561,13,7
+0,570,validation,20,Blend α=1,0.967032967032967,13,7
+0,572,validation,20,Quality (mean_rating),0.8205128205128205,24,13
+0,572,validation,20,Original LQ λ=100 (frozen),0.8365384615384616,24,13
+0,572,validation,20,Pure collaborative (ItemKNN cf),0.6875,24,13
+0,572,validation,20,Blend α=0,0.8365384615384616,24,13
+0,572,validation,20,Blend α=0.1,0.8301282051282052,24,13
+0,572,validation,20,Blend α=0.25,0.8301282051282052,24,13
+0,572,validation,20,Blend α=0.5,0.8076923076923077,24,13
+0,572,validation,20,Blend α=1,0.8012820512820513,24,13
+0,603,validation,20,Quality (mean_rating),0.5837566109860187,113,169
+0,603,validation,20,Original LQ λ=100 (frozen),0.5848824422684191,113,169
+0,603,validation,20,Pure collaborative (ItemKNN cf),0.4927475519715139,113,169
+0,603,validation,20,Blend α=0,0.5848824422684191,113,169
+0,603,validation,20,Blend α=0.1,0.5853537204796565,113,169
+0,603,validation,20,Blend α=0.25,0.5861391841650521,113,169
+0,603,validation,20,Blend α=0.5,0.583416243389014,113,169
+0,603,validation,20,Blend α=1,0.5772896266429282,113,169
+0,607,validation,20,Quality (mean_rating),0.6118881118881119,22,13
+0,607,validation,20,Original LQ λ=100 (frozen),0.6468531468531469,22,13
+0,607,validation,20,Pure collaborative (ItemKNN cf),0.666083916083916,22,13
+0,607,validation,20,Blend α=0,0.6468531468531469,22,13
+0,607,validation,20,Blend α=0.1,0.6643356643356644,22,13
+0,607,validation,20,Blend α=0.25,0.6748251748251748,22,13
+0,607,validation,20,Blend α=0.5,0.6888111888111889,22,13
+0,607,validation,20,Blend α=1,0.6923076923076923,22,13
+0,610,validation,20,Quality (mean_rating),0.8450571462236361,123,69
+0,610,validation,20,Original LQ λ=100 (frozen),0.7929185813597266,123,69
+0,610,validation,20,Pure collaborative (ItemKNN cf),0.6046306115235065,123,69
+0,610,validation,20,Blend α=0,0.7929185813597266,123,69
+0,610,validation,20,Blend α=0.1,0.7977494992341227,123,69
+0,610,validation,20,Blend α=0.25,0.8041121715564982,123,69
+0,610,validation,20,Blend α=0.5,0.8101213620831861,123,69
+0,610,validation,20,Blend α=1,0.8252032520325203,123,69
+1,4,validation,20,Quality (mean_rating),0.5137362637362637,26,49
+1,4,validation,20,Original LQ λ=100 (frozen),0.5580847723704867,26,49
+1,4,validation,20,Pure collaborative (ItemKNN cf),0.5011773940345369,26,49
+1,4,validation,20,Blend α=0,0.5580847723704867,26,49
+1,4,validation,20,Blend α=0.1,0.5510204081632653,26,49
+1,4,validation,20,Blend α=0.25,0.5478806907378336,26,49
+1,4,validation,20,Blend α=0.5,0.5447409733124019,26,49
+1,4,validation,20,Blend α=1,0.5376766091051806,26,49
+1,11,validation,20,Quality (mean_rating),0.875,8,5
+1,11,validation,20,Original LQ λ=100 (frozen),0.925,8,5
+1,11,validation,20,Pure collaborative (ItemKNN cf),0.85,8,5
+1,11,validation,20,Blend α=0,0.925,8,5
+1,11,validation,20,Blend α=0.1,0.925,8,5
+1,11,validation,20,Blend α=0.25,0.925,8,5
+1,11,validation,20,Blend α=0.5,0.925,8,5
+1,11,validation,20,Blend α=1,0.925,8,5
+1,20,validation,20,Quality (mean_rating),0.6920572916666666,24,32
+1,20,validation,20,Original LQ λ=100 (frozen),0.7057291666666666,24,32
+1,20,validation,20,Pure collaborative (ItemKNN cf),0.6536458333333334,24,32
+1,20,validation,20,Blend α=0,0.7057291666666666,24,32
+1,20,validation,20,Blend α=0.1,0.7096354166666666,24,32
+1,20,validation,20,Blend α=0.25,0.7174479166666666,24,32
+1,20,validation,20,Blend α=0.5,0.7265625,24,32
+1,20,validation,20,Blend α=1,0.7356770833333334,24,32
+1,21,validation,20,Quality (mean_rating),0.5571975916803503,29,63
+1,21,validation,20,Original LQ λ=100 (frozen),0.7006020799124247,29,63
+1,21,validation,20,Pure collaborative (ItemKNN cf),0.6217843459222769,29,63
+1,21,validation,20,Blend α=0,0.7006020799124247,29,63
+1,21,validation,20,Blend α=0.1,0.7006020799124247,29,63
+1,21,validation,20,Blend α=0.25,0.69896004378763,29,63
+1,21,validation,20,Blend α=0.5,0.7011494252873564,29,63
+1,21,validation,20,Blend α=1,0.7027914614121511,29,63
+1,22,validation,20,Quality (mean_rating),0.6151603498542274,7,49
+1,22,validation,20,Original LQ λ=100 (frozen),0.6064139941690962,7,49
+1,22,validation,20,Pure collaborative (ItemKNN cf),0.5247813411078717,7,49
+1,22,validation,20,Blend α=0,0.6064139941690962,7,49
+1,22,validation,20,Blend α=0.1,0.597667638483965,7,49
+1,22,validation,20,Blend α=0.25,0.5860058309037901,7,49
+1,22,validation,20,Blend α=0.5,0.577259475218659,7,49
+1,22,validation,20,Blend α=1,0.5597667638483965,7,49
+1,28,validation,20,Quality (mean_rating),0.6895551257253385,22,94
+1,28,validation,20,Original LQ λ=100 (frozen),0.6503868471953579,22,94
+1,28,validation,20,Pure collaborative (ItemKNN cf),0.7212282398452611,22,94
+1,28,validation,20,Blend α=0,0.6503868471953579,22,94
+1,28,validation,20,Blend α=0.1,0.6673114119922631,22,94
+1,28,validation,20,Blend α=0.25,0.6847195357833655,22,94
+1,28,validation,20,Blend α=0.5,0.6958413926499033,22,94
+1,28,validation,20,Blend α=1,0.7016441005802708,22,94
+1,31,validation,20,Quality (mean_rating),0.6714285714285714,7,5
+1,31,validation,20,Original LQ λ=100 (frozen),0.6285714285714286,7,5
+1,31,validation,20,Pure collaborative (ItemKNN cf),0.4,7,5
+1,31,validation,20,Blend α=0,0.6285714285714286,7,5
+1,31,validation,20,Blend α=0.1,0.6285714285714286,7,5
+1,31,validation,20,Blend α=0.25,0.6285714285714286,7,5
+1,31,validation,20,Blend α=0.5,0.6285714285714286,7,5
+1,31,validation,20,Blend α=1,0.5714285714285714,7,5
+1,45,validation,20,Quality (mean_rating),0.8066778900112234,54,33
+1,45,validation,20,Original LQ λ=100 (frozen),0.8552188552188552,54,33
+1,45,validation,20,Pure collaborative (ItemKNN cf),0.6178451178451179,54,33
+1,45,validation,20,Blend α=0,0.8552188552188552,54,33
+1,45,validation,20,Blend α=0.1,0.8574635241301908,54,33
+1,45,validation,20,Blend α=0.25,0.8569023569023569,54,33
+1,45,validation,20,Blend α=0.5,0.8552188552188552,54,33
+1,45,validation,20,Blend α=1,0.8540965207631874,54,33
+1,51,validation,20,Quality (mean_rating),0.6253048780487804,41,40
+1,51,validation,20,Original LQ λ=100 (frozen),0.6658536585365854,41,40
+1,51,validation,20,Pure collaborative (ItemKNN cf),0.5338414634146341,41,40
+1,51,validation,20,Blend α=0,0.6658536585365854,41,40
+1,51,validation,20,Blend α=0.1,0.6664634146341464,41,40
+1,51,validation,20,Blend α=0.25,0.6689024390243903,41,40
+1,51,validation,20,Blend α=0.5,0.6701219512195122,41,40
+1,51,validation,20,Blend α=1,0.6682926829268293,41,40
+1,59,validation,20,Quality (mean_rating),0.6203703703703703,18,6
+1,59,validation,20,Original LQ λ=100 (frozen),0.9074074074074074,18,6
+1,59,validation,20,Pure collaborative (ItemKNN cf),0.6851851851851852,18,6
+1,59,validation,20,Blend α=0,0.9074074074074074,18,6
+1,59,validation,20,Blend α=0.1,0.8888888888888888,18,6
+1,59,validation,20,Blend α=0.25,0.8888888888888888,18,6
+1,59,validation,20,Blend α=0.5,0.8796296296296297,18,6
+1,59,validation,20,Blend α=1,0.8518518518518519,18,6
+1,63,validation,20,Quality (mean_rating),0.7405797101449275,30,23
+1,63,validation,20,Original LQ λ=100 (frozen),0.6623188405797101,30,23
+1,63,validation,20,Pure collaborative (ItemKNN cf),0.527536231884058,30,23
+1,63,validation,20,Blend α=0,0.6623188405797101,30,23
+1,63,validation,20,Blend α=0.1,0.6695652173913044,30,23
+1,63,validation,20,Blend α=0.25,0.6695652173913044,30,23
+1,63,validation,20,Blend α=0.5,0.6623188405797101,30,23
+1,63,validation,20,Blend α=1,0.6550724637681159,30,23
+1,68,validation,20,Quality (mean_rating),0.5518367346938775,70,175
+1,68,validation,20,Original LQ λ=100 (frozen),0.5613061224489796,70,175
+1,68,validation,20,Pure collaborative (ItemKNN cf),0.5837142857142857,70,175
+1,68,validation,20,Blend α=0,0.5613061224489796,70,175
+1,68,validation,20,Blend α=0.1,0.5653877551020409,70,175
+1,68,validation,20,Blend α=0.25,0.5706938775510204,70,175
+1,68,validation,20,Blend α=0.5,0.575265306122449,70,175
+1,68,validation,20,Blend α=1,0.5848163265306122,70,175
+1,73,validation,20,Quality (mean_rating),0.6578449905482041,23,23
+1,73,validation,20,Original LQ λ=100 (frozen),0.7107750472589792,23,23
+1,73,validation,20,Pure collaborative (ItemKNN cf),0.7013232514177694,23,23
+1,73,validation,20,Blend α=0,0.7107750472589792,23,23
+1,73,validation,20,Blend α=0.1,0.7126654064272212,23,23
+1,73,validation,20,Blend α=0.25,0.7164461247637051,23,23
+1,73,validation,20,Blend α=0.5,0.7126654064272212,23,23
+1,73,validation,20,Blend α=1,0.7164461247637051,23,23
+1,79,validation,20,Quality (mean_rating),0.6590909090909091,11,4
+1,79,validation,20,Original LQ λ=100 (frozen),0.6136363636363636,11,4
+1,79,validation,20,Pure collaborative (ItemKNN cf),0.6136363636363636,11,4
+1,79,validation,20,Blend α=0,0.6136363636363636,11,4
+1,79,validation,20,Blend α=0.1,0.6363636363636364,11,4
+1,79,validation,20,Blend α=0.25,0.6590909090909091,11,4
+1,79,validation,20,Blend α=0.5,0.6590909090909091,11,4
+1,79,validation,20,Blend α=1,0.6363636363636364,11,4
+1,84,validation,20,Quality (mean_rating),0.8259803921568627,34,6
+1,84,validation,20,Original LQ λ=100 (frozen),0.8774509803921569,34,6
+1,84,validation,20,Pure collaborative (ItemKNN cf),0.7230392156862745,34,6
+1,84,validation,20,Blend α=0,0.8774509803921569,34,6
+1,84,validation,20,Blend α=0.1,0.8774509803921569,34,6
+1,84,validation,20,Blend α=0.25,0.8823529411764706,34,6
+1,84,validation,20,Blend α=0.5,0.8872549019607843,34,6
+1,84,validation,20,Blend α=1,0.8872549019607843,34,6
+1,89,validation,20,Quality (mean_rating),0.413320166776388,49,93
+1,89,validation,20,Original LQ λ=100 (frozen),0.7332675005486066,49,93
+1,89,validation,20,Pure collaborative (ItemKNN cf),0.4731182795698925,49,93
+1,89,validation,20,Blend α=0,0.7332675005486066,49,93
+1,89,validation,20,Blend α=0.1,0.7328286153170945,49,93
+1,89,validation,20,Blend α=0.25,0.7328286153170945,49,93
+1,89,validation,20,Blend α=0.5,0.7319508448540707,49,93
+1,89,validation,20,Blend α=1,0.7262453368444152,49,93
+1,108,validation,20,Quality (mean_rating),0.8714285714285714,10,7
+1,108,validation,20,Original LQ λ=100 (frozen),0.6857142857142857,10,7
+1,108,validation,20,Pure collaborative (ItemKNN cf),0.7285714285714285,10,7
+1,108,validation,20,Blend α=0,0.6857142857142857,10,7
+1,108,validation,20,Blend α=0.1,0.7,10,7
+1,108,validation,20,Blend α=0.25,0.7,10,7
+1,108,validation,20,Blend α=0.5,0.7142857142857143,10,7
+1,108,validation,20,Blend α=1,0.7285714285714285,10,7
+1,111,validation,20,Quality (mean_rating),0.6061907909231108,51,89
+1,111,validation,20,Original LQ λ=100 (frozen),0.6037673496364838,51,89
+1,111,validation,20,Pure collaborative (ItemKNN cf),0.560255562899317,51,89
+1,111,validation,20,Blend α=0,0.6037673496364838,51,89
+1,111,validation,20,Blend α=0.1,0.6039876624807227,51,89
+1,111,validation,20,Blend α=0.25,0.6068517294558273,51,89
+1,111,validation,20,Blend α=0.5,0.6097157964309319,51,89
+1,111,validation,20,Blend α=1,0.6196298744216788,51,89
+1,116,validation,20,Quality (mean_rating),0.49038461538461536,8,13
+1,116,validation,20,Original LQ λ=100 (frozen),0.4230769230769231,8,13
+1,116,validation,20,Pure collaborative (ItemKNN cf),0.75,8,13
+1,116,validation,20,Blend α=0,0.4230769230769231,8,13
+1,116,validation,20,Blend α=0.1,0.4519230769230769,8,13
+1,116,validation,20,Blend α=0.25,0.5096153846153846,8,13
+1,116,validation,20,Blend α=0.5,0.5576923076923077,8,13
+1,116,validation,20,Blend α=1,0.5865384615384616,8,13
+1,135,validation,20,Quality (mean_rating),0.8599303135888502,35,41
+1,135,validation,20,Original LQ λ=100 (frozen),0.8745644599303136,35,41
+1,135,validation,20,Pure collaborative (ItemKNN cf),0.48222996515679445,35,41
+1,135,validation,20,Blend α=0,0.8745644599303136,35,41
+1,135,validation,20,Blend α=0.1,0.8689895470383275,35,41
+1,135,validation,20,Blend α=0.25,0.8655052264808363,35,41
+1,135,validation,20,Blend α=0.5,0.8543554006968641,35,41
+1,135,validation,20,Blend α=1,0.8278745644599304,35,41
+1,143,validation,20,Quality (mean_rating),0.4924812030075188,7,19
+1,143,validation,20,Original LQ λ=100 (frozen),0.5037593984962406,7,19
+1,143,validation,20,Pure collaborative (ItemKNN cf),0.47368421052631576,7,19
+1,143,validation,20,Blend α=0,0.5037593984962406,7,19
+1,143,validation,20,Blend α=0.1,0.5112781954887218,7,19
+1,143,validation,20,Blend α=0.25,0.5037593984962406,7,19
+1,143,validation,20,Blend α=0.5,0.5037593984962406,7,19
+1,143,validation,20,Blend α=1,0.5112781954887218,7,19
+1,144,validation,20,Quality (mean_rating),0.6666666666666666,11,3
+1,144,validation,20,Original LQ λ=100 (frozen),0.7878787878787878,11,3
+1,144,validation,20,Pure collaborative (ItemKNN cf),0.5,11,3
+1,144,validation,20,Blend α=0,0.7878787878787878,11,3
+1,144,validation,20,Blend α=0.1,0.7575757575757576,11,3
+1,144,validation,20,Blend α=0.25,0.7575757575757576,11,3
+1,144,validation,20,Blend α=0.5,0.6666666666666666,11,3
+1,144,validation,20,Blend α=1,0.6060606060606061,11,3
+1,156,validation,20,Quality (mean_rating),0.7369687249398557,43,29
+1,156,validation,20,Original LQ λ=100 (frozen),0.6631916599839615,43,29
+1,156,validation,20,Pure collaborative (ItemKNN cf),0.4755412991178829,43,29
+1,156,validation,20,Blend α=0,0.6631916599839615,43,29
+1,156,validation,20,Blend α=0.1,0.6623897353648757,43,29
+1,156,validation,20,Blend α=0.25,0.6575781876503609,43,29
+1,156,validation,20,Blend α=0.5,0.6599839615076183,43,29
+1,156,validation,20,Blend α=1,0.6519647153167603,43,29
+1,159,validation,20,Quality (mean_rating),0.5892857142857143,8,21
+1,159,validation,20,Original LQ λ=100 (frozen),0.5059523809523809,8,21
+1,159,validation,20,Pure collaborative (ItemKNN cf),0.7172619047619048,8,21
+1,159,validation,20,Blend α=0,0.5059523809523809,8,21
+1,159,validation,20,Blend α=0.1,0.5178571428571429,8,21
+1,159,validation,20,Blend α=0.25,0.5833333333333334,8,21
+1,159,validation,20,Blend α=0.5,0.6309523809523809,8,21
+1,159,validation,20,Blend α=1,0.6666666666666666,8,21
+1,183,validation,20,Quality (mean_rating),0.53125,8,4
+1,183,validation,20,Original LQ λ=100 (frozen),0.53125,8,4
+1,183,validation,20,Pure collaborative (ItemKNN cf),0.546875,8,4
+1,183,validation,20,Blend α=0,0.53125,8,4
+1,183,validation,20,Blend α=0.1,0.53125,8,4
+1,183,validation,20,Blend α=0.25,0.53125,8,4
+1,183,validation,20,Blend α=0.5,0.53125,8,4
+1,183,validation,20,Blend α=1,0.5,8,4
+1,195,validation,20,Quality (mean_rating),0.6445454545454545,22,25
+1,195,validation,20,Original LQ λ=100 (frozen),0.6636363636363637,22,25
+1,195,validation,20,Pure collaborative (ItemKNN cf),0.7327272727272728,22,25
+1,195,validation,20,Blend α=0,0.6636363636363637,22,25
+1,195,validation,20,Blend α=0.1,0.6781818181818182,22,25
+1,195,validation,20,Blend α=0.25,0.68,22,25
+1,195,validation,20,Blend α=0.5,0.6854545454545454,22,25
+1,195,validation,20,Blend α=1,0.7181818181818181,22,25
+1,198,validation,20,Quality (mean_rating),0.7563405797101449,24,46
+1,198,validation,20,Original LQ λ=100 (frozen),0.740036231884058,24,46
+1,198,validation,20,Pure collaborative (ItemKNN cf),0.6046195652173914,24,46
+1,198,validation,20,Blend α=0,0.740036231884058,24,46
+1,198,validation,20,Blend α=0.1,0.7427536231884058,24,46
+1,198,validation,20,Blend α=0.25,0.730072463768116,24,46
+1,198,validation,20,Blend α=0.5,0.7327898550724637,24,46
+1,198,validation,20,Blend α=1,0.7237318840579711,24,46
+1,203,validation,20,Quality (mean_rating),0.6666666666666666,5,3
+1,203,validation,20,Original LQ λ=100 (frozen),0.8,5,3
+1,203,validation,20,Pure collaborative (ItemKNN cf),0.6666666666666666,5,3
+1,203,validation,20,Blend α=0,0.8,5,3
+1,203,validation,20,Blend α=0.1,0.8,5,3
+1,203,validation,20,Blend α=0.25,0.8,5,3
+1,203,validation,20,Blend α=0.5,0.8,5,3
+1,203,validation,20,Blend α=1,0.8,5,3
+1,210,validation,20,Quality (mean_rating),0.7342995169082126,23,9
+1,210,validation,20,Original LQ λ=100 (frozen),0.8502415458937198,23,9
+1,210,validation,20,Pure collaborative (ItemKNN cf),0.6956521739130435,23,9
+1,210,validation,20,Blend α=0,0.8502415458937198,23,9
+1,210,validation,20,Blend α=0.1,0.8502415458937198,23,9
+1,210,validation,20,Blend α=0.25,0.8357487922705314,23,9
+1,210,validation,20,Blend α=0.5,0.8115942028985508,23,9
+1,210,validation,20,Blend α=1,0.7874396135265701,23,9
+1,234,validation,20,Quality (mean_rating),0.7876984126984127,21,36
+1,234,validation,20,Original LQ λ=100 (frozen),0.7619047619047619,21,36
+1,234,validation,20,Pure collaborative (ItemKNN cf),0.7136243386243386,21,36
+1,234,validation,20,Blend α=0,0.7619047619047619,21,36
+1,234,validation,20,Blend α=0.1,0.7645502645502645,21,36
+1,234,validation,20,Blend α=0.25,0.7685185185185185,21,36
+1,234,validation,20,Blend α=0.5,0.7724867724867724,21,36
+1,234,validation,20,Blend α=1,0.7843915343915344,21,36
+1,240,validation,20,Quality (mean_rating),0.3333333333333333,16,3
+1,240,validation,20,Original LQ λ=100 (frozen),0.625,16,3
+1,240,validation,20,Pure collaborative (ItemKNN cf),0.6041666666666666,16,3
+1,240,validation,20,Blend α=0,0.625,16,3
+1,240,validation,20,Blend α=0.1,0.625,16,3
+1,240,validation,20,Blend α=0.25,0.6666666666666666,16,3
+1,240,validation,20,Blend α=0.5,0.6666666666666666,16,3
+1,240,validation,20,Blend α=1,0.6458333333333334,16,3
+1,282,validation,20,Quality (mean_rating),0.806949806949807,37,7
+1,282,validation,20,Original LQ λ=100 (frozen),0.8378378378378378,37,7
+1,282,validation,20,Pure collaborative (ItemKNN cf),0.8088803088803089,37,7
+1,282,validation,20,Blend α=0,0.8378378378378378,37,7
+1,282,validation,20,Blend α=0.1,0.8416988416988417,37,7
+1,282,validation,20,Blend α=0.25,0.8455598455598455,37,7
+1,282,validation,20,Blend α=0.5,0.8532818532818532,37,7
+1,282,validation,20,Blend α=1,0.8532818532818532,37,7
+1,294,validation,20,Quality (mean_rating),0.6422682709447415,22,204
+1,294,validation,20,Original LQ λ=100 (frozen),0.6709001782531194,22,204
+1,294,validation,20,Pure collaborative (ItemKNN cf),0.5784313725490197,22,204
+1,294,validation,20,Blend α=0,0.6709001782531194,22,204
+1,294,validation,20,Blend α=0.1,0.6706773618538324,22,204
+1,294,validation,20,Blend α=0.25,0.6722370766488414,22,204
+1,294,validation,20,Blend α=0.5,0.6735739750445633,22,204
+1,294,validation,20,Blend α=1,0.6713458110516934,22,204
+1,295,validation,20,Quality (mean_rating),0.8,5,8
+1,295,validation,20,Original LQ λ=100 (frozen),0.875,5,8
+1,295,validation,20,Pure collaborative (ItemKNN cf),0.8375,5,8
+1,295,validation,20,Blend α=0,0.875,5,8
+1,295,validation,20,Blend α=0.1,0.875,5,8
+1,295,validation,20,Blend α=0.25,0.9,5,8
+1,295,validation,20,Blend α=0.5,0.9,5,8
+1,295,validation,20,Blend α=1,0.9,5,8
+1,304,validation,20,Quality (mean_rating),0.5973011363636364,32,22
+1,304,validation,20,Original LQ λ=100 (frozen),0.5923295454545454,32,22
+1,304,validation,20,Pure collaborative (ItemKNN cf),0.6704545454545454,32,22
+1,304,validation,20,Blend α=0,0.5923295454545454,32,22
+1,304,validation,20,Blend α=0.1,0.6065340909090909,32,22
+1,304,validation,20,Blend α=0.25,0.6292613636363636,32,22
+1,304,validation,20,Blend α=0.5,0.6477272727272727,32,22
+1,304,validation,20,Blend α=1,0.6761363636363636,32,22
+1,317,validation,20,Quality (mean_rating),0.6818181818181818,22,23
+1,317,validation,20,Original LQ λ=100 (frozen),0.6620553359683794,22,23
+1,317,validation,20,Pure collaborative (ItemKNN cf),0.7648221343873518,22,23
+1,317,validation,20,Blend α=0,0.6620553359683794,22,23
+1,317,validation,20,Blend α=0.1,0.6798418972332015,22,23
+1,317,validation,20,Blend α=0.25,0.6837944664031621,22,23
+1,317,validation,20,Blend α=0.5,0.7015810276679841,22,23
+1,317,validation,20,Blend α=1,0.7213438735177866,22,23
+1,339,validation,20,Quality (mean_rating),0.4009433962264151,53,4
+1,339,validation,20,Original LQ λ=100 (frozen),0.3443396226415094,53,4
+1,339,validation,20,Pure collaborative (ItemKNN cf),0.44339622641509435,53,4
+1,339,validation,20,Blend α=0,0.3443396226415094,53,4
+1,339,validation,20,Blend α=0.1,0.36792452830188677,53,4
+1,339,validation,20,Blend α=0.25,0.38207547169811323,53,4
+1,339,validation,20,Blend α=0.5,0.4009433962264151,53,4
+1,339,validation,20,Blend α=1,0.41509433962264153,53,4
+1,356,validation,20,Quality (mean_rating),0.8315789473684211,38,5
+1,356,validation,20,Original LQ λ=100 (frozen),0.7894736842105263,38,5
+1,356,validation,20,Pure collaborative (ItemKNN cf),0.7105263157894737,38,5
+1,356,validation,20,Blend α=0,0.7894736842105263,38,5
+1,356,validation,20,Blend α=0.1,0.8,38,5
+1,356,validation,20,Blend α=0.25,0.8052631578947368,38,5
+1,356,validation,20,Blend α=0.5,0.8052631578947368,38,5
+1,356,validation,20,Blend α=1,0.7947368421052632,38,5
+1,367,validation,20,Quality (mean_rating),0.5518394648829431,26,23
+1,367,validation,20,Original LQ λ=100 (frozen),0.5,26,23
+1,367,validation,20,Pure collaborative (ItemKNN cf),0.568561872909699,26,23
+1,367,validation,20,Blend α=0,0.5,26,23
+1,367,validation,20,Blend α=0.1,0.5033444816053512,26,23
+1,367,validation,20,Blend α=0.25,0.5016722408026756,26,23
+1,367,validation,20,Blend α=0.5,0.5033444816053512,26,23
+1,367,validation,20,Blend α=1,0.5050167224080268,26,23
+1,368,validation,20,Quality (mean_rating),0.9344827586206896,16,145
+1,368,validation,20,Original LQ λ=100 (frozen),0.9564655172413793,16,145
+1,368,validation,20,Pure collaborative (ItemKNN cf),0.847198275862069,16,145
+1,368,validation,20,Blend α=0,0.9564655172413793,16,145
+1,368,validation,20,Blend α=0.1,0.9547413793103449,16,145
+1,368,validation,20,Blend α=0.25,0.9504310344827587,16,145
+1,368,validation,20,Blend α=0.5,0.946551724137931,16,145
+1,368,validation,20,Blend α=1,0.9392241379310344,16,145
+1,377,validation,20,Quality (mean_rating),0.6218487394957983,17,7
+1,377,validation,20,Original LQ λ=100 (frozen),0.5546218487394958,17,7
+1,377,validation,20,Pure collaborative (ItemKNN cf),0.6260504201680672,17,7
+1,377,validation,20,Blend α=0,0.5546218487394958,17,7
+1,377,validation,20,Blend α=0.1,0.5546218487394958,17,7
+1,377,validation,20,Blend α=0.25,0.5714285714285714,17,7
+1,377,validation,20,Blend α=0.5,0.5798319327731093,17,7
+1,377,validation,20,Blend α=1,0.5882352941176471,17,7
+1,381,validation,20,Quality (mean_rating),0.7266089778258518,43,43
+1,381,validation,20,Original LQ λ=100 (frozen),0.7528393726338561,43,43
+1,381,validation,20,Pure collaborative (ItemKNN cf),0.6979448350459708,43,43
+1,381,validation,20,Blend α=0,0.7528393726338561,43,43
+1,381,validation,20,Blend α=0.1,0.7533802055164954,43,43
+1,381,validation,20,Blend α=0.25,0.7517577068685776,43,43
+1,381,validation,20,Blend α=0.5,0.7533802055164954,43,43
+1,381,validation,20,Blend α=1,0.7582477014602488,43,43
+1,382,validation,20,Quality (mean_rating),0.8896103896103896,22,42
+1,382,validation,20,Original LQ λ=100 (frozen),0.9956709956709957,22,42
+1,382,validation,20,Pure collaborative (ItemKNN cf),0.8777056277056277,22,42
+1,382,validation,20,Blend α=0,0.9956709956709957,22,42
+1,382,validation,20,Blend α=0.1,0.9956709956709957,22,42
+1,382,validation,20,Blend α=0.25,0.9956709956709957,22,42
+1,382,validation,20,Blend α=0.5,0.9945887445887446,22,42
+1,382,validation,20,Blend α=1,0.9935064935064936,22,42
+1,398,validation,20,Quality (mean_rating),0.9523809523809523,7,3
+1,398,validation,20,Original LQ λ=100 (frozen),0.8571428571428571,7,3
+1,398,validation,20,Pure collaborative (ItemKNN cf),0.7857142857142857,7,3
+1,398,validation,20,Blend α=0,0.8571428571428571,7,3
+1,398,validation,20,Blend α=0.1,0.8571428571428571,7,3
+1,398,validation,20,Blend α=0.25,0.8571428571428571,7,3
+1,398,validation,20,Blend α=0.5,0.8571428571428571,7,3
+1,398,validation,20,Blend α=1,0.8571428571428571,7,3
+1,408,validation,20,Quality (mean_rating),0.6190476190476191,21,3
+1,408,validation,20,Original LQ λ=100 (frozen),0.4444444444444444,21,3
+1,408,validation,20,Pure collaborative (ItemKNN cf),0.6111111111111112,21,3
+1,408,validation,20,Blend α=0,0.4444444444444444,21,3
+1,408,validation,20,Blend α=0.1,0.4603174603174603,21,3
+1,408,validation,20,Blend α=0.25,0.47619047619047616,21,3
+1,408,validation,20,Blend α=0.5,0.49206349206349204,21,3
+1,408,validation,20,Blend α=1,0.5079365079365079,21,3
+1,414,validation,20,Quality (mean_rating),0.780916811168912,245,459
+1,414,validation,20,Original LQ λ=100 (frozen),0.7919256591525499,245,459
+1,414,validation,20,Pure collaborative (ItemKNN cf),0.613369792361389,245,459
+1,414,validation,20,Blend α=0,0.7919256591525499,245,459
+1,414,validation,20,Blend α=0.1,0.7936863634342626,245,459
+1,414,validation,20,Blend α=0.25,0.7973411586856965,245,459
+1,414,validation,20,Blend α=0.5,0.8021075096705349,245,459
+1,414,validation,20,Blend α=1,0.8081721577519897,245,459
+1,424,validation,20,Quality (mean_rating),0.6666666666666666,12,9
+1,424,validation,20,Original LQ λ=100 (frozen),0.7685185185185185,12,9
+1,424,validation,20,Pure collaborative (ItemKNN cf),0.6064814814814815,12,9
+1,424,validation,20,Blend α=0,0.7685185185185185,12,9
+1,424,validation,20,Blend α=0.1,0.7685185185185185,12,9
+1,424,validation,20,Blend α=0.25,0.75,12,9
+1,424,validation,20,Blend α=0.5,0.7592592592592593,12,9
+1,424,validation,20,Blend α=1,0.6944444444444444,12,9
+1,427,validation,20,Quality (mean_rating),0.9473684210526315,5,19
+1,427,validation,20,Original LQ λ=100 (frozen),0.9052631578947369,5,19
+1,427,validation,20,Pure collaborative (ItemKNN cf),1.0,5,19
+1,427,validation,20,Blend α=0,0.9052631578947369,5,19
+1,427,validation,20,Blend α=0.1,0.9263157894736842,5,19
+1,427,validation,20,Blend α=0.25,0.9473684210526315,5,19
+1,427,validation,20,Blend α=0.5,0.9789473684210527,5,19
+1,427,validation,20,Blend α=1,1.0,5,19
+1,437,validation,20,Quality (mean_rating),0.8733333333333333,15,10
+1,437,validation,20,Original LQ λ=100 (frozen),0.8333333333333334,15,10
+1,437,validation,20,Pure collaborative (ItemKNN cf),0.64,15,10
+1,437,validation,20,Blend α=0,0.8333333333333334,15,10
+1,437,validation,20,Blend α=0.1,0.8333333333333334,15,10
+1,437,validation,20,Blend α=0.25,0.8333333333333334,15,10
+1,437,validation,20,Blend α=0.5,0.8266666666666667,15,10
+1,437,validation,20,Blend α=1,0.8133333333333334,15,10
+1,446,validation,20,Quality (mean_rating),1.0,5,11
+1,446,validation,20,Original LQ λ=100 (frozen),0.9818181818181818,5,11
+1,446,validation,20,Pure collaborative (ItemKNN cf),0.8363636363636363,5,11
+1,446,validation,20,Blend α=0,0.9818181818181818,5,11
+1,446,validation,20,Blend α=0.1,0.9818181818181818,5,11
+1,446,validation,20,Blend α=0.25,0.9636363636363636,5,11
+1,446,validation,20,Blend α=0.5,0.9454545454545454,5,11
+1,446,validation,20,Blend α=1,0.9272727272727272,5,11
+1,462,validation,20,Quality (mean_rating),0.5063424947145877,43,77
+1,462,validation,20,Original LQ λ=100 (frozen),0.6932950770160072,43,77
+1,462,validation,20,Pure collaborative (ItemKNN cf),0.48384173965569316,43,77
+1,462,validation,20,Blend α=0,0.6932950770160072,43,77
+1,462,validation,20,Blend α=0.1,0.6932950770160072,43,77
+1,462,validation,20,Blend α=0.25,0.6908788885533071,43,77
+1,462,validation,20,Blend α=0.5,0.6839323467230444,43,77
+1,462,validation,20,Blend α=1,0.6733615221987315,43,77
+1,464,validation,20,Quality (mean_rating),0.8143382352941176,16,17
+1,464,validation,20,Original LQ λ=100 (frozen),0.8419117647058824,16,17
+1,464,validation,20,Pure collaborative (ItemKNN cf),0.7702205882352942,16,17
+1,464,validation,20,Blend α=0,0.8419117647058824,16,17
+1,464,validation,20,Blend α=0.1,0.8492647058823529,16,17
+1,464,validation,20,Blend α=0.25,0.8529411764705882,16,17
+1,464,validation,20,Blend α=0.5,0.8455882352941176,16,17
+1,464,validation,20,Blend α=1,0.8382352941176471,16,17
+1,466,validation,20,Quality (mean_rating),0.4444444444444444,15,3
+1,466,validation,20,Original LQ λ=100 (frozen),0.4444444444444444,15,3
+1,466,validation,20,Pure collaborative (ItemKNN cf),0.5111111111111111,15,3
+1,466,validation,20,Blend α=0,0.4444444444444444,15,3
+1,466,validation,20,Blend α=0.1,0.4888888888888889,15,3
+1,466,validation,20,Blend α=0.25,0.5111111111111111,15,3
+1,466,validation,20,Blend α=0.5,0.4888888888888889,15,3
+1,466,validation,20,Blend α=1,0.4888888888888889,15,3
+1,482,validation,20,Quality (mean_rating),0.6696428571428571,14,24
+1,482,validation,20,Original LQ λ=100 (frozen),0.8601190476190477,14,24
+1,482,validation,20,Pure collaborative (ItemKNN cf),0.8139880952380952,14,24
+1,482,validation,20,Blend α=0,0.8601190476190477,14,24
+1,482,validation,20,Blend α=0.1,0.8571428571428571,14,24
+1,482,validation,20,Blend α=0.25,0.8571428571428571,14,24
+1,482,validation,20,Blend α=0.5,0.875,14,24
+1,482,validation,20,Blend α=1,0.8869047619047619,14,24
+1,486,validation,20,Quality (mean_rating),0.8095238095238095,7,3
+1,486,validation,20,Original LQ λ=100 (frozen),0.8095238095238095,7,3
+1,486,validation,20,Pure collaborative (ItemKNN cf),0.9047619047619048,7,3
+1,486,validation,20,Blend α=0,0.8095238095238095,7,3
+1,486,validation,20,Blend α=0.1,0.8095238095238095,7,3
+1,486,validation,20,Blend α=0.25,0.8095238095238095,7,3
+1,486,validation,20,Blend α=0.5,0.8095238095238095,7,3
+1,486,validation,20,Blend α=1,0.9047619047619048,7,3
+1,490,validation,20,Quality (mean_rating),0.9831932773109243,7,17
+1,490,validation,20,Original LQ λ=100 (frozen),1.0,7,17
+1,490,validation,20,Pure collaborative (ItemKNN cf),0.8571428571428571,7,17
+1,490,validation,20,Blend α=0,1.0,7,17
+1,490,validation,20,Blend α=0.1,1.0,7,17
+1,490,validation,20,Blend α=0.25,1.0,7,17
+1,490,validation,20,Blend α=0.5,1.0,7,17
+1,490,validation,20,Blend α=1,1.0,7,17
+1,497,validation,20,Quality (mean_rating),0.6,5,10
+1,497,validation,20,Original LQ λ=100 (frozen),0.64,5,10
+1,497,validation,20,Pure collaborative (ItemKNN cf),0.51,5,10
+1,497,validation,20,Blend α=0,0.64,5,10
+1,497,validation,20,Blend α=0.1,0.66,5,10
+1,497,validation,20,Blend α=0.25,0.66,5,10
+1,497,validation,20,Blend α=0.5,0.64,5,10
+1,497,validation,20,Blend α=1,0.56,5,10
+1,510,validation,20,Quality (mean_rating),0.92,5,25
+1,510,validation,20,Original LQ λ=100 (frozen),0.928,5,25
+1,510,validation,20,Pure collaborative (ItemKNN cf),0.864,5,25
+1,510,validation,20,Blend α=0,0.928,5,25
+1,510,validation,20,Blend α=0.1,0.912,5,25
+1,510,validation,20,Blend α=0.25,0.928,5,25
+1,510,validation,20,Blend α=0.5,0.92,5,25
+1,510,validation,20,Blend α=1,0.92,5,25
+1,522,validation,20,Quality (mean_rating),0.8290598290598291,26,18
+1,522,validation,20,Original LQ λ=100 (frozen),0.8076923076923077,26,18
+1,522,validation,20,Pure collaborative (ItemKNN cf),0.8397435897435898,26,18
+1,522,validation,20,Blend α=0,0.8076923076923077,26,18
+1,522,validation,20,Blend α=0.1,0.8183760683760684,26,18
+1,522,validation,20,Blend α=0.25,0.8226495726495726,26,18
+1,522,validation,20,Blend α=0.5,0.8333333333333334,26,18
+1,522,validation,20,Blend α=1,0.8311965811965812,26,18
+1,527,validation,20,Quality (mean_rating),0.4523809523809524,28,9
+1,527,validation,20,Original LQ λ=100 (frozen),0.5873015873015873,28,9
+1,527,validation,20,Pure collaborative (ItemKNN cf),0.5992063492063492,28,9
+1,527,validation,20,Blend α=0,0.5873015873015873,28,9
+1,527,validation,20,Blend α=0.1,0.5873015873015873,28,9
+1,527,validation,20,Blend α=0.25,0.5912698412698413,28,9
+1,527,validation,20,Blend α=0.5,0.5873015873015873,28,9
+1,527,validation,20,Blend α=1,0.5873015873015873,28,9
+1,537,validation,20,Quality (mean_rating),0.35714285714285715,7,4
+1,537,validation,20,Original LQ λ=100 (frozen),0.4642857142857143,7,4
+1,537,validation,20,Pure collaborative (ItemKNN cf),0.6785714285714286,7,4
+1,537,validation,20,Blend α=0,0.4642857142857143,7,4
+1,537,validation,20,Blend α=0.1,0.4642857142857143,7,4
+1,537,validation,20,Blend α=0.25,0.5714285714285714,7,4
+1,537,validation,20,Blend α=0.5,0.6428571428571429,7,4
+1,537,validation,20,Blend α=1,0.6785714285714286,7,4
+1,561,validation,20,Quality (mean_rating),0.818939393939394,36,55
+1,561,validation,20,Original LQ λ=100 (frozen),0.8414141414141414,36,55
+1,561,validation,20,Pure collaborative (ItemKNN cf),0.7287878787878788,36,55
+1,561,validation,20,Blend α=0,0.8414141414141414,36,55
+1,561,validation,20,Blend α=0.1,0.8474747474747475,36,55
+1,561,validation,20,Blend α=0.25,0.8515151515151516,36,55
+1,561,validation,20,Blend α=0.5,0.8494949494949495,36,55
+1,561,validation,20,Blend α=1,0.848989898989899,36,55
+1,570,validation,20,Quality (mean_rating),0.9560439560439561,13,7
+1,570,validation,20,Original LQ λ=100 (frozen),0.967032967032967,13,7
+1,570,validation,20,Pure collaborative (ItemKNN cf),1.0,13,7
+1,570,validation,20,Blend α=0,0.967032967032967,13,7
+1,570,validation,20,Blend α=0.1,0.967032967032967,13,7
+1,570,validation,20,Blend α=0.25,0.978021978021978,13,7
+1,570,validation,20,Blend α=0.5,0.978021978021978,13,7
+1,570,validation,20,Blend α=1,1.0,13,7
+1,572,validation,20,Quality (mean_rating),0.875,24,13
+1,572,validation,20,Original LQ λ=100 (frozen),0.842948717948718,24,13
+1,572,validation,20,Pure collaborative (ItemKNN cf),0.6987179487179487,24,13
+1,572,validation,20,Blend α=0,0.842948717948718,24,13
+1,572,validation,20,Blend α=0.1,0.8493589743589743,24,13
+1,572,validation,20,Blend α=0.25,0.8525641025641025,24,13
+1,572,validation,20,Blend α=0.5,0.8717948717948718,24,13
+1,572,validation,20,Blend α=1,0.8910256410256411,24,13
+1,603,validation,20,Quality (mean_rating),0.6436351259360109,113,169
+1,603,validation,20,Original LQ λ=100 (frozen),0.6296800544588155,113,169
+1,603,validation,20,Pure collaborative (ItemKNN cf),0.5534638948525946,113,169
+1,603,validation,20,Blend α=0,0.6296800544588155,113,169
+1,603,validation,20,Blend α=0.1,0.6307273393726763,113,169
+1,603,validation,20,Blend α=0.25,0.6306749751269833,113,169
+1,603,validation,20,Blend α=0.5,0.6333455516573284,113,169
+1,603,validation,20,Blend α=1,0.6345499293082684,113,169
+1,607,validation,20,Quality (mean_rating),0.479020979020979,22,13
+1,607,validation,20,Original LQ λ=100 (frozen),0.5629370629370629,22,13
+1,607,validation,20,Pure collaborative (ItemKNN cf),0.4825174825174825,22,13
+1,607,validation,20,Blend α=0,0.5629370629370629,22,13
+1,607,validation,20,Blend α=0.1,0.5594405594405595,22,13
+1,607,validation,20,Blend α=0.25,0.5559440559440559,22,13
+1,607,validation,20,Blend α=0.5,0.548951048951049,22,13
+1,607,validation,20,Blend α=1,0.5454545454545454,22,13
+1,610,validation,20,Quality (mean_rating),0.8318015788853541,123,69
+1,610,validation,20,Original LQ λ=100 (frozen),0.7485566160009426,123,69
+1,610,validation,20,Pure collaborative (ItemKNN cf),0.5533168375162012,123,69
+1,610,validation,20,Blend α=0,0.7485566160009426,123,69
+1,610,validation,20,Blend α=0.1,0.7496170613880052,123,69
+1,610,validation,20,Blend α=0.25,0.7505596795098386,123,69
+1,610,validation,20,Blend α=0.5,0.7529162248144221,123,69
+1,610,validation,20,Blend α=1,0.7564510427712973,123,69
+2,4,validation,20,Quality (mean_rating),0.4215070643642072,26,49
+2,4,validation,20,Original LQ λ=100 (frozen),0.49175824175824173,26,49
+2,4,validation,20,Pure collaborative (ItemKNN cf),0.5926216640502355,26,49
+2,4,validation,20,Blend α=0,0.49175824175824173,26,49
+2,4,validation,20,Blend α=0.1,0.49489795918367346,26,49
+2,4,validation,20,Blend α=0.25,0.49960753532182106,26,49
+2,4,validation,20,Blend α=0.5,0.5043171114599686,26,49
+2,4,validation,20,Blend α=1,0.5176609105180534,26,49
+2,11,validation,20,Quality (mean_rating),0.65,8,5
+2,11,validation,20,Original LQ λ=100 (frozen),0.575,8,5
+2,11,validation,20,Pure collaborative (ItemKNN cf),0.65,8,5
+2,11,validation,20,Blend α=0,0.575,8,5
+2,11,validation,20,Blend α=0.1,0.575,8,5
+2,11,validation,20,Blend α=0.25,0.575,8,5
+2,11,validation,20,Blend α=0.5,0.575,8,5
+2,11,validation,20,Blend α=1,0.6,8,5
+2,20,validation,20,Quality (mean_rating),0.7174479166666666,24,32
+2,20,validation,20,Original LQ λ=100 (frozen),0.7955729166666666,24,32
+2,20,validation,20,Pure collaborative (ItemKNN cf),0.5677083333333334,24,32
+2,20,validation,20,Blend α=0,0.7955729166666666,24,32
+2,20,validation,20,Blend α=0.1,0.7942708333333334,24,32
+2,20,validation,20,Blend α=0.25,0.79296875,24,32
+2,20,validation,20,Blend α=0.5,0.7955729166666666,24,32
+2,20,validation,20,Blend α=1,0.7903645833333334,24,32
+2,21,validation,20,Quality (mean_rating),0.5634920634920635,29,63
+2,21,validation,20,Original LQ λ=100 (frozen),0.6929392446633826,29,63
+2,21,validation,20,Pure collaborative (ItemKNN cf),0.6609195402298851,29,63
+2,21,validation,20,Blend α=0,0.6929392446633826,29,63
+2,21,validation,20,Blend α=0.1,0.6995073891625616,29,63
+2,21,validation,20,Blend α=0.25,0.7011494252873564,29,63
+2,21,validation,20,Blend α=0.5,0.7088122605363985,29,63
+2,21,validation,20,Blend α=1,0.7115489874110563,29,63
+2,22,validation,20,Quality (mean_rating),0.6574344023323615,7,49
+2,22,validation,20,Original LQ λ=100 (frozen),0.60932944606414,7,49
+2,22,validation,20,Pure collaborative (ItemKNN cf),0.6268221574344023,7,49
+2,22,validation,20,Blend α=0,0.60932944606414,7,49
+2,22,validation,20,Blend α=0.1,0.60932944606414,7,49
+2,22,validation,20,Blend α=0.25,0.60932944606414,7,49
+2,22,validation,20,Blend α=0.5,0.5947521865889213,7,49
+2,22,validation,20,Blend α=1,0.597667638483965,7,49
+2,28,validation,20,Quality (mean_rating),0.7292069632495164,22,94
+2,28,validation,20,Original LQ λ=100 (frozen),0.7325918762088974,22,94
+2,28,validation,20,Pure collaborative (ItemKNN cf),0.675531914893617,22,94
+2,28,validation,20,Blend α=0,0.7325918762088974,22,94
+2,28,validation,20,Blend α=0.1,0.7287234042553191,22,94
+2,28,validation,20,Blend α=0.25,0.7350096711798839,22,94
+2,28,validation,20,Blend α=0.5,0.7350096711798839,22,94
+2,28,validation,20,Blend α=1,0.7354932301740812,22,94
+2,31,validation,20,Quality (mean_rating),0.5714285714285714,7,5
+2,31,validation,20,Original LQ λ=100 (frozen),0.5714285714285714,7,5
+2,31,validation,20,Pure collaborative (ItemKNN cf),0.5142857142857142,7,5
+2,31,validation,20,Blend α=0,0.5714285714285714,7,5
+2,31,validation,20,Blend α=0.1,0.5714285714285714,7,5
+2,31,validation,20,Blend α=0.25,0.5714285714285714,7,5
+2,31,validation,20,Blend α=0.5,0.5714285714285714,7,5
+2,31,validation,20,Blend α=1,0.5142857142857142,7,5
+2,45,validation,20,Quality (mean_rating),0.8322109988776656,54,33
+2,45,validation,20,Original LQ λ=100 (frozen),0.8742985409652076,54,33
+2,45,validation,20,Pure collaborative (ItemKNN cf),0.7042648709315376,54,33
+2,45,validation,20,Blend α=0,0.8742985409652076,54,33
+2,45,validation,20,Blend α=0.1,0.8754208754208754,54,33
+2,45,validation,20,Blend α=0.25,0.8754208754208754,54,33
+2,45,validation,20,Blend α=0.5,0.8742985409652076,54,33
+2,45,validation,20,Blend α=1,0.8714927048260381,54,33
+2,51,validation,20,Quality (mean_rating),0.6990853658536585,41,40
+2,51,validation,20,Original LQ λ=100 (frozen),0.7146341463414634,41,40
+2,51,validation,20,Pure collaborative (ItemKNN cf),0.5396341463414634,41,40
+2,51,validation,20,Blend α=0,0.7146341463414634,41,40
+2,51,validation,20,Blend α=0.1,0.7146341463414634,41,40
+2,51,validation,20,Blend α=0.25,0.7170731707317073,41,40
+2,51,validation,20,Blend α=0.5,0.7195121951219512,41,40
+2,51,validation,20,Blend α=1,0.7207317073170731,41,40
+2,59,validation,20,Quality (mean_rating),0.6203703703703703,18,6
+2,59,validation,20,Original LQ λ=100 (frozen),0.8055555555555556,18,6
+2,59,validation,20,Pure collaborative (ItemKNN cf),0.5972222222222222,18,6
+2,59,validation,20,Blend α=0,0.8055555555555556,18,6
+2,59,validation,20,Blend α=0.1,0.7962962962962963,18,6
+2,59,validation,20,Blend α=0.25,0.7407407407407407,18,6
+2,59,validation,20,Blend α=0.5,0.6759259259259259,18,6
+2,59,validation,20,Blend α=1,0.6574074074074074,18,6
+2,63,validation,20,Quality (mean_rating),0.8043478260869565,30,23
+2,63,validation,20,Original LQ λ=100 (frozen),0.7739130434782608,30,23
+2,63,validation,20,Pure collaborative (ItemKNN cf),0.5833333333333334,30,23
+2,63,validation,20,Blend α=0,0.7739130434782608,30,23
+2,63,validation,20,Blend α=0.1,0.7739130434782608,30,23
+2,63,validation,20,Blend α=0.25,0.7724637681159421,30,23
+2,63,validation,20,Blend α=0.5,0.7666666666666667,30,23
+2,63,validation,20,Blend α=1,0.763768115942029,30,23
+2,68,validation,20,Quality (mean_rating),0.6622857142857143,70,175
+2,68,validation,20,Original LQ λ=100 (frozen),0.6487755102040816,70,175
+2,68,validation,20,Pure collaborative (ItemKNN cf),0.5760408163265306,70,175
+2,68,validation,20,Blend α=0,0.6487755102040816,70,175
+2,68,validation,20,Blend α=0.1,0.6502448979591837,70,175
+2,68,validation,20,Blend α=0.25,0.6532653061224489,70,175
+2,68,validation,20,Blend α=0.5,0.6580816326530612,70,175
+2,68,validation,20,Blend α=1,0.6589795918367347,70,175
+2,73,validation,20,Quality (mean_rating),0.6521739130434783,23,23
+2,73,validation,20,Original LQ λ=100 (frozen),0.7107750472589792,23,23
+2,73,validation,20,Pure collaborative (ItemKNN cf),0.719281663516068,23,23
+2,73,validation,20,Blend α=0,0.7107750472589792,23,23
+2,73,validation,20,Blend α=0.1,0.7145557655954632,23,23
+2,73,validation,20,Blend α=0.25,0.720226843100189,23,23
+2,73,validation,20,Blend α=0.5,0.724007561436673,23,23
+2,73,validation,20,Blend α=1,0.7277882797731569,23,23
+2,79,validation,20,Quality (mean_rating),0.6363636363636364,11,4
+2,79,validation,20,Original LQ λ=100 (frozen),0.7727272727272727,11,4
+2,79,validation,20,Pure collaborative (ItemKNN cf),0.6931818181818182,11,4
+2,79,validation,20,Blend α=0,0.7727272727272727,11,4
+2,79,validation,20,Blend α=0.1,0.7727272727272727,11,4
+2,79,validation,20,Blend α=0.25,0.75,11,4
+2,79,validation,20,Blend α=0.5,0.75,11,4
+2,79,validation,20,Blend α=1,0.75,11,4
+2,84,validation,20,Quality (mean_rating),0.8799019607843137,34,6
+2,84,validation,20,Original LQ λ=100 (frozen),0.8235294117647058,34,6
+2,84,validation,20,Pure collaborative (ItemKNN cf),0.6568627450980392,34,6
+2,84,validation,20,Blend α=0,0.8235294117647058,34,6
+2,84,validation,20,Blend α=0.1,0.8235294117647058,34,6
+2,84,validation,20,Blend α=0.25,0.8284313725490197,34,6
+2,84,validation,20,Blend α=0.5,0.8382352941176471,34,6
+2,84,validation,20,Blend α=1,0.8529411764705882,34,6
+2,89,validation,20,Quality (mean_rating),0.4192451174017994,49,93
+2,89,validation,20,Original LQ λ=100 (frozen),0.6539389949528198,49,93
+2,89,validation,20,Pure collaborative (ItemKNN cf),0.38632872503840243,49,93
+2,89,validation,20,Blend α=0,0.6539389949528198,49,93
+2,89,validation,20,Blend α=0.1,0.6506473557164801,49,93
+2,89,validation,20,Blend α=0.25,0.6473557164801405,49,93
+2,89,validation,20,Blend α=0.5,0.6372613561553654,49,93
+2,89,validation,20,Blend α=1,0.6155365371955234,49,93
+2,108,validation,20,Quality (mean_rating),0.9,10,7
+2,108,validation,20,Original LQ λ=100 (frozen),0.8428571428571429,10,7
+2,108,validation,20,Pure collaborative (ItemKNN cf),0.7142857142857143,10,7
+2,108,validation,20,Blend α=0,0.8428571428571429,10,7
+2,108,validation,20,Blend α=0.1,0.8285714285714286,10,7
+2,108,validation,20,Blend α=0.25,0.8285714285714286,10,7
+2,108,validation,20,Blend α=0.5,0.8285714285714286,10,7
+2,108,validation,20,Blend α=1,0.8714285714285714,10,7
+2,111,validation,20,Quality (mean_rating),0.5819563780568408,51,89
+2,111,validation,20,Original LQ λ=100 (frozen),0.6071821987221855,51,89
+2,111,validation,20,Pure collaborative (ItemKNN cf),0.4965851509142983,51,89
+2,111,validation,20,Blend α=0,0.6071821987221855,51,89
+2,111,validation,20,Blend α=0.1,0.6074025115664243,51,89
+2,111,validation,20,Blend α=0.25,0.608944701476096,51,89
+2,111,validation,20,Blend α=0.5,0.6142322097378277,51,89
+2,111,validation,20,Blend α=1,0.610266578541529,51,89
+2,116,validation,20,Quality (mean_rating),0.40384615384615385,8,13
+2,116,validation,20,Original LQ λ=100 (frozen),0.46153846153846156,8,13
+2,116,validation,20,Pure collaborative (ItemKNN cf),0.41346153846153844,8,13
+2,116,validation,20,Blend α=0,0.46153846153846156,8,13
+2,116,validation,20,Blend α=0.1,0.5096153846153846,8,13
+2,116,validation,20,Blend α=0.25,0.49038461538461536,8,13
+2,116,validation,20,Blend α=0.5,0.5,8,13
+2,116,validation,20,Blend α=1,0.49038461538461536,8,13
+2,135,validation,20,Quality (mean_rating),0.8362369337979094,35,41
+2,135,validation,20,Original LQ λ=100 (frozen),0.8062717770034843,35,41
+2,135,validation,20,Pure collaborative (ItemKNN cf),0.6362369337979094,35,41
+2,135,validation,20,Blend α=0,0.8062717770034843,35,41
+2,135,validation,20,Blend α=0.1,0.8034843205574913,35,41
+2,135,validation,20,Blend α=0.25,0.8034843205574913,35,41
+2,135,validation,20,Blend α=0.5,0.802787456445993,35,41
+2,135,validation,20,Blend α=1,0.7916376306620209,35,41
+2,143,validation,20,Quality (mean_rating),0.2744360902255639,7,19
+2,143,validation,20,Original LQ λ=100 (frozen),0.24060150375939848,7,19
+2,143,validation,20,Pure collaborative (ItemKNN cf),0.42105263157894735,7,19
+2,143,validation,20,Blend α=0,0.24060150375939848,7,19
+2,143,validation,20,Blend α=0.1,0.23308270676691728,7,19
+2,143,validation,20,Blend α=0.25,0.22556390977443608,7,19
+2,143,validation,20,Blend α=0.5,0.24060150375939848,7,19
+2,143,validation,20,Blend α=1,0.24812030075187969,7,19
+2,144,validation,20,Quality (mean_rating),0.7575757575757576,11,3
+2,144,validation,20,Original LQ λ=100 (frozen),0.8787878787878788,11,3
+2,144,validation,20,Pure collaborative (ItemKNN cf),0.5757575757575758,11,3
+2,144,validation,20,Blend α=0,0.8787878787878788,11,3
+2,144,validation,20,Blend α=0.1,0.8181818181818182,11,3
+2,144,validation,20,Blend α=0.25,0.7575757575757576,11,3
+2,144,validation,20,Blend α=0.5,0.7575757575757576,11,3
+2,144,validation,20,Blend α=1,0.6666666666666666,11,3
+2,156,validation,20,Quality (mean_rating),0.7365677626303128,43,29
+2,156,validation,20,Original LQ λ=100 (frozen),0.7241379310344828,43,29
+2,156,validation,20,Pure collaborative (ItemKNN cf),0.6054530874097834,43,29
+2,156,validation,20,Blend α=0,0.7241379310344828,43,29
+2,156,validation,20,Blend α=0.1,0.7257417802726543,43,29
+2,156,validation,20,Blend α=0.25,0.7249398556535686,43,29
+2,156,validation,20,Blend α=0.5,0.7265437048917401,43,29
+2,156,validation,20,Blend α=1,0.7281475541299118,43,29
+2,159,validation,20,Quality (mean_rating),0.43154761904761907,8,21
+2,159,validation,20,Original LQ λ=100 (frozen),0.40476190476190477,8,21
+2,159,validation,20,Pure collaborative (ItemKNN cf),0.5892857142857143,8,21
+2,159,validation,20,Blend α=0,0.40476190476190477,8,21
+2,159,validation,20,Blend α=0.1,0.43452380952380953,8,21
+2,159,validation,20,Blend α=0.25,0.4583333333333333,8,21
+2,159,validation,20,Blend α=0.5,0.49404761904761907,8,21
+2,159,validation,20,Blend α=1,0.5238095238095238,8,21
+2,183,validation,20,Quality (mean_rating),0.6875,8,4
+2,183,validation,20,Original LQ λ=100 (frozen),0.6875,8,4
+2,183,validation,20,Pure collaborative (ItemKNN cf),0.453125,8,4
+2,183,validation,20,Blend α=0,0.6875,8,4
+2,183,validation,20,Blend α=0.1,0.6875,8,4
+2,183,validation,20,Blend α=0.25,0.65625,8,4
+2,183,validation,20,Blend α=0.5,0.53125,8,4
+2,183,validation,20,Blend α=1,0.5,8,4
+2,195,validation,20,Quality (mean_rating),0.6436363636363637,22,25
+2,195,validation,20,Original LQ λ=100 (frozen),0.6563636363636364,22,25
+2,195,validation,20,Pure collaborative (ItemKNN cf),0.7,22,25
+2,195,validation,20,Blend α=0,0.6563636363636364,22,25
+2,195,validation,20,Blend α=0.1,0.6654545454545454,22,25
+2,195,validation,20,Blend α=0.25,0.6745454545454546,22,25
+2,195,validation,20,Blend α=0.5,0.6890909090909091,22,25
+2,195,validation,20,Blend α=1,0.6963636363636364,22,25
+2,198,validation,20,Quality (mean_rating),0.6684782608695652,24,46
+2,198,validation,20,Original LQ λ=100 (frozen),0.7327898550724637,24,46
+2,198,validation,20,Pure collaborative (ItemKNN cf),0.6281702898550725,24,46
+2,198,validation,20,Blend α=0,0.7327898550724637,24,46
+2,198,validation,20,Blend α=0.1,0.7336956521739131,24,46
+2,198,validation,20,Blend α=0.25,0.7255434782608695,24,46
+2,198,validation,20,Blend α=0.5,0.7047101449275363,24,46
+2,198,validation,20,Blend α=1,0.6938405797101449,24,46
+2,203,validation,20,Quality (mean_rating),0.7333333333333333,5,3
+2,203,validation,20,Original LQ λ=100 (frozen),0.8,5,3
+2,203,validation,20,Pure collaborative (ItemKNN cf),0.8,5,3
+2,203,validation,20,Blend α=0,0.8,5,3
+2,203,validation,20,Blend α=0.1,0.8,5,3
+2,203,validation,20,Blend α=0.25,0.8,5,3
+2,203,validation,20,Blend α=0.5,0.8666666666666667,5,3
+2,203,validation,20,Blend α=1,0.8666666666666667,5,3
+2,210,validation,20,Quality (mean_rating),0.7198067632850241,23,9
+2,210,validation,20,Original LQ λ=100 (frozen),0.8019323671497585,23,9
+2,210,validation,20,Pure collaborative (ItemKNN cf),0.7608695652173914,23,9
+2,210,validation,20,Blend α=0,0.8019323671497585,23,9
+2,210,validation,20,Blend α=0.1,0.8164251207729468,23,9
+2,210,validation,20,Blend α=0.25,0.8164251207729468,23,9
+2,210,validation,20,Blend α=0.5,0.8164251207729468,23,9
+2,210,validation,20,Blend α=1,0.8164251207729468,23,9
+2,234,validation,20,Quality (mean_rating),0.7559523809523809,21,36
+2,234,validation,20,Original LQ λ=100 (frozen),0.7341269841269841,21,36
+2,234,validation,20,Pure collaborative (ItemKNN cf),0.673941798941799,21,36
+2,234,validation,20,Blend α=0,0.7341269841269841,21,36
+2,234,validation,20,Blend α=0.1,0.7433862433862434,21,36
+2,234,validation,20,Blend α=0.25,0.746031746031746,21,36
+2,234,validation,20,Blend α=0.5,0.7526455026455027,21,36
+2,234,validation,20,Blend α=1,0.7592592592592593,21,36
+2,240,validation,20,Quality (mean_rating),0.22916666666666666,16,3
+2,240,validation,20,Original LQ λ=100 (frozen),0.5208333333333334,16,3
+2,240,validation,20,Pure collaborative (ItemKNN cf),0.4791666666666667,16,3
+2,240,validation,20,Blend α=0,0.5208333333333334,16,3
+2,240,validation,20,Blend α=0.1,0.5416666666666666,16,3
+2,240,validation,20,Blend α=0.25,0.5833333333333334,16,3
+2,240,validation,20,Blend α=0.5,0.5833333333333334,16,3
+2,240,validation,20,Blend α=1,0.6041666666666666,16,3
+2,282,validation,20,Quality (mean_rating),0.8243243243243243,37,7
+2,282,validation,20,Original LQ λ=100 (frozen),0.861003861003861,37,7
+2,282,validation,20,Pure collaborative (ItemKNN cf),0.8667953667953668,37,7
+2,282,validation,20,Blend α=0,0.861003861003861,37,7
+2,282,validation,20,Blend α=0.1,0.8648648648648649,37,7
+2,282,validation,20,Blend α=0.25,0.8764478764478765,37,7
+2,282,validation,20,Blend α=0.5,0.888030888030888,37,7
+2,282,validation,20,Blend α=1,0.9111969111969112,37,7
+2,294,validation,20,Quality (mean_rating),0.7664884135472371,22,204
+2,294,validation,20,Original LQ λ=100 (frozen),0.7524509803921569,22,204
+2,294,validation,20,Pure collaborative (ItemKNN cf),0.6772504456327986,22,204
+2,294,validation,20,Blend α=0,0.7524509803921569,22,204
+2,294,validation,20,Blend α=0.1,0.7528966131907309,22,204
+2,294,validation,20,Blend α=0.25,0.7560160427807486,22,204
+2,294,validation,20,Blend α=0.5,0.7580213903743316,22,204
+2,294,validation,20,Blend α=1,0.7584670231729055,22,204
+2,295,validation,20,Quality (mean_rating),0.85,5,8
+2,295,validation,20,Original LQ λ=100 (frozen),0.85,5,8
+2,295,validation,20,Pure collaborative (ItemKNN cf),0.85,5,8
+2,295,validation,20,Blend α=0,0.85,5,8
+2,295,validation,20,Blend α=0.1,0.875,5,8
+2,295,validation,20,Blend α=0.25,0.875,5,8
+2,295,validation,20,Blend α=0.5,0.9,5,8
+2,295,validation,20,Blend α=1,0.9,5,8
+2,304,validation,20,Quality (mean_rating),0.5809659090909091,32,22
+2,304,validation,20,Original LQ λ=100 (frozen),0.6022727272727273,32,22
+2,304,validation,20,Pure collaborative (ItemKNN cf),0.6605113636363636,32,22
+2,304,validation,20,Blend α=0,0.6022727272727273,32,22
+2,304,validation,20,Blend α=0.1,0.6065340909090909,32,22
+2,304,validation,20,Blend α=0.25,0.6107954545454546,32,22
+2,304,validation,20,Blend α=0.5,0.625,32,22
+2,304,validation,20,Blend α=1,0.6363636363636364,32,22
+2,317,validation,20,Quality (mean_rating),0.7025691699604744,22,23
+2,317,validation,20,Original LQ λ=100 (frozen),0.6393280632411067,22,23
+2,317,validation,20,Pure collaborative (ItemKNN cf),0.682806324110672,22,23
+2,317,validation,20,Blend α=0,0.6393280632411067,22,23
+2,317,validation,20,Blend α=0.1,0.6511857707509882,22,23
+2,317,validation,20,Blend α=0.25,0.6669960474308301,22,23
+2,317,validation,20,Blend α=0.5,0.6650197628458498,22,23
+2,317,validation,20,Blend α=1,0.6907114624505929,22,23
+2,339,validation,20,Quality (mean_rating),0.3915094339622642,53,4
+2,339,validation,20,Original LQ λ=100 (frozen),0.5471698113207547,53,4
+2,339,validation,20,Pure collaborative (ItemKNN cf),0.7311320754716981,53,4
+2,339,validation,20,Blend α=0,0.5471698113207547,53,4
+2,339,validation,20,Blend α=0.1,0.5613207547169812,53,4
+2,339,validation,20,Blend α=0.25,0.5990566037735849,53,4
+2,339,validation,20,Blend α=0.5,0.6132075471698113,53,4
+2,339,validation,20,Blend α=1,0.5990566037735849,53,4
+2,356,validation,20,Quality (mean_rating),0.7210526315789474,38,5
+2,356,validation,20,Original LQ λ=100 (frozen),0.6789473684210526,38,5
+2,356,validation,20,Pure collaborative (ItemKNN cf),0.6421052631578947,38,5
+2,356,validation,20,Blend α=0,0.6789473684210526,38,5
+2,356,validation,20,Blend α=0.1,0.6736842105263158,38,5
+2,356,validation,20,Blend α=0.25,0.6684210526315789,38,5
+2,356,validation,20,Blend α=0.5,0.6789473684210526,38,5
+2,356,validation,20,Blend α=1,0.6789473684210526,38,5
+2,367,validation,20,Quality (mean_rating),0.5418060200668896,26,23
+2,367,validation,20,Original LQ λ=100 (frozen),0.5,26,23
+2,367,validation,20,Pure collaborative (ItemKNN cf),0.5259197324414716,26,23
+2,367,validation,20,Blend α=0,0.5,26,23
+2,367,validation,20,Blend α=0.1,0.5033444816053512,26,23
+2,367,validation,20,Blend α=0.25,0.5,26,23
+2,367,validation,20,Blend α=0.5,0.5050167224080268,26,23
+2,367,validation,20,Blend α=1,0.5033444816053512,26,23
+2,368,validation,20,Quality (mean_rating),0.9168103448275862,16,145
+2,368,validation,20,Original LQ λ=100 (frozen),0.9366379310344828,16,145
+2,368,validation,20,Pure collaborative (ItemKNN cf),0.8243534482758621,16,145
+2,368,validation,20,Blend α=0,0.9366379310344828,16,145
+2,368,validation,20,Blend α=0.1,0.9327586206896552,16,145
+2,368,validation,20,Blend α=0.25,0.9301724137931034,16,145
+2,368,validation,20,Blend α=0.5,0.9275862068965517,16,145
+2,368,validation,20,Blend α=1,0.9202586206896551,16,145
+2,377,validation,20,Quality (mean_rating),0.634453781512605,17,7
+2,377,validation,20,Original LQ λ=100 (frozen),0.5546218487394958,17,7
+2,377,validation,20,Pure collaborative (ItemKNN cf),0.6638655462184874,17,7
+2,377,validation,20,Blend α=0,0.5546218487394958,17,7
+2,377,validation,20,Blend α=0.1,0.5630252100840336,17,7
+2,377,validation,20,Blend α=0.25,0.5714285714285714,17,7
+2,377,validation,20,Blend α=0.5,0.5714285714285714,17,7
+2,377,validation,20,Blend α=1,0.5798319327731093,17,7
+2,381,validation,20,Quality (mean_rating),0.7528393726338561,43,43
+2,381,validation,20,Original LQ λ=100 (frozen),0.7971876690102758,43,43
+2,381,validation,20,Pure collaborative (ItemKNN cf),0.7587885343428881,43,43
+2,381,validation,20,Blend α=0,0.7971876690102758,43,43
+2,381,validation,20,Blend α=0.1,0.803677663601947,43,43
+2,381,validation,20,Blend α=0.25,0.8090859924283397,43,43
+2,381,validation,20,Blend α=0.5,0.8177393185505679,43,43
+2,381,validation,20,Blend α=1,0.8171984856679286,43,43
+2,382,validation,20,Quality (mean_rating),0.8333333333333334,22,42
+2,382,validation,20,Original LQ λ=100 (frozen),0.9913419913419913,22,42
+2,382,validation,20,Pure collaborative (ItemKNN cf),0.8825757575757576,22,42
+2,382,validation,20,Blend α=0,0.9913419913419913,22,42
+2,382,validation,20,Blend α=0.1,0.9913419913419913,22,42
+2,382,validation,20,Blend α=0.25,0.9935064935064936,22,42
+2,382,validation,20,Blend α=0.5,0.9935064935064936,22,42
+2,382,validation,20,Blend α=1,0.9935064935064936,22,42
+2,398,validation,20,Quality (mean_rating),0.7857142857142857,7,3
+2,398,validation,20,Original LQ λ=100 (frozen),0.7619047619047619,7,3
+2,398,validation,20,Pure collaborative (ItemKNN cf),0.7857142857142857,7,3
+2,398,validation,20,Blend α=0,0.7619047619047619,7,3
+2,398,validation,20,Blend α=0.1,0.7619047619047619,7,3
+2,398,validation,20,Blend α=0.25,0.7619047619047619,7,3
+2,398,validation,20,Blend α=0.5,0.7619047619047619,7,3
+2,398,validation,20,Blend α=1,0.7619047619047619,7,3
+2,408,validation,20,Quality (mean_rating),0.3968253968253968,21,3
+2,408,validation,20,Original LQ λ=100 (frozen),0.2857142857142857,21,3
+2,408,validation,20,Pure collaborative (ItemKNN cf),0.5476190476190477,21,3
+2,408,validation,20,Blend α=0,0.2857142857142857,21,3
+2,408,validation,20,Blend α=0.1,0.2857142857142857,21,3
+2,408,validation,20,Blend α=0.25,0.30158730158730157,21,3
+2,408,validation,20,Blend α=0.5,0.31746031746031744,21,3
+2,408,validation,20,Blend α=1,0.3492063492063492,21,3
+2,414,validation,20,Quality (mean_rating),0.7486861411231159,245,459
+2,414,validation,20,Original LQ λ=100 (frozen),0.7399759903961585,245,459
+2,414,validation,20,Pure collaborative (ItemKNN cf),0.5650971499710995,245,459
+2,414,validation,20,Blend α=0,0.7399759903961585,245,459
+2,414,validation,20,Blend α=0.1,0.7406429238362011,245,459
+2,414,validation,20,Blend α=0.25,0.7412298252634387,245,459
+2,414,validation,20,Blend α=0.5,0.7427682183984705,245,459
+2,414,validation,20,Blend α=1,0.7448312658396692,245,459
+2,424,validation,20,Quality (mean_rating),0.5833333333333334,12,9
+2,424,validation,20,Original LQ λ=100 (frozen),0.6851851851851852,12,9
+2,424,validation,20,Pure collaborative (ItemKNN cf),0.6111111111111112,12,9
+2,424,validation,20,Blend α=0,0.6851851851851852,12,9
+2,424,validation,20,Blend α=0.1,0.6759259259259259,12,9
+2,424,validation,20,Blend α=0.25,0.6574074074074074,12,9
+2,424,validation,20,Blend α=0.5,0.6296296296296297,12,9
+2,424,validation,20,Blend α=1,0.6203703703703703,12,9
+2,427,validation,20,Quality (mean_rating),0.8473684210526315,5,19
+2,427,validation,20,Original LQ λ=100 (frozen),0.8315789473684211,5,19
+2,427,validation,20,Pure collaborative (ItemKNN cf),0.7421052631578947,5,19
+2,427,validation,20,Blend α=0,0.8315789473684211,5,19
+2,427,validation,20,Blend α=0.1,0.8526315789473684,5,19
+2,427,validation,20,Blend α=0.25,0.8631578947368421,5,19
+2,427,validation,20,Blend α=0.5,0.8631578947368421,5,19
+2,427,validation,20,Blend α=1,0.8631578947368421,5,19
+2,437,validation,20,Quality (mean_rating),0.9133333333333333,15,10
+2,437,validation,20,Original LQ λ=100 (frozen),0.8666666666666667,15,10
+2,437,validation,20,Pure collaborative (ItemKNN cf),0.7133333333333334,15,10
+2,437,validation,20,Blend α=0,0.8666666666666667,15,10
+2,437,validation,20,Blend α=0.1,0.88,15,10
+2,437,validation,20,Blend α=0.25,0.9,15,10
+2,437,validation,20,Blend α=0.5,0.9,15,10
+2,437,validation,20,Blend α=1,0.9,15,10
+2,446,validation,20,Quality (mean_rating),0.8909090909090909,5,11
+2,446,validation,20,Original LQ λ=100 (frozen),0.8909090909090909,5,11
+2,446,validation,20,Pure collaborative (ItemKNN cf),0.6727272727272727,5,11
+2,446,validation,20,Blend α=0,0.8909090909090909,5,11
+2,446,validation,20,Blend α=0.1,0.8727272727272727,5,11
+2,446,validation,20,Blend α=0.25,0.8363636363636363,5,11
+2,446,validation,20,Blend α=0.5,0.8,5,11
+2,446,validation,20,Blend α=1,0.7818181818181819,5,11
+2,462,validation,20,Quality (mean_rating),0.5634249471458774,43,77
+2,462,validation,20,Original LQ λ=100 (frozen),0.626698882512836,43,77
+2,462,validation,20,Pure collaborative (ItemKNN cf),0.47130776200543645,43,77
+2,462,validation,20,Blend α=0,0.626698882512836,43,77
+2,462,validation,20,Blend α=0.1,0.6239806704922984,43,77
+2,462,validation,20,Blend α=0.25,0.6230745998187859,43,77
+2,462,validation,20,Blend α=0.5,0.6194503171247357,43,77
+2,462,validation,20,Blend α=1,0.6155240108728481,43,77
+2,464,validation,20,Quality (mean_rating),0.7647058823529411,16,17
+2,464,validation,20,Original LQ λ=100 (frozen),0.7720588235294118,16,17
+2,464,validation,20,Pure collaborative (ItemKNN cf),0.7316176470588235,16,17
+2,464,validation,20,Blend α=0,0.7720588235294118,16,17
+2,464,validation,20,Blend α=0.1,0.7830882352941176,16,17
+2,464,validation,20,Blend α=0.25,0.7794117647058824,16,17
+2,464,validation,20,Blend α=0.5,0.7757352941176471,16,17
+2,464,validation,20,Blend α=1,0.7683823529411765,16,17
+2,466,validation,20,Quality (mean_rating),0.5111111111111111,15,3
+2,466,validation,20,Original LQ λ=100 (frozen),0.5111111111111111,15,3
+2,466,validation,20,Pure collaborative (ItemKNN cf),0.5777777777777777,15,3
+2,466,validation,20,Blend α=0,0.5111111111111111,15,3
+2,466,validation,20,Blend α=0.1,0.5777777777777777,15,3
+2,466,validation,20,Blend α=0.25,0.5777777777777777,15,3
+2,466,validation,20,Blend α=0.5,0.5555555555555556,15,3
+2,466,validation,20,Blend α=1,0.5333333333333333,15,3
+2,482,validation,20,Quality (mean_rating),0.44345238095238093,14,24
+2,482,validation,20,Original LQ λ=100 (frozen),0.8273809523809523,14,24
+2,482,validation,20,Pure collaborative (ItemKNN cf),0.7678571428571429,14,24
+2,482,validation,20,Blend α=0,0.8273809523809523,14,24
+2,482,validation,20,Blend α=0.1,0.8333333333333334,14,24
+2,482,validation,20,Blend α=0.25,0.8422619047619048,14,24
+2,482,validation,20,Blend α=0.5,0.8541666666666666,14,24
+2,482,validation,20,Blend α=1,0.8779761904761905,14,24
+2,486,validation,20,Quality (mean_rating),1.0,7,3
+2,486,validation,20,Original LQ λ=100 (frozen),1.0,7,3
+2,486,validation,20,Pure collaborative (ItemKNN cf),1.0,7,3
+2,486,validation,20,Blend α=0,1.0,7,3
+2,486,validation,20,Blend α=0.1,1.0,7,3
+2,486,validation,20,Blend α=0.25,1.0,7,3
+2,486,validation,20,Blend α=0.5,1.0,7,3
+2,486,validation,20,Blend α=1,1.0,7,3
+2,490,validation,20,Quality (mean_rating),0.9495798319327731,7,17
+2,490,validation,20,Original LQ λ=100 (frozen),0.9915966386554622,7,17
+2,490,validation,20,Pure collaborative (ItemKNN cf),0.8571428571428571,7,17
+2,490,validation,20,Blend α=0,0.9915966386554622,7,17
+2,490,validation,20,Blend α=0.1,0.9915966386554622,7,17
+2,490,validation,20,Blend α=0.25,0.9915966386554622,7,17
+2,490,validation,20,Blend α=0.5,0.9915966386554622,7,17
+2,490,validation,20,Blend α=1,0.9915966386554622,7,17
+2,497,validation,20,Quality (mean_rating),0.36,5,10
+2,497,validation,20,Original LQ λ=100 (frozen),0.5,5,10
+2,497,validation,20,Pure collaborative (ItemKNN cf),0.48,5,10
+2,497,validation,20,Blend α=0,0.5,5,10
+2,497,validation,20,Blend α=0.1,0.48,5,10
+2,497,validation,20,Blend α=0.25,0.48,5,10
+2,497,validation,20,Blend α=0.5,0.48,5,10
+2,497,validation,20,Blend α=1,0.44,5,10
+2,510,validation,20,Quality (mean_rating),0.784,5,25
+2,510,validation,20,Original LQ λ=100 (frozen),0.728,5,25
+2,510,validation,20,Pure collaborative (ItemKNN cf),0.8,5,25
+2,510,validation,20,Blend α=0,0.728,5,25
+2,510,validation,20,Blend α=0.1,0.728,5,25
+2,510,validation,20,Blend α=0.25,0.728,5,25
+2,510,validation,20,Blend α=0.5,0.728,5,25
+2,510,validation,20,Blend α=1,0.72,5,25
+2,522,validation,20,Quality (mean_rating),0.9049145299145299,26,18
+2,522,validation,20,Original LQ λ=100 (frozen),0.8141025641025641,26,18
+2,522,validation,20,Pure collaborative (ItemKNN cf),0.8814102564102564,26,18
+2,522,validation,20,Blend α=0,0.8141025641025641,26,18
+2,522,validation,20,Blend α=0.1,0.8311965811965812,26,18
+2,522,validation,20,Blend α=0.25,0.8461538461538461,26,18
+2,522,validation,20,Blend α=0.5,0.8547008547008547,26,18
+2,522,validation,20,Blend α=1,0.8696581196581197,26,18
+2,527,validation,20,Quality (mean_rating),0.5059523809523809,28,9
+2,527,validation,20,Original LQ λ=100 (frozen),0.6190476190476191,28,9
+2,527,validation,20,Pure collaborative (ItemKNN cf),0.6507936507936508,28,9
+2,527,validation,20,Blend α=0,0.6190476190476191,28,9
+2,527,validation,20,Blend α=0.1,0.6071428571428571,28,9
+2,527,validation,20,Blend α=0.25,0.5992063492063492,28,9
+2,527,validation,20,Blend α=0.5,0.5912698412698413,28,9
+2,527,validation,20,Blend α=1,0.6150793650793651,28,9
+2,537,validation,20,Quality (mean_rating),0.42857142857142855,7,4
+2,537,validation,20,Original LQ λ=100 (frozen),0.5,7,4
+2,537,validation,20,Pure collaborative (ItemKNN cf),0.6607142857142857,7,4
+2,537,validation,20,Blend α=0,0.5,7,4
+2,537,validation,20,Blend α=0.1,0.5,7,4
+2,537,validation,20,Blend α=0.25,0.5357142857142857,7,4
+2,537,validation,20,Blend α=0.5,0.5714285714285714,7,4
+2,537,validation,20,Blend α=1,0.6071428571428571,7,4
+2,561,validation,20,Quality (mean_rating),0.7616161616161616,36,55
+2,561,validation,20,Original LQ λ=100 (frozen),0.797979797979798,36,55
+2,561,validation,20,Pure collaborative (ItemKNN cf),0.8333333333333334,36,55
+2,561,validation,20,Blend α=0,0.797979797979798,36,55
+2,561,validation,20,Blend α=0.1,0.8055555555555556,36,55
+2,561,validation,20,Blend α=0.25,0.8161616161616162,36,55
+2,561,validation,20,Blend α=0.5,0.8242424242424242,36,55
+2,561,validation,20,Blend α=1,0.8328282828282828,36,55
+2,570,validation,20,Quality (mean_rating),0.9560439560439561,13,7
+2,570,validation,20,Original LQ λ=100 (frozen),0.967032967032967,13,7
+2,570,validation,20,Pure collaborative (ItemKNN cf),0.8351648351648352,13,7
+2,570,validation,20,Blend α=0,0.967032967032967,13,7
+2,570,validation,20,Blend α=0.1,0.967032967032967,13,7
+2,570,validation,20,Blend α=0.25,0.978021978021978,13,7
+2,570,validation,20,Blend α=0.5,0.989010989010989,13,7
+2,570,validation,20,Blend α=1,0.967032967032967,13,7
+2,572,validation,20,Quality (mean_rating),0.7980769230769231,24,13
+2,572,validation,20,Original LQ λ=100 (frozen),0.7756410256410257,24,13
+2,572,validation,20,Pure collaborative (ItemKNN cf),0.7307692307692307,24,13
+2,572,validation,20,Blend α=0,0.7756410256410257,24,13
+2,572,validation,20,Blend α=0.1,0.782051282051282,24,13
+2,572,validation,20,Blend α=0.25,0.7852564102564102,24,13
+2,572,validation,20,Blend α=0.5,0.7884615384615384,24,13
+2,572,validation,20,Blend α=1,0.7884615384615384,24,13
+2,603,validation,20,Quality (mean_rating),0.6667015761637953,113,169
+2,603,validation,20,Original LQ λ=100 (frozen),0.6382416086296276,113,169
+2,603,validation,20,Pure collaborative (ItemKNN cf),0.5038225899355919,113,169
+2,603,validation,20,Blend α=0,0.6382416086296276,113,169
+2,603,validation,20,Blend α=0.1,0.6390270723150233,113,169
+2,603,validation,20,Blend α=0.25,0.6396030790176468,113,169
+2,603,validation,20,Blend α=0.5,0.641278734879824,113,169
+2,603,validation,20,Blend α=1,0.639864900246112,113,169
+2,607,validation,20,Quality (mean_rating),0.534965034965035,22,13
+2,607,validation,20,Original LQ λ=100 (frozen),0.5454545454545454,22,13
+2,607,validation,20,Pure collaborative (ItemKNN cf),0.486013986013986,22,13
+2,607,validation,20,Blend α=0,0.5454545454545454,22,13
+2,607,validation,20,Blend α=0.1,0.541958041958042,22,13
+2,607,validation,20,Blend α=0.25,0.5524475524475524,22,13
+2,607,validation,20,Blend α=0.5,0.5524475524475524,22,13
+2,607,validation,20,Blend α=1,0.5384615384615384,22,13
+2,610,validation,20,Quality (mean_rating),0.8401084010840109,123,69
+2,610,validation,20,Original LQ λ=100 (frozen),0.7668198421114646,123,69
+2,610,validation,20,Pure collaborative (ItemKNN cf),0.6130552609873925,123,69
+2,610,validation,20,Blend α=0,0.7668198421114646,123,69
+2,610,validation,20,Blend α=0.1,0.7701190055378815,123,69
+2,610,validation,20,Blend α=0.25,0.7735359962295275,123,69
+2,610,validation,20,Blend α=0.5,0.7814304229998822,123,69
+2,610,validation,20,Blend α=1,0.788735713444091,123,69

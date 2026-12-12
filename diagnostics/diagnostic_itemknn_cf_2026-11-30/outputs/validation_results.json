@@ -1,0 +1,340 @@
+{
+  "run_at": "2026-11-30 20:27:42",
+  "design_sha256": "cea912a102b2cdc66294c4a857e2414d091d9a9c79d66848c4db6611bd16cbe0",
+  "scales": {
+    "lq_scale": 0.5550567282560643,
+    "cf_scale": 0.02138172916962283,
+    "ratio_lq_over_cf": 25.95939382885072,
+    "zero_variance_guard_triggered": false,
+    "n_rows": 12517,
+    "n_users": 130,
+    "fold_matrices": {
+      "0": {
+        "matrix_users": 258,
+        "items": 3425
+      },
+      "1": {
+        "matrix_users": 259,
+        "items": 2943
+      },
+      "2": {
+        "matrix_users": 258,
+        "items": 3409
+      },
+      "3": {
+        "matrix_users": 258,
+        "items": 3345
+      },
+      "4": {
+        "matrix_users": 259,
+        "items": 3446
+      }
+    },
+    "rows_cf_positive_share": 0.5256850683071024,
+    "rows_candidate_known_share": 0.7981145641926979,
+    "support_movies_known_share": 0.9061538461538461,
+    "users_with_some_cf_positive": 129,
+    "lq_mean": 3.628984580969857,
+    "cf_mean": 0.011423044453650916,
+    "cf_max": 0.24426506347862778,
+    "inference_matrix": {
+      "users": 323,
+      "items": 3674,
+      "likes": 16976,
+      "items_with_50_neighbours": 3363,
+      "items_with_no_positive_neighbour": 0,
+      "median_neighbours": 50.0
+    }
+  },
+  "n_validation_users": 67,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "lq_dev_from_frozen": 1.1102230246251565e-16,
+  "means_full_precision": {
+    "Blend \u03b1=0": 0.7145802688566542,
+    "Blend \u03b1=0.1": 0.7170054865646751,
+    "Blend \u03b1=0.25": 0.7199331183878347,
+    "Blend \u03b1=0.5": 0.7210831725819501,
+    "Blend \u03b1=1": 0.7199867870848923,
+    "Original LQ \u03bb=100 (frozen)": 0.7145802688566542,
+    "Pure collaborative (ItemKNN cf)": 0.6557531770382713,
+    "Quality (mean_rating)": 0.6869521981428919
+  },
+  "alpha_means": {
+    "0": 0.7145802688566542,
+    "0.1": 0.7170054865646751,
+    "0.25": 0.7199331183878347,
+    "0.5": 0.7210831725819501,
+    "1": 0.7199867870848923
+  },
+  "selected_alpha": 0.5,
+  "selected_gain_vs_lq": 0.006502903725295939,
+  "verdict": "potentially useful exploratory gain requiring fresh confirmation",
+  "selected_vs_lq": {
+    "a": "Blend \u03b1=0.5",
+    "b": "Original LQ \u03bb=100 (frozen)",
+    "budget": null,
+    "n_users": 67,
+    "mean_diff": 0.006502903725295706,
+    "sd": 0.03267830666742248,
+    "se": 0.003992290568063949,
+    "ci_t": [
+      -0.0014816774108321919,
+      0.014487484861423604
+    ],
+    "ci_boot": [
+      -0.0016553101490676641,
+      0.013931131267091893
+    ],
+    "a_better": 45,
+    "b_better": 18,
+    "ties": 4
+  },
+  "comparisons": [
+    {
+      "a": "Pure collaborative (ItemKNN cf)",
+      "b": "Original LQ \u03bb=100 (frozen)",
+      "budget": null,
+      "n_users": 67,
+      "mean_diff": -0.05882709181838312,
+      "sd": 0.09956491266352072,
+      "se": 0.012163790057486383,
+      "ci_t": [
+        -0.08315467193335589,
+        -0.034499511703410354
+      ],
+      "ci_boot": [
+        -0.08300893530696421,
+        -0.03580811903138133
+      ],
+      "a_better": 16,
+      "b_better": 50,
+      "ties": 1
+    },
+    {
+      "a": "Blend \u03b1=0.1",
+      "b": "Original LQ \u03bb=100 (frozen)",
+      "budget": null,
+      "n_users": 67,
+      "mean_diff": 0.0024252177080209265,
+      "sd": 0.011446781334054933,
+      "se": 0.0013984469152496172,
+      "ci_t": [
+        -0.0003716761224783079,
+        0.0052221115385201605
+      ],
+      "ci_boot": [
+        -0.0004905764956655427,
+        0.004946604033447873
+      ],
+      "a_better": 44,
+      "b_better": 15,
+      "ties": 8
+    },
+    {
+      "a": "Blend \u03b1=0.25",
+      "b": "Original LQ \u03bb=100 (frozen)",
+      "budget": null,
+      "n_users": 67,
+      "mean_diff": 0.00535284953118049,
+      "sd": 0.022011143962889487,
+      "se": 0.002689089227592851,
+      "ci_t": [
+        -2.5328924005211563e-05,
+        0.01073102798636619
+      ],
+      "ci_boot": [
+        -0.00017812827526046988,
+        0.010349426862607392
+      ],
+      "a_better": 46,
+      "b_better": 16,
+      "ties": 5
+    },
+    {
+      "a": "Blend \u03b1=0.5",
+      "b": "Original LQ \u03bb=100 (frozen)",
+      "budget": null,
+      "n_users": 67,
+      "mean_diff": 0.006502903725295706,
+      "sd": 0.03267830666742248,
+      "se": 0.003992290568063949,
+      "ci_t": [
+        -0.0014816774108321919,
+        0.014487484861423604
+      ],
+      "ci_boot": [
+        -0.0016553101490676641,
+        0.013931131267091893
+      ],
+      "a_better": 45,
+      "b_better": 18,
+      "ties": 4
+    },
+    {
+      "a": "Blend \u03b1=1",
+      "b": "Original LQ \u03bb=100 (frozen)",
+      "budget": null,
+      "n_users": 67,
+      "mean_diff": 0.005406518228238066,
+      "sd": 0.04695613134790674,
+      "se": 0.005736604475895452,
+      "ci_t": [
+        -0.006066690723552837,
+        0.016879727180028968
+      ],
+      "ci_boot": [
+        -0.006226702810541414,
+        0.015908243792120965
+      ],
+      "a_better": 42,
+      "b_better": 23,
+      "ties": 2
+    },
+    {
+      "a": "Original LQ \u03bb=100 (frozen)",
+      "b": "Quality (mean_rating)",
+      "budget": null,
+      "n_users": 67,
+      "mean_diff": 0.02762807071376244,
+      "sd": 0.0860273948526956,
+      "se": 0.010509919028574293,
+      "ci_t": [
+        0.006608232656613852,
+        0.048647908770911026
+      ],
+      "ci_boot": [
+        0.008147228193444293,
+        0.04925004225464668
+      ],
+      "a_better": 39,
+      "b_better": 28,
+      "ties": 0
+    },
+    {
+      "a": "Pure collaborative (ItemKNN cf)",
+      "b": "Quality (mean_rating)",
+      "budget": null,
+      "n_users": 67,
+      "mean_diff": -0.031199021104620688,
+      "sd": 0.1086627173786515,
+      "se": 0.013275263804396085,
+      "ci_t": [
+        -0.057749548713412854,
+        -0.004648493495828517
+      ],
+      "ci_boot": [
+        -0.05700267444829143,
+        -0.0049879133794037515
+      ],
+      "a_better": 26,
+      "b_better": 41,
+      "ties": 0
+    },
+    {
+      "a": "Blend \u03b1=0.1",
+      "b": "Quality (mean_rating)",
+      "budget": null,
+      "n_users": 67,
+      "mean_diff": 0.030053288421783352,
+      "sd": 0.08342593133884502,
+      "se": 0.010192099676573967,
+      "ci_t": [
+        0.009669089068635419,
+        0.05043748777493129
+      ],
+      "ci_boot": [
+        0.0109518538688472,
+        0.050893769724104365
+      ],
+      "a_better": 39,
+      "b_better": 28,
+      "ties": 0
+    },
+    {
+      "a": "Blend \u03b1=0.25",
+      "b": "Quality (mean_rating)",
+      "budget": null,
+      "n_users": 67,
+      "mean_diff": 0.03298092024494293,
+      "sd": 0.08331404365619802,
+      "se": 0.010178430420554668,
+      "ci_t": [
+        0.012624059403833595,
+        0.05333778108605226
+      ],
+      "ci_boot": [
+        0.014052135444313272,
+        0.0537208794042414
+      ],
+      "a_better": 39,
+      "b_better": 27,
+      "ties": 1
+    },
+    {
+      "a": "Blend \u03b1=0.5",
+      "b": "Quality (mean_rating)",
+      "budget": null,
+      "n_users": 67,
+      "mean_diff": 0.034130974439058145,
+      "sd": 0.08240952522596011,
+      "se": 0.010067925906522465,
+      "ci_t": [
+        0.013995122626013216,
+        0.05426682625210308
+      ],
+      "ci_boot": [
+        0.015771592246456655,
+        0.0544561883854753
+      ],
+      "a_better": 40,
+      "b_better": 25,
+      "ties": 2
+    },
+    {
+      "a": "Blend \u03b1=1",
+      "b": "Quality (mean_rating)",
+      "budget": null,
+      "n_users": 67,
+      "mean_diff": 0.03303458894200051,
+      "sd": 0.08537094396281661,
+      "se": 0.010429720788110575,
+      "ci_t": [
+        0.012175147365779359,
+        0.053894030518221656
+      ],
+      "ci_boot": [
+        0.013828782229948365,
+        0.05397403676382534
+      ],
+      "a_better": 42,
+      "b_better": 24,
+      "ties": 1
+    }
+  ],
+  "coverage_validation": {
+    "history_movies_known_share": 0.8873134328358209,
+    "histories_with_all_movies_known": 56,
+    "histories_usable_some_candidate_cf_positive": 201,
+    "histories": 201,
+    "candidates": 13560,
+    "candidates_known_share": 0.7519174041297935,
+    "candidates_cf_positive_share": 0.4089970501474926,
+    "positives_cf_positive_share": 0.5348837209302325,
+    "negatives_cf_positive_share": 0.31836631151699646,
+    "user_seed_cf_positive_share_p10_median_p90": [
+      0.28125,
+      0.6060606060606061,
+      0.875
+    ]
+  },
+  "knn": {
+    "users": 323,
+    "items": 3674,
+    "k": 50,
+    "shrink": 10.0
+  }
+}

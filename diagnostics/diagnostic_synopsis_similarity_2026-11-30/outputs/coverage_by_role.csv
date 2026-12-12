@@ -1,0 +1,7 @@
+role,movies,with_synopsis,coverage
+all needed movies,6742,6398,0.9489765648175615
+background rated,5934,5689,0.9587125042130098
+background Support (B20 profiles),1240,1220,0.9838709677419355
+background Query (B20 training candidates),4107,3975,0.9678597516435354
+"validation history (L20, union over seeds)",1587,1533,0.9659735349716446
+"validation held-out (L20, union over seeds)",3374,3251,0.9635447540011856

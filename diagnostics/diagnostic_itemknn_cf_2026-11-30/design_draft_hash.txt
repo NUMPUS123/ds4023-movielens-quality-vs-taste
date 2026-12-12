@@ -1,0 +1,1 @@
+36a8b10d4e4685e1ad014d3cf7bae35f2384ea24b85727cb6f96858703b98b4a  DESIGN.md (rules draft with SCALES_PLACEHOLDER, before any CF code ran) 2026-11-30 20:25:28

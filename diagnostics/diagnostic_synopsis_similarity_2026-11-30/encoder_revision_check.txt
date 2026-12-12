@@ -1,0 +1,14 @@
+requested revision 1110a243fdf4706b3f48f1d95db1a4f5529b4d41 | hub sha for it 1110a243fdf4706b3f48f1d95db1a4f5529b4d41 | match True
+.gitattributes                                 1229 bytes  git blob id vs hub: OK
+1_Pooling/config.json                           190 bytes  git blob id vs hub: OK
+config.json                                     612 bytes  git blob id vs hub: OK
+config_sentence_transformers.json               116 bytes  git blob id vs hub: OK
+data_config.json                              39265 bytes  git blob id vs hub: OK
+model.safetensors                          90868376 bytes  sha256 vs hub LFS: OK
+modules.json                                    349 bytes  git blob id vs hub: OK
+sentence_bert_config.json                        53 bytes  git blob id vs hub: OK
+special_tokens_map.json                         112 bytes  git blob id vs hub: OK
+tokenizer.json                               466247 bytes  git blob id vs hub: OK
+tokenizer_config.json                           350 bytes  git blob id vs hub: OK
+vocab.txt                                    231508 bytes  git blob id vs hub: OK
+ALL LOCAL ENCODER FILES MATCH THE PINNED REVISION: True | files: 12

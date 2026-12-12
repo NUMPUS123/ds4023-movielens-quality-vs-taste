@@ -1,0 +1,37 @@
+{
+  "unchanged_byte_for_byte": [
+    "data.py",
+    "background_training.py",
+    "training.py",
+    "artifacts/coefficients.json"
+  ],
+  "original_selection_coefficients_and_freeze_preserved": true,
+  "current_core_hashes_match": true,
+  "removed_model_factories_reject_names": true,
+  "retained_model_class_asts_identical": true,
+  "original_vs_recomputed_retained_results": {
+    "e1_results_per_user.csv": {
+      "rows": 5190,
+      "max_absolute_auc_difference": 0.0,
+      "tolerance": 1e-12
+    },
+    "e2_results_per_user.csv": {
+      "rows": 4392,
+      "max_absolute_auc_difference": 0.0,
+      "tolerance": 1e-12
+    },
+    "e1_validation_per_user.csv": {
+      "rows": 2010,
+      "max_absolute_auc_difference": 1.1102230246251565e-16,
+      "tolerance": 1e-12
+    },
+    "e2_validation_per_user.csv": {
+      "rows": 1800,
+      "max_absolute_auc_difference": 0.0,
+      "tolerance": 1e-12
+    }
+  },
+  "original_test_run_markers_preserved": true,
+  "test_suite": "45 passed, 0 failed",
+  "date": "2026-11-24"
+}

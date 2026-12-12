@@ -1,0 +1,5 @@
+PASS test_contact_guard_refuses_missing_and_placeholders
+PASS test_lead_never_used
+PASS test_other_headings_and_missing
+PASS test_plot_section_with_subsection
+4 passed

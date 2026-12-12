@@ -1,0 +1,46 @@
+W1130 18:11:57.916000 29540 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Fetching 11 files:   0%|          | 0/11 [00:00<?, ?it/s]Fetching 11 files: 100%|██████████| 11/11 [00:00<00:00, 1995.99it/s]
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 18642.16it/s]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (636 > 512). Running this sequence through the model will result in indexing errors
+{
+  "model_id": "sentence-transformers/all-MiniLM-L6-v2",
+  "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "license": "apache-2.0",
+  "files_sha256": {
+    "model.safetensors": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db",
+    "tokenizer.json": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037",
+    "config.json": "953f9c0d463486b10a6871cc2fd59f223b2c70184f49815e7efbcab5d8908b41",
+    "1_Pooling/config.json": "4be450dde3b0273bb9787637cfbd28fe04a7ba6ab9d36ac48e92b11e350ffc23",
+    "modules.json": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf"
+  },
+  "max_input_tokens": 256,
+  "window_content_tokens": 254,
+  "overlap_tokens": 64,
+  "stride": 190,
+  "window_pooling": "mean over attention-mask-1 positions incl. [CLS]/[SEP], then L2 normalise",
+  "movie_pooling": "content-token-count weighted mean of window embeddings, then L2 normalise",
+  "tokenizer": "model tokenizer, uncased WordPiece, add_special_tokens=False, no truncation",
+  "device": "cpu",
+  "dtype": "float32",
+  "batch_windows": 32,
+  "torch_threads": 4,
+  "versions": {
+    "torch": "2.15.0",
+    "transformers": "5.24.1",
+    "sentence_transformers": "6.3.0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "python": "3.13.13"
+  },
+  "synopses_csv_sha256": "dbc89ac295c9b633859436d8b66fec07e88ad5ca71f8f4229020aabf3b47fced",
+  "n_movies_embedded": 6398,
+  "tokens_per_movie": {
+    "median": 781.0,
+    "max": 4000
+  },
+  "windows_per_movie": {
+    "median": 4.0,
+    "max": 21
+  },
+  "embeddings_sha256": "2ce6d1969b27967b1e6edadaecd5e07b2969204a28d776ca407606b1d7c417ba"
+}

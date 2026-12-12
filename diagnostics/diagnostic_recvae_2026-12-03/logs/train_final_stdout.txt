@@ -1,0 +1,13 @@
+A 1 epochs 100 params 667226 25.8s final enc_mll -294.51 kld 7.569
+A 2 epochs 100 params 667226 25.4s final enc_mll -295.95 kld 6.957
+A 3 epochs 100 params 667226 26.1s final enc_mll -296.8 kld 7.277
+B 1 epochs 100 params 667226 25.8s final enc_mll -301.44 kld 10.238
+B 2 epochs 100 params 667226 25.7s final enc_mll -302.72 kld 9.512
+B 3 epochs 100 params 667226 25.9s final enc_mll -303.46 kld 9.989
+C 1 epochs 400 params 317018 47.2s final enc_mll -287.63 kld 5.023
+C 2 epochs 400 params 317018 47.3s final enc_mll -286.44 kld 5.387
+C 3 epochs 400 params 317018 47.0s final enc_mll -286.9 kld 4.93
+D 1 epochs 200 params 317018 32.8s final enc_mll -312.53 kld 6.309
+D 2 epochs 200 params 317018 32.6s final enc_mll -311.0 kld 6.399
+D 3 epochs 200 params 317018 32.8s final enc_mll -311.83 kld 7.0
+background_selection.json sha256 ebcadb67ed938a84eee40856c9a4da7ca43c416ba15728450e9b9df52030efe7

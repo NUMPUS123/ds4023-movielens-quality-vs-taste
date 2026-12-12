@@ -1,0 +1,111 @@
+{
+  "n_movies": 6742,
+  "status_counts": {
+    "ok": 6398,
+    "no_plot_section": 216,
+    "no_enwiki_article": 86,
+    "no_wikidata_item": 39,
+    "ambiguous_multiple_articles": 3
+  },
+  "year_match_pm1": {
+    "agree": 6379,
+    "with_both_years": 6384,
+    "mismatches": [
+      {
+        "movieId": 1349,
+        "movielens_title": "Vampire in Venice (Nosferatu a Venezia) (Nosferatu in Venice) (1986)",
+        "wikidata_years": "1988",
+        "enwiki_title": "Vampire in Venice"
+      },
+      {
+        "movieId": 6857,
+        "movielens_title": "Ninja Scroll (J\u00fbbei ninp\u00fbch\u00f4) (1995)",
+        "wikidata_years": "1993",
+        "enwiki_title": "Ninja Scroll"
+      },
+      {
+        "movieId": 7222,
+        "movielens_title": "Reefer Madness (a.k.a. Tell Your Children) (1938)",
+        "wikidata_years": "1936",
+        "enwiki_title": "Reefer Madness"
+      },
+      {
+        "movieId": 42176,
+        "movielens_title": "Ear, The (Ucho) (1970)",
+        "wikidata_years": "1990|1991",
+        "enwiki_title": "The Ear"
+      },
+      {
+        "movieId": 101423,
+        "movielens_title": "Mezzo Forte (1998)",
+        "wikidata_years": "2000",
+        "enwiki_title": "Mezzo Forte"
+      }
+    ]
+  },
+  "imdb_ids_with_several_wikidata_items": 6,
+  "wikidata_items_matched_by_several_movieIds": [],
+  "enwiki_articles_matched_by_several_movieIds": [
+    {
+      "movieId": 8957,
+      "movielens_title": "Saw (2004)",
+      "enwiki_title": "Saw (film)"
+    },
+    {
+      "movieId": 148671,
+      "movielens_title": "Saw (2003)",
+      "enwiki_title": "Saw (film)"
+    }
+  ],
+  "ambiguous_multiple_articles": [
+    {
+      "movieId": 1208,
+      "movielens_title": "Apocalypse Now (1979)",
+      "enwiki_title": "Apocalypse Now Redux|Apocalypse Now"
+    },
+    {
+      "movieId": 2874,
+      "movielens_title": "Pajama Game, The (1957)",
+      "enwiki_title": "The Pajama Game (film)|The Pajama Game"
+    },
+    {
+      "movieId": 62336,
+      "movielens_title": "FLCL (2000)",
+      "enwiki_title": "FLCL|FLCL season 1"
+    }
+  ],
+  "duplicate_pair_6003_144606": [
+    {
+      "movieId": 6003,
+      "imdbId": "tt0290538",
+      "status": "no_wikidata_item",
+      "wikidata_qid": NaN,
+      "enwiki_title": NaN
+    },
+    {
+      "movieId": 144606,
+      "imdbId": "tt0270288",
+      "status": "ok",
+      "wikidata_qid": "Q770965",
+      "enwiki_title": "Confessions of a Dangerous Mind (film)"
+    }
+  ],
+  "words": {
+    "median": 611.0,
+    "p10": 326.0,
+    "p90": 748.0,
+    "min": 10,
+    "max": 3238,
+    "under_30": 15
+  },
+  "non_ascii_over_5pct": [],
+  "plot_headings": {
+    "Plot": 6190,
+    "Synopsis": 151,
+    "Plot summary": 30,
+    "Premise": 27
+  },
+  "all_ok_rows_have_url_and_permalink": true,
+  "documentary_share_among_missing": 0.45930232558139533,
+  "documentary_share_among_ok": 0.02063144732728978
+}

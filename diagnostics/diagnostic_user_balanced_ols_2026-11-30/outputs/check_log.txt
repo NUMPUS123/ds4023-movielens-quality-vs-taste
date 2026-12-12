@@ -1,0 +1,23 @@
+check_1_equal_user_totals
+   users 130, rows 12517, per-user total 96.284615..96.284615 (N/U = 96.284615)
+   PASS
+check_2_total_weight_and_query_only
+   total weight 12517.000000000 = N 12517; mean weight 1.000000000000000; rows are background Query rows only
+   PASS
+check_3_uniform_reproduces_original
+   uniform weights == training.fit_coefficients bit-for-bit; max |diff| vs stored original coefficients 0.0e+00
+   PASS
+check_4_intercept_unpenalised
+   rating + 0.75 shifts only the intercept, by 0.75, for every spec
+   PASS
+check_5_layout_and_interface
+   keys and coefficient lengths match the original store (5 entries); fit()/score() work; same data fingerprint
+   PASS
+check_6_no_validation_or_test_ratings
+   permuting all validation/test users' ratings: partition, features, rows, weights and coefficients bit-identical
+   PASS
+check_7_finite_and_reproducible
+   all coefficients finite; retraining bit-identical
+   PASS
+
+7 passed, 0 failed

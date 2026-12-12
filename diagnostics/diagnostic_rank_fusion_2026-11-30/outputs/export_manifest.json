@@ -1,0 +1,90 @@
+{
+  "created_at": "2026-11-30 20:40:15",
+  "purpose": "reproducibility-only export of the ItemKNN diagnostic's per-candidate validation predictions (not a new model-selection run); validation users only",
+  "source_configuration": {
+    "itemknn_design_sha256": "cea912a102b2cdc66294c4a857e2414d091d9a9c79d66848c4db6611bd16cbe0",
+    "k_neighbours": 50,
+    "shrink": 10.0,
+    "lq_ridge": 100.0,
+    "budget": 20,
+    "score_blend_alpha": 0.5,
+    "ratio_lq_over_cf": 25.95939382885072,
+    "scales": {
+      "lq_scale": 0.5550567282560643,
+      "cf_scale": 0.02138172916962283,
+      "zero_variance_guard_triggered": false
+    },
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "pos_threshold": 4.0,
+    "knn_users": 323,
+    "knn_items": 3674
+  },
+  "inputs_sha256": {
+    "ds4023_no_pca/diagnostic_itemknn_cf_2026-11-30/DESIGN.md": "cea912a102b2cdc66294c4a857e2414d091d9a9c79d66848c4db6611bd16cbe0",
+    "ds4023_no_pca/diagnostic_itemknn_cf_2026-11-30/design_hash.json": "5174706236e79188391fdb16763922f75bea55fedb09d70d8afe9ad071191a28",
+    "ds4023_no_pca/diagnostic_itemknn_cf_2026-11-30/itemknn.py": "dfbf417aa9dd64f360c71913063c7f29b628186bf1f5375850cd093332b47b00",
+    "ds4023_no_pca/diagnostic_itemknn_cf_2026-11-30/evalcf.py": "50e4deb4e33b50c115c76ab7abf3722196f183842a027a2f4e58265493364802",
+    "ds4023_no_pca/diagnostic_itemknn_cf_2026-11-30/calibrate.py": "62c863521823f01fb3070941f02a98ab14d031ead3c76e1757e5841bc4ac69ac",
+    "ds4023_no_pca/diagnostic_itemknn_cf_2026-11-30/outputs/scales.json": "29f1015114f951b502ea9d32a92a68e9cdf959c2bd8bb93b81962ed4701eb0c8",
+    "ds4023_no_pca/diagnostic_itemknn_cf_2026-11-30/outputs/validation_results.json": "461a3a96e059d2611f866e2743385b9920b9476118e85a96fcb07350564f71b2",
+    "ds4023_no_pca/diagnostic_itemknn_cf_2026-11-30/outputs/validation_per_user_seed.csv": "da3622d1ae200752a4cb0b38c10cfdabb642bca1e8a775686263c067699ceb78",
+    "ds4023_no_pca/diagnostic_itemknn_cf_2026-11-30/outputs/validation_per_user.csv": "90d742c5f449534552106d305fcbe25fac8713fab25088e8f4b8659c5f68585b",
+    "ds4023_no_pca/diagnostic_itemknn_cf_2026-11-30/outputs/coverage_per_user_seed.csv": "71235967700e318f16e44d5451e2bdb0b14bbb07ab58e86fc260f246c922331e",
+    "ds4023_no_pca/ds4023_project_hybrid/artifacts/coefficients.json": "4dc2286788e4370262085d085d10c52fcb8e9bff339e31c7409bb84e202159fc",
+    "ds4023_no_pca/ds4023_project_hybrid/artifacts/frozen_config.json": "d655ea99f79c80fb44bc9d5d60bb0a9d8f573a7a1dbd17c2f7e311917f566d91",
+    "ds4023_no_pca/ds4023_project_hybrid/data/ml-latest-small/ratings.csv": "aa289ca83157595d0df6aea1be6a4ded676ddc4385472e8313a8ed9805352646",
+    "ds4023_no_pca/ds4023_project_hybrid/data/ml-latest-small/movies.csv": "5a5f32dd9bb3797b8e728a1b98958789d2b13f294a69fdfbc5727f8a9611aa07",
+    "ds4023_no_pca/ds4023_project_hybrid/reports/e1_validation_per_user.csv": "b5115c5be864e77e6a49bbfab97196fe4695a354d89b44eed78b023883849e6e"
+  },
+  "outputs": {
+    "validation_candidate_scores.csv": {
+      "sha256": "66a2e027dda8a02be78c4727bc0522063d9d12d63c3070db4794d7609d817316",
+      "format": "CSV, float64 written with %.17g (verified exact round-trip)"
+    },
+    "validation_candidate_scores.npz": {
+      "sha256": "b86d151592f9c37437fcf6d2cfae757fa331f960279577cd923b84395048ffd1",
+      "format": "NumPy npz (lossless)"
+    }
+  },
+  "columns": [
+    "userId",
+    "seed",
+    "movieId",
+    "label",
+    "lq_score",
+    "cf_raw",
+    "score_blend_a05"
+  ],
+  "labels_used_in_predictions": false,
+  "verification": {
+    "rows": 13560,
+    "keys_unique": true,
+    "all_finite": true,
+    "user_seed_sets": 201,
+    "user_seed_sets_match_saved": true,
+    "candidate_counts_match_saved": true,
+    "candidate_ids_equal_original_split": true,
+    "test_counts_match_original_e1": true,
+    "auc_rows_compared_user_seed": 603,
+    "auc_max_abs_diff_user_seed": 0.0,
+    "auc_exactly_equal_user_seed": true,
+    "auc_max_abs_diff_user_level": 0.0,
+    "mean_auc": {
+      "Original LQ λ=100 (frozen)": 0.7145802688566542,
+      "Pure collaborative (ItemKNN cf)": 0.6557531770382712,
+      "Blend α=0.5": 0.72108317258195
+    },
+    "mean_auc_saved": {
+      "Original LQ λ=100 (frozen)": 0.7145802688566542,
+      "Pure collaborative (ItemKNN cf)": 0.6557531770382713,
+      "Blend α=0.5": 0.7210831725819501
+    },
+    "mean_auc_max_abs_diff": 1.1102230246251565e-16,
+    "tolerance": 1e-12,
+    "ALL_CHECKS_PASS": true
+  }
+}

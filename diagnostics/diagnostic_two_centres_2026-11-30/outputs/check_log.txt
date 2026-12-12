@@ -1,0 +1,29 @@
+check_1_k1_reproduces_original
+   k=1: rows == build_supervision (all columns, exact); coefficients vs stored max|Δ| 0.0e+00 (bit-identical: True); predictions vs official models max|Δ| 7.1e-15 over 1206 user×seed×model fits
+   PASS
+check_2_assignment_matches_direct_distances
+   vectorised nearest-centre assignment == direct per-candidate distance loop on 13560 validation candidates
+   PASS
+check_3_centres_use_only_support
+   replacing every non-Support movie's features with noise leaves all 130 training centres identical; centres == a fresh fit on the Support matrix alone (40 users); validation centres: see check 6
+   PASS
+check_4_folds_and_rows_unchanged
+   12517 rows, 130 users: membership, order, rating, label, q, fold, covered identical to build_supervision; B20 log equals the stored training log
+   PASS
+check_5_no_eval_ratings_in_training
+   permuting every validation/test user's ratings: partition, features, rows and all coefficients bit-identical
+   PASS
+check_6_heldout_values_do_not_matter
+   changing every held-out rating value (labels kept): features, items, labels, centres, assignments and all six two-centre predictions identical
+   PASS
+check_7_degenerate_and_ties
+   identical Support -> 1-centre fallback; two distinct vectors -> 2 centres (lexicographic order on equal sizes, larger first otherwise); equidistant candidate -> first centre; repeated fits identical; real validation fallbacks: 0, training fallbacks: 0
+   PASS
+check_8_finite_and_reproducible
+   all scores finite; a second complete run (rows, coefficients, centres, predictions) is bit-identical (201 user×seed)
+   PASS
+check_9_baseline_reproduces
+   stored-coefficient AUCs equal reports/e1_validation_per_user.csv for Quality, Euclidean, Hybrid full8, LQ λ=100 and λ=0 (1005 rows, exact); LQ λ grid and Hybrid means vs frozen selection max|Δ| 1.1e-16
+   PASS
+
+9 passed, 0 failed

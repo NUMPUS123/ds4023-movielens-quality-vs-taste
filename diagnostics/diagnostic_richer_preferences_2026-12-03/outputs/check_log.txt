@@ -1,0 +1,20 @@
+check_1_v0_reproduces_original_lq
+   V0 rows == build_supervision design (12,517 rows, exact); coef max|Δ| vs stored 0.0e+00; scores bit-identical to official LQ (201 user×seeds); mean AUC 0.7145802688566542 vs frozen 0.7145802688566543
+   PASS
+check_2_background_only
+   permuting every validation/test user's ratings leaves all 5 variants' training rows and coefficients identical
+   PASS
+check_3_inputs_disjoint_and_correct
+   history, neutral set and candidates pairwise disjoint for 201 user×seeds; neutral = 2.5–3.5 ratings exactly (min 6 per user); weights = rating − 3.5 ∈ {0.5, 1.0, 1.5}
+   PASS
+check_4_labels_and_heldout_values_do_not_matter
+   flipped held-out labels, and changed held-out candidate rating values (labels kept), leave all 5 × 201 prediction vectors bit-identical
+   PASS
+check_5_fine_genres
+   19 genre columns; every one of 9,742 movies' flags equal its genre tokens exactly
+   PASS
+check_6_finite_deterministic_baselines
+   repeated scoring bit-identical and finite (5 variants × 201); Quality and fusion reproduce saved means (0.6869521981428919, 0.7210831725819501) within 1e-12
+   PASS
+
+6 passed, 0 failed

@@ -1,0 +1,482 @@
+{
+  "run_at": "2026-12-03 10:21:11",
+  "design_sha256": "1f40ac46e07503cfb1bd1be1984b3d0a82ecb876efe3c38e09f41c4de595331f",
+  "means_full_precision": {
+    "Blend α=0.5": 0.7210831725819501,
+    "Original LQ λ=100 (frozen)": 0.7145802688566542,
+    "Quality (mean_rating)": 0.6869521981428919,
+    "V0 original LQ (reproduction)": 0.7145802688566542,
+    "V1 rating-weighted history": 0.7155137313723581,
+    "V2 + neutral-rating profile": 0.7288281139770372,
+    "V3 fine genres (19)": 0.717617196115927,
+    "V4 + ItemKNN (α=0.5)": 0.7398761448177611,
+    "V4 all three": 0.7324987985379514
+  },
+  "comparisons": [
+    {
+      "a": "V1 rating-weighted history",
+      "b": "Original LQ λ=100 (frozen)",
+      "budget": null,
+      "n_users": 67,
+      "mean_diff": 0.0009334625157037758,
+      "sd": 0.018545675773698173,
+      "se": 0.0022657149044848965,
+      "ci_t": [
+        -0.003597967293266017,
+        0.005464892324673569
+      ],
+      "ci_boot": [
+        -0.0035056405140829546,
+        0.00518725770451294
+      ],
+      "a_better": 31,
+      "b_better": 30,
+      "ties": 6
+    },
+    {
+      "a": "V1 rating-weighted history",
+      "b": "Blend α=0.5",
+      "budget": null,
+      "n_users": 67,
+      "mean_diff": -0.00556944120959193,
+      "sd": 0.04174419791452248,
+      "se": 0.0050998654643168466,
+      "ci_t": [
+        -0.015769172138225623,
+        0.004630289719041763
+      ],
+      "ci_boot": [
+        -0.015247980358093332,
+        0.004516296501250861
+      ],
+      "a_better": 22,
+      "b_better": 42,
+      "ties": 3
+    },
+    {
+      "a": "V1 rating-weighted history",
+      "b": "Quality (mean_rating)",
+      "budget": null,
+      "n_users": 67,
+      "mean_diff": 0.02856153322946621,
+      "sd": 0.09271572004200306,
+      "se": 0.011327028000626264,
+      "ci_t": [
+        0.005907477228213682,
+        0.05121558923071874
+      ],
+      "ci_boot": [
+        0.007636425095542641,
+        0.05181360764715793
+      ],
+      "a_better": 38,
+      "b_better": 28,
+      "ties": 1
+    },
+    {
+      "a": "V2 + neutral-rating profile",
+      "b": "Original LQ λ=100 (frozen)",
+      "budget": null,
+      "n_users": 67,
+      "mean_diff": 0.01424784512038293,
+      "sd": 0.055127778713423045,
+      "se": 0.006734930094016244,
+      "ci_t": [
+        0.0007779849323504423,
+        0.027717705308415417
+      ],
+      "ci_boot": [
+        0.0010812446633383713,
+        0.026850883886425165
+      ],
+      "a_better": 44,
+      "b_better": 20,
+      "ties": 3
+    },
+    {
+      "a": "V2 + neutral-rating profile",
+      "b": "Blend α=0.5",
+      "budget": null,
+      "n_users": 67,
+      "mean_diff": 0.007744941395087225,
+      "sd": 0.05716282568880034,
+      "se": 0.006983550652237067,
+      "ci_t": [
+        -0.006222159909386909,
+        0.02171204269956136
+      ],
+      "ci_boot": [
+        -0.006024078432403129,
+        0.020803484038954337
+      ],
+      "a_better": 37,
+      "b_better": 30,
+      "ties": 0
+    },
+    {
+      "a": "V2 + neutral-rating profile",
+      "b": "Quality (mean_rating)",
+      "budget": null,
+      "n_users": 67,
+      "mean_diff": 0.04187591583414536,
+      "sd": 0.10589518782472791,
+      "se": 0.012937156256553586,
+      "ci_t": [
+        0.016001603321038185,
+        0.06775022834725253
+      ],
+      "ci_boot": [
+        0.017811209000225176,
+        0.06807322213871114
+      ],
+      "a_better": 39,
+      "b_better": 28,
+      "ties": 0
+    },
+    {
+      "a": "V3 fine genres (19)",
+      "b": "Original LQ λ=100 (frozen)",
+      "budget": null,
+      "n_users": 67,
+      "mean_diff": 0.003036927259272585,
+      "sd": 0.03370539754694291,
+      "se": 0.004117769690118389,
+      "ci_t": [
+        -0.005198612120964193,
+        0.011272466639509364
+      ],
+      "ci_boot": [
+        -0.004792221396450093,
+        0.011104777244276049
+      ],
+      "a_better": 37,
+      "b_better": 30,
+      "ties": 0
+    },
+    {
+      "a": "V3 fine genres (19)",
+      "b": "Blend α=0.5",
+      "budget": null,
+      "n_users": 67,
+      "mean_diff": -0.0034659764660231207,
+      "sd": 0.03922076829878259,
+      "se": 0.0047915794702896594,
+      "ci_t": [
+        -0.013049135406602439,
+        0.006117182474556199
+      ],
+      "ci_boot": [
+        -0.012795570255183816,
+        0.006057543094881268
+      ],
+      "a_better": 30,
+      "b_better": 37,
+      "ties": 0
+    },
+    {
+      "a": "V3 fine genres (19)",
+      "b": "Quality (mean_rating)",
+      "budget": null,
+      "n_users": 67,
+      "mean_diff": 0.030664997973035023,
+      "sd": 0.0837990852552983,
+      "se": 0.010237687683206443,
+      "ci_t": [
+        0.010189622606622137,
+        0.05114037333944791
+      ],
+      "ci_boot": [
+        0.011367206370689316,
+        0.05146223132818105
+      ],
+      "a_better": 39,
+      "b_better": 28,
+      "ties": 0
+    },
+    {
+      "a": "V4 all three",
+      "b": "Original LQ λ=100 (frozen)",
+      "budget": null,
+      "n_users": 67,
+      "mean_diff": 0.017918529681297136,
+      "sd": 0.07284246825160365,
+      "se": 0.008899123871840222,
+      "ci_t": [
+        0.00012028193761669248,
+        0.03571677742497758
+      ],
+      "ci_boot": [
+        0.0004293343851428474,
+        0.03515723433885799
+      ],
+      "a_better": 44,
+      "b_better": 20,
+      "ties": 3
+    },
+    {
+      "a": "V4 all three",
+      "b": "Blend α=0.5",
+      "budget": null,
+      "n_users": 67,
+      "mean_diff": 0.01141562595600143,
+      "sd": 0.07096109074573625,
+      "se": 0.00866927702732395,
+      "ci_t": [
+        -0.00592292809864647,
+        0.02875418001064933
+      ],
+      "ci_boot": [
+        -0.0058486835428156695,
+        0.028001043856157044
+      ],
+      "a_better": 39,
+      "b_better": 26,
+      "ties": 2
+    },
+    {
+      "a": "V4 all three",
+      "b": "Quality (mean_rating)",
+      "budget": null,
+      "n_users": 67,
+      "mean_diff": 0.04554660039505958,
+      "sd": 0.10564184909512539,
+      "se": 0.012906206004724113,
+      "ci_t": [
+        0.019734188385611355,
+        0.07135901240450782
+      ],
+      "ci_boot": [
+        0.020575345424802986,
+        0.07096994227982897
+      ],
+      "a_better": 47,
+      "b_better": 20,
+      "ties": 0
+    },
+    {
+      "a": "V4 + ItemKNN (α=0.5)",
+      "b": "Original LQ λ=100 (frozen)",
+      "budget": null,
+      "n_users": 67,
+      "mean_diff": 0.025295875961106867,
+      "sd": 0.07505980042783217,
+      "se": 0.009170014111763417,
+      "ci_t": [
+        0.006955847737580033,
+        0.0436359041846337
+      ],
+      "ci_boot": [
+        0.006935495431614433,
+        0.042667805437734255
+      ],
+      "a_better": 45,
+      "b_better": 21,
+      "ties": 1
+    },
+    {
+      "a": "V4 + ItemKNN (α=0.5)",
+      "b": "Blend α=0.5",
+      "budget": null,
+      "n_users": 67,
+      "mean_diff": 0.018792972235811153,
+      "sd": 0.05984648671165835,
+      "se": 0.007311412028240304,
+      "ci_t": [
+        0.0041701481793305455,
+        0.03341579629229176
+      ],
+      "ci_boot": [
+        0.004068958489974544,
+        0.03261381320886231
+      ],
+      "a_better": 43,
+      "b_better": 22,
+      "ties": 2
+    },
+    {
+      "a": "V4 + ItemKNN (α=0.5)",
+      "b": "Quality (mean_rating)",
+      "budget": null,
+      "n_users": 67,
+      "mean_diff": 0.0529239466748693,
+      "sd": 0.10183880699381376,
+      "se": 0.012441590464343236,
+      "ci_t": [
+        0.028040765746182826,
+        0.07780712760355576
+      ],
+      "ci_boot": [
+        0.028955719594677538,
+        0.07790954375656836
+      ],
+      "a_better": 50,
+      "b_better": 17,
+      "ties": 0
+    }
+  ],
+  "verdicts": {
+    "V1 rating-weighted history": "small exploratory difference",
+    "V2 + neutral-rating profile": "potentially useful exploratory gain requiring fresh confirmation",
+    "V3 fine genres (19)": "small exploratory difference",
+    "V4 all three": "potentially useful exploratory gain requiring fresh confirmation",
+    "V4 + ItemKNN (α=0.5) (vs fusion)": "potentially useful exploratory gain requiring fresh confirmation"
+  },
+  "training": {
+    "V0": {
+      "users": 130,
+      "rows": 12517,
+      "excluded_too_few_neutral": 0,
+      "neutral_profile_size_median": 24.5
+    },
+    "V1": {
+      "users": 130,
+      "rows": 12517,
+      "excluded_too_few_neutral": 0,
+      "neutral_profile_size_median": 24.5
+    },
+    "V2": {
+      "users": 129,
+      "rows": 12511,
+      "excluded_too_few_neutral": 1,
+      "neutral_profile_size_median": 25.0
+    },
+    "V3": {
+      "users": 130,
+      "rows": 12517,
+      "excluded_too_few_neutral": 0,
+      "neutral_profile_size_median": 24.5
+    },
+    "V4": {
+      "users": 129,
+      "rows": 12511,
+      "excluded_too_few_neutral": 1,
+      "neutral_profile_size_median": 25.0
+    }
+  },
+  "coefficients": {
+    "V0": {
+      "w[action_adventure]": 0.36806612561322144,
+      "w[scifi_fantasy]": 0.3002836575967234,
+      "w[drama_romance]": 0.5701421463934885,
+      "w[comedy_animation_children]": 0.16116378547404597,
+      "w[crime_mystery_thriller_horror]": 0.2232989338410924,
+      "w[release_year]": 0.015681944977771988,
+      "w[popularity]": 0.08266236206402372,
+      "w[mean_rating]": 0.04521271368031222,
+      "beta_q": 0.357022415446862,
+      "bias": 4.11491540956083
+    },
+    "V1": {
+      "w[action_adventure]": 0.43987478772048494,
+      "w[scifi_fantasy]": 0.3294351099978252,
+      "w[drama_romance]": 0.5217201578969685,
+      "w[comedy_animation_children]": 0.10974070543376895,
+      "w[crime_mystery_thriller_horror]": 0.2138700013762755,
+      "w[release_year]": 0.01740812490516079,
+      "w[popularity]": 0.08927907860558937,
+      "w[mean_rating]": 0.05213417587343518,
+      "beta_q": 0.33654317997132327,
+      "bias": 4.1692031630093345
+    },
+    "V2": {
+      "w[action_adventure]": 0.4163852376470077,
+      "w[scifi_fantasy]": 0.35172530140396724,
+      "w[drama_romance]": 0.55590065101437,
+      "w[comedy_animation_children]": 0.11269066179028767,
+      "w[crime_mystery_thriller_horror]": 0.18611166348430727,
+      "w[release_year]": 0.2850675638336949,
+      "w[popularity]": 0.15010105208413888,
+      "w[mean_rating]": 0.15372380182789333,
+      "v[action_adventure]": -0.17136876405915824,
+      "v[scifi_fantasy]": -0.11827641178029523,
+      "v[drama_romance]": -0.05176536683113699,
+      "v[comedy_animation_children]": 0.05526165467933453,
+      "v[crime_mystery_thriller_horror]": 0.010025964994235912,
+      "v[release_year]": -0.2745879285838366,
+      "v[popularity]": -0.12114713961513389,
+      "v[mean_rating]": -0.10270398605714985,
+      "beta_q": 0.14418758800009748,
+      "bias": 4.06031502491214
+    },
+    "V3": {
+      "w[g_Action]": 0.30162060696079346,
+      "w[g_Adventure]": 0.22300428751914012,
+      "w[g_Animation]": -0.11078310553021636,
+      "w[g_Children]": 0.21333477205628204,
+      "w[g_Comedy]": 0.40775600811081886,
+      "w[g_Crime]": -0.06399926827488303,
+      "w[g_Documentary]": -0.22708845092139998,
+      "w[g_Drama]": 0.36499008040506237,
+      "w[g_Fantasy]": -0.011651024352655538,
+      "w[g_Film-Noir]": -0.09774836034213077,
+      "w[g_Horror]": 0.20489181234998075,
+      "w[g_IMAX]": 0.03660408408889746,
+      "w[g_Musical]": -0.1273395853918466,
+      "w[g_Mystery]": -0.06193532843509255,
+      "w[g_Romance]": 0.050005703896654034,
+      "w[g_Sci-Fi]": 0.13449118389631412,
+      "w[g_Thriller]": 0.09810447651234364,
+      "w[g_War]": -0.22699590709190812,
+      "w[g_Western]": -0.09110211733611731,
+      "w[release_year]": 0.021851540793303207,
+      "w[popularity]": 0.08224472400729574,
+      "w[mean_rating]": 0.04662951506140186,
+      "beta_q": 0.34187252687663106,
+      "bias": 4.0662327093545905
+    },
+    "V4": {
+      "w[g_Action]": 0.2942141304993191,
+      "w[g_Adventure]": 0.5325614054296274,
+      "w[g_Animation]": 0.14942749912228898,
+      "w[g_Children]": 0.25179145877455944,
+      "w[g_Comedy]": 0.23136159717993815,
+      "w[g_Crime]": 0.02167729941175341,
+      "w[g_Documentary]": -0.134630583442862,
+      "w[g_Drama]": 0.40815329042798143,
+      "w[g_Fantasy]": 0.05385907263115772,
+      "w[g_Film-Noir]": -0.06841691461187777,
+      "w[g_Horror]": 0.16329158767888383,
+      "w[g_IMAX]": 0.02814534275852256,
+      "w[g_Musical]": -0.006050603807017781,
+      "w[g_Mystery]": -0.06418442153147809,
+      "w[g_Romance]": 0.07122106908944621,
+      "w[g_Sci-Fi]": 0.2545737734142991,
+      "w[g_Thriller]": 0.16053866614158374,
+      "w[g_War]": -0.08117607227806753,
+      "w[g_Western]": -0.04177986340291151,
+      "w[release_year]": 0.2530894437131171,
+      "w[popularity]": 0.14453299536261266,
+      "w[mean_rating]": 0.15810515539692904,
+      "v[g_Action]": 0.04982046314238713,
+      "v[g_Adventure]": -0.43580639604990584,
+      "v[g_Animation]": -0.45549966672886405,
+      "v[g_Children]": 0.11902050561073038,
+      "v[g_Comedy]": 0.030615744285976337,
+      "v[g_Crime]": -0.13014244485058094,
+      "v[g_Documentary]": -0.13698697901505807,
+      "v[g_Drama]": -0.1527563222049878,
+      "v[g_Fantasy]": -0.08487089438931208,
+      "v[g_Film-Noir]": -0.04630513091520117,
+      "v[g_Horror]": -0.025640523002162532,
+      "v[g_IMAX]": -0.07382710532852371,
+      "v[g_Musical]": -0.021689527798088862,
+      "v[g_Mystery]": 0.009058191881531008,
+      "v[g_Romance]": -0.007473426839747941,
+      "v[g_Sci-Fi]": -0.10488393570710748,
+      "v[g_Thriller]": -0.07115939239060834,
+      "v[g_War]": -0.1075264348328322,
+      "v[g_Western]": -0.04788895656200475,
+      "v[release_year]": -0.24250796396585697,
+      "v[popularity]": -0.11498804682556678,
+      "v[mean_rating]": -0.10380953723939942,
+      "beta_q": 0.08870581057491658,
+      "bias": 4.047474408074622
+    }
+  },
+  "v4_itemknn": {
+    "sd_v4": 0.6651621167896218,
+    "sd_cf": 0.021361890397481303,
+    "ratio": 31.137792789539283,
+    "rows": 12511
+  }
+}

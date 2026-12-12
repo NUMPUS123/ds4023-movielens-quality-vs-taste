@@ -1,0 +1,160 @@
+{
+  "contrasts": [
+    {
+      "a": "Hybrid full8+q",
+      "b": "Quality (mean_rating)",
+      "budget": null,
+      "n_users": 67,
+      "mean_diff": 0.019599678275140295,
+      "sd": 0.07495071400474577,
+      "se": 0.009156687084068135,
+      "ci_t": [
+        0.0012863041070040257,
+        0.037913052443276564
+      ],
+      "ci_boot": [
+        0.0027906661088670545,
+        0.038609591107489356
+      ],
+      "a_better": 37,
+      "b_better": 28,
+      "ties": 2
+    },
+    {
+      "a": "LearnedQuad full8+q",
+      "b": "Hybrid full8+q",
+      "budget": null,
+      "n_users": 67,
+      "mean_diff": 0.0062274707438740185,
+      "sd": 0.03138897651984205,
+      "se": 0.0038347738203422144,
+      "ci_t": [
+        -0.0014420768968104103,
+        0.013897018384558448
+      ],
+      "ci_boot": [
+        -0.0010634066668178846,
+        0.013818177782746396
+      ],
+      "a_better": 36,
+      "b_better": 28,
+      "ties": 3
+    },
+    {
+      "a": "Hybrid full8+q",
+      "b": "Hybrid content6+q",
+      "budget": null,
+      "n_users": 67,
+      "mean_diff": 0.017986286607214932,
+      "sd": 0.06279289609196471,
+      "se": 0.007671373225078539,
+      "ci_t": [
+        0.0026435401570578543,
+        0.03332903305737201
+      ],
+      "ci_boot": [
+        0.0037876257314756394,
+        0.03354186411923241
+      ],
+      "a_better": 37,
+      "b_better": 26,
+      "ties": 4
+    },
+    {
+      "a": "Euclidean full8",
+      "b": "Quality (mean_rating)",
+      "budget": null,
+      "n_users": 67,
+      "mean_diff": -0.06519885280425465,
+      "sd": 0.17897299073308473,
+      "se": 0.021865030832647125,
+      "ci_t": [
+        -0.1089289144695489,
+        -0.0214687911389604
+      ],
+      "ci_boot": [
+        -0.10729848587285215,
+        -0.022128917320522596
+      ],
+      "a_better": 22,
+      "b_better": 44,
+      "ties": 1
+    },
+    {
+      "a": "LearnedQuad full8+q",
+      "b": "Quality (mean_rating)",
+      "budget": null,
+      "n_users": 67,
+      "mean_diff": 0.02582714901901431,
+      "sd": 0.08272813762774503,
+      "se": 0.010106850606613557,
+      "ci_t": [
+        0.005613447805787198,
+        0.04604085023224143
+      ],
+      "ci_boot": [
+        0.007107817924601148,
+        0.04637368135813519
+      ],
+      "a_better": 37,
+      "b_better": 30,
+      "ties": 0
+    }
+  ],
+  "revised_vs_original": [
+    {
+      "a": "LearnedQuad (pairwise, selected)",
+      "b": "LearnedQuad full8+q [original OLS]",
+      "budget": null,
+      "n_users": 67,
+      "mean_diff": -0.0018009216947481282,
+      "sd": 0.023097650696032875,
+      "se": 0.0028218271514703626,
+      "ci_t": [
+        -0.0074445759976888536,
+        0.0038427326081925967
+      ],
+      "ci_boot": [
+        -0.007253253926963218,
+        0.0037011944769568114
+      ],
+      "a_better": 30,
+      "b_better": 32,
+      "ties": 5
+    },
+    {
+      "a": "Hybrid (pairwise, selected)",
+      "b": "Hybrid full8+q [original OLS]",
+      "budget": null,
+      "n_users": 67,
+      "mean_diff": 8.54622868202455e-05,
+      "sd": 0.0017438452653961488,
+      "se": 0.0002130446071168211,
+      "ci_t": [
+        -0.00034062692741339674,
+        0.0005115515010538877
+      ],
+      "ci_boot": [
+        -0.0003416474263486707,
+        0.00047935938288257916
+      ],
+      "a_better": 26,
+      "b_better": 16,
+      "ties": 25
+    }
+  ],
+  "acceptance": {
+    "rule": "accept iff S_pw(LQ selected) >= S_orig(LQ) and S_pw(Hybrid selected) >= S_orig(Hybrid); full-precision validation mean AUC at L20",
+    "pairwise_lq": 0.7127793471619063,
+    "original_lq": 0.7145802688566542,
+    "lq_ok": false,
+    "pairwise_hybrid": 0.7065518764180321,
+    "original_hybrid": 0.7064664141312119,
+    "hybrid_ok": true,
+    "original_frozen_values": {
+      "hybrid": 0.7064664141312119,
+      "lq": 0.7145802688566543
+    },
+    "accepted": false
+  }
+}

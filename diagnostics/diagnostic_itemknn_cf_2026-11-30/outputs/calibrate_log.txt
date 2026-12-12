@@ -1,0 +1,45 @@
+{
+  "lq_scale": 0.5550567282560643,
+  "cf_scale": 0.02138172916962283,
+  "ratio_lq_over_cf": 25.95939382885072,
+  "zero_variance_guard_triggered": false,
+  "n_rows": 12517,
+  "n_users": 130,
+  "fold_matrices": {
+    "0": {
+      "matrix_users": 258,
+      "items": 3425
+    },
+    "1": {
+      "matrix_users": 259,
+      "items": 2943
+    },
+    "2": {
+      "matrix_users": 258,
+      "items": 3409
+    },
+    "3": {
+      "matrix_users": 258,
+      "items": 3345
+    },
+    "4": {
+      "matrix_users": 259,
+      "items": 3446
+    }
+  },
+  "rows_cf_positive_share": 0.5256850683071024,
+  "rows_candidate_known_share": 0.7981145641926979,
+  "support_movies_known_share": 0.9061538461538461,
+  "users_with_some_cf_positive": 129,
+  "lq_mean": 3.628984580969857,
+  "cf_mean": 0.011423044453650916,
+  "cf_max": 0.24426506347862778,
+  "inference_matrix": {
+    "users": 323,
+    "items": 3674,
+    "likes": 16976,
+    "items_with_50_neighbours": 3363,
+    "items_with_no_positive_neighbour": 0,
+    "median_neighbours": 50.0
+  }
+}

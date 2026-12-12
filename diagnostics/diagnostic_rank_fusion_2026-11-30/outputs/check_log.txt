@@ -1,0 +1,26 @@
+check_1_alpha0_reproduces_lq
+   α_rank=0 returns the LQ scores bit-for-bit; per-user-seed AUCs equal the saved original LQ AUCs (201 rows, exact)
+   PASS
+check_2_percentiles_preserve_order_and_ties
+   sign(s_i − s_j) == sign(p_i − p_j) for every pair, both components, 201 candidate sets; percentiles in [0, 1]
+   PASS
+check_3_equal_cf_equal_percentile
+   every equal-CF group (5412 groups incl. the zero groups) has one percentile; toy case [0.3,0,0,0.1,0] -> [1, .25, .25, .75, .25]
+   PASS
+check_4_fallbacks
+   all-equal CF -> original LQ; N≤1 -> original LQ; real all-equal-CF sets: 0
+   PASS
+check_5_row_shuffle_invariant
+   shuffling all 13,560 rows: movie-level predictions identical after realignment at every α_rank
+   PASS
+check_6_labels_do_not_matter
+   flipped and random labels: predictions identical at every α_rank
+   PASS
+check_7_matches_previous_diagnostic
+   export verified (manifest); 67 users × 3 seeds, 13,560 unique rows; original LQ mean and score-fusion mean reproduce 0.7145802688566542 and 0.7210831725819501 within 1e-12 via the original summarize()
+   PASS
+check_8_deterministic_finite
+   repeated runs identical; all fused scores finite
+   PASS
+
+8 passed, 0 failed

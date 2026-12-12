@@ -1,0 +1,60 @@
+{"likes_after_filter": 575272, "users": 6034, "train_users": 4834, "items": 3497, "val_users": 600, "test_users": 600}
+epoch 1 val ndcg@100 0.1294 best 0.1294
+epoch 2 val ndcg@100 0.1982 best 0.1982
+epoch 3 val ndcg@100 0.2577 best 0.2577
+epoch 4 val ndcg@100 0.2936 best 0.2936
+epoch 5 val ndcg@100 0.3206 best 0.3206
+epoch 6 val ndcg@100 0.3428 best 0.3428
+epoch 7 val ndcg@100 0.3624 best 0.3624
+epoch 8 val ndcg@100 0.3728 best 0.3728
+epoch 9 val ndcg@100 0.3807 best 0.3807
+epoch 10 val ndcg@100 0.3861 best 0.3861
+epoch 11 val ndcg@100 0.3891 best 0.3891
+epoch 12 val ndcg@100 0.3948 best 0.3948
+epoch 13 val ndcg@100 0.3966 best 0.3966
+epoch 14 val ndcg@100 0.4021 best 0.4021
+epoch 15 val ndcg@100 0.4056 best 0.4056
+epoch 16 val ndcg@100 0.4056 best 0.4056
+epoch 17 val ndcg@100 0.4089 best 0.4089
+epoch 18 val ndcg@100 0.4084 best 0.4089
+epoch 19 val ndcg@100 0.4128 best 0.4128
+epoch 20 val ndcg@100 0.4147 best 0.4147
+epoch 21 val ndcg@100 0.4124 best 0.4147
+epoch 22 val ndcg@100 0.4165 best 0.4165
+epoch 23 val ndcg@100 0.4193 best 0.4193
+epoch 24 val ndcg@100 0.4163 best 0.4193
+epoch 25 val ndcg@100 0.4173 best 0.4193
+epoch 26 val ndcg@100 0.4199 best 0.4199
+epoch 27 val ndcg@100 0.4184 best 0.4199
+epoch 28 val ndcg@100 0.4207 best 0.4207
+epoch 29 val ndcg@100 0.4187 best 0.4207
+epoch 30 val ndcg@100 0.4168 best 0.4207
+epoch 31 val ndcg@100 0.4193 best 0.4207
+epoch 32 val ndcg@100 0.4225 best 0.4225
+epoch 33 val ndcg@100 0.4224 best 0.4225
+epoch 34 val ndcg@100 0.4236 best 0.4236
+epoch 35 val ndcg@100 0.4224 best 0.4236
+epoch 36 val ndcg@100 0.4218 best 0.4236
+epoch 37 val ndcg@100 0.4229 best 0.4236
+epoch 38 val ndcg@100 0.4221 best 0.4236
+epoch 39 val ndcg@100 0.4210 best 0.4236
+epoch 40 val ndcg@100 0.4211 best 0.4236
+epoch 41 val ndcg@100 0.4242 best 0.4242
+epoch 42 val ndcg@100 0.4243 best 0.4243
+epoch 43 val ndcg@100 0.4271 best 0.4271
+epoch 44 val ndcg@100 0.4266 best 0.4271
+epoch 45 val ndcg@100 0.4231 best 0.4271
+epoch 46 val ndcg@100 0.4205 best 0.4271
+epoch 47 val ndcg@100 0.4246 best 0.4271
+epoch 48 val ndcg@100 0.4234 best 0.4271
+epoch 49 val ndcg@100 0.4247 best 0.4271
+epoch 50 val ndcg@100 0.4223 best 0.4271
+
+model       split   NDCG@100  Recall@20  Recall@50
+RecVAE      val       0.4271     0.3607     0.4841
+RecVAE      test      0.4245     0.3606     0.4863
+EASE λ=500  val       0.4285     0.3635     0.4785
+EASE λ=500  test      0.4263     0.3564     0.4787
+Popularity  val       0.2178     0.1698     0.2435
+Popularity  test      0.2235     0.1759     0.2372
+RecVAE best epoch 43, params 4,490,497, train 236s

@@ -1,0 +1,252 @@
+{
+  "run_at": "2026-11-30 20:42:00",
+  "design_sha256": "e81bacc875f81b8e2953b0c30dc4ebd2c96f647bf1dc580049c962e25fce6ddd",
+  "means_full_precision": {
+    "Original LQ λ=100 (frozen)": 0.7145802688566542,
+    "Pure collaborative (ItemKNN cf)": 0.6557531770382713,
+    "Rank fusion α_rank=0": 0.7145802688566542,
+    "Rank fusion α_rank=0.1": 0.7178521428102187,
+    "Rank fusion α_rank=0.25": 0.7197453633113402,
+    "Rank fusion α_rank=0.5": 0.714915991451092,
+    "Score fusion α_score=0.5 (frozen)": 0.7210831725819501
+  },
+  "rank_alpha_means": {
+    "0": 0.7145802688566542,
+    "0.1": 0.7178521428102187,
+    "0.25": 0.7197453633113402,
+    "0.5": 0.714915991451092
+  },
+  "selected_alpha_rank": 0.25,
+  "primary": {
+    "a": "Rank fusion α_rank=0.25",
+    "b": "Score fusion α_score=0.5 (frozen)",
+    "budget": null,
+    "n_users": 67,
+    "mean_diff": -0.0013378092706097717,
+    "sd": 0.0215352592449767,
+    "se": 0.0026309506560277885,
+    "ci_t": [
+      -0.006599710582665348,
+      0.003924092041445806
+    ],
+    "ci_boot": [
+      -0.006394792782148064,
+      0.0038660596889837644
+    ],
+    "a_better": 28,
+    "b_better": 38,
+    "ties": 1
+  },
+  "comparisons": [
+    {
+      "a": "Rank fusion α_rank=0.1",
+      "b": "Original LQ λ=100 (frozen)",
+      "budget": null,
+      "n_users": 67,
+      "mean_diff": 0.0032718739535643193,
+      "sd": 0.0046673398624689135,
+      "se": 0.0005702063176198612,
+      "ci_t": [
+        0.002131461318324597,
+        0.004412286588804042
+      ],
+      "ci_boot": [
+        0.0021932264512077924,
+        0.0043912772855621745
+      ],
+      "a_better": 45,
+      "b_better": 10,
+      "ties": 12
+    },
+    {
+      "a": "Rank fusion α_rank=0.1",
+      "b": "Score fusion α_score=0.5 (frozen)",
+      "budget": null,
+      "n_users": 67,
+      "mean_diff": -0.0032310297717313865,
+      "sd": 0.03075581512113609,
+      "se": 0.0037574208440744462,
+      "ci_t": [
+        -0.010745871459880279,
+        0.004283811916417506
+      ],
+      "ci_boot": [
+        -0.0101369561607022,
+        0.0043763055616172246
+      ],
+      "a_better": 19,
+      "b_better": 45,
+      "ties": 3
+    },
+    {
+      "a": "Rank fusion α_rank=0.25",
+      "b": "Original LQ λ=100 (frozen)",
+      "budget": null,
+      "n_users": 67,
+      "mean_diff": 0.005165094454685934,
+      "sd": 0.01761140065419237,
+      "se": 0.002151575032258952,
+      "ci_t": [
+        0.0008619443901680297,
+        0.009468244519203839
+      ],
+      "ci_boot": [
+        0.0009137352859151901,
+        0.009150383250041038
+      ],
+      "a_better": 40,
+      "b_better": 23,
+      "ties": 4
+    },
+    {
+      "a": "Rank fusion α_rank=0.25",
+      "b": "Score fusion α_score=0.5 (frozen)",
+      "budget": null,
+      "n_users": 67,
+      "mean_diff": -0.0013378092706097717,
+      "sd": 0.0215352592449767,
+      "se": 0.0026309506560277885,
+      "ci_t": [
+        -0.006599710582665348,
+        0.003924092041445806
+      ],
+      "ci_boot": [
+        -0.006394792782148064,
+        0.0038660596889837644
+      ],
+      "a_better": 28,
+      "b_better": 38,
+      "ties": 1
+    },
+    {
+      "a": "Rank fusion α_rank=0.5",
+      "b": "Original LQ λ=100 (frozen)",
+      "budget": null,
+      "n_users": 67,
+      "mean_diff": 0.00033572259443765263,
+      "sd": 0.041198324566929026,
+      "se": 0.0050331764207524375,
+      "ci_t": [
+        -0.009730630247067223,
+        0.010402075435942527
+      ],
+      "ci_boot": [
+        -0.00969525529471206,
+        0.009722502887514415
+      ],
+      "a_better": 32,
+      "b_better": 32,
+      "ties": 3
+    },
+    {
+      "a": "Rank fusion α_rank=0.5",
+      "b": "Score fusion α_score=0.5 (frozen)",
+      "budget": null,
+      "n_users": 67,
+      "mean_diff": -0.0061671811308580534,
+      "sd": 0.02607871963734313,
+      "se": 0.0031860226876180755,
+      "ci_t": [
+        -0.012539226506094205,
+        0.00020486424437809753
+      ],
+      "ci_boot": [
+        -0.012377309659196187,
+        0.00015009235692644557
+      ],
+      "a_better": 25,
+      "b_better": 41,
+      "ties": 1
+    },
+    {
+      "a": "Score fusion α_score=0.5 (frozen)",
+      "b": "Original LQ λ=100 (frozen)",
+      "budget": null,
+      "n_users": 67,
+      "mean_diff": 0.006502903725295706,
+      "sd": 0.03267830666742248,
+      "se": 0.003992290568063949,
+      "ci_t": [
+        -0.0014816774108321919,
+        0.014487484861423604
+      ],
+      "ci_boot": [
+        -0.0016553101490676641,
+        0.013931131267091893
+      ],
+      "a_better": 45,
+      "b_better": 18,
+      "ties": 4
+    },
+    {
+      "a": "Pure collaborative (ItemKNN cf)",
+      "b": "Original LQ λ=100 (frozen)",
+      "budget": null,
+      "n_users": 67,
+      "mean_diff": -0.05882709181838312,
+      "sd": 0.09956491266352072,
+      "se": 0.012163790057486383,
+      "ci_t": [
+        -0.08315467193335589,
+        -0.034499511703410354
+      ],
+      "ci_boot": [
+        -0.08300893530696421,
+        -0.03580811903138133
+      ],
+      "a_better": 16,
+      "b_better": 50,
+      "ties": 1
+    },
+    {
+      "a": "Pure collaborative (ItemKNN cf)",
+      "b": "Score fusion α_score=0.5 (frozen)",
+      "budget": null,
+      "n_users": 67,
+      "mean_diff": -0.06532999554367884,
+      "sd": 0.08077331133136398,
+      "se": 0.00986803056417159,
+      "ci_t": [
+        -0.08506605667202202,
+        -0.04559393441533566
+      ],
+      "ci_boot": [
+        -0.08465939965775006,
+        -0.04651506667518241
+      ],
+      "a_better": 13,
+      "b_better": 54,
+      "ties": 0
+    }
+  ],
+  "recommendation": "retain the existing score fusion (α_score=0.5) as the candidate method; no rank-fusion α_rank has a higher validation mean",
+  "diagnostics": {
+    "zero_cf_fraction": 0.5910029498525073,
+    "zero_cf_fraction_liked": 0.46511627906976744,
+    "zero_cf_fraction_low_rated": 0.6816336884830035,
+    "all_equal_cf_sets": 0,
+    "candidate_sets": 201,
+    "set_size": {
+      "min": 8,
+      "q1": 21.0,
+      "median": 40.0,
+      "q3": 75.0,
+      "max": 704,
+      "mean": 67.46268656716418
+    },
+    "fusion_paths": {
+      "0": {
+        "alpha0": 201
+      },
+      "0.1": {
+        "fused": 201
+      },
+      "0.25": {
+        "fused": 201
+      },
+      "0.5": {
+        "fused": 201
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# macOS
+.DS_Store
+
+# Raw MovieLens datasets (excluded per GroupLens redistribution license)
+code/data/ml-*
+code/data/*.zip
+**/data_download/
+**/*.zip
+**/*.dat
+
+# Large model checkpoints / embeddings / caches
+**/*.pt
+**/*.npz
+**/checkpoints/
+**/embeddings/
+**/synopsis/

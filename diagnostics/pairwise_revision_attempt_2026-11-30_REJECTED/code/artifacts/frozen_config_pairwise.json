@@ -1,0 +1,142 @@
+{
+  "frozen_at": "2026-11-30 12:45:00",
+  "stage": "frozen after validation; no test user scored with the revised models",
+  "status": "EXPLORATORY revision: the test users were inspected before (original E1/E2, fine-genre follow-up)",
+  "objective": "pairwise_logistic_user_balanced",
+  "objective_definition": "mean over eligible background users of the mean over that user's (liked, disliked) Query pairs of log(1+exp(-(s_pos - s_neg))) + lambda * ||theta||^2; bias exported as 0",
+  "design_record": "docs/pairwise_revision_design.md",
+  "design_record_sha256": "cad71dd80f4d8a743ffd58db3e8f7cc8d411ddf8c5ca75f8eeb2541172c1f0a0",
+  "data_fingerprint": "93d9532b9bce1f8c",
+  "coefficients_sha256": "ffbbd1b69ba8fc77534284805f337d05123850d55e96296666f44dbf95068242",
+  "coefficient_entries": [
+    "hybrid|content6|B10|ridge=0.001|nonneg=False",
+    "hybrid|content6|B20|ridge=0.001|nonneg=False",
+    "hybrid|content6|B40|ridge=0.001|nonneg=False",
+    "hybrid|content7|B10|ridge=0.001|nonneg=False",
+    "hybrid|content7|B20|ridge=0.001|nonneg=False",
+    "hybrid|content7|B40|ridge=0.001|nonneg=False",
+    "hybrid|full8|B10|ridge=0.0001|nonneg=False",
+    "hybrid|full8|B10|ridge=0.001|nonneg=False",
+    "hybrid|full8|B10|ridge=0.01|nonneg=False",
+    "hybrid|full8|B10|ridge=0.1|nonneg=False",
+    "hybrid|full8|B20|ridge=0.0001|nonneg=False",
+    "hybrid|full8|B20|ridge=0.001|nonneg=False",
+    "hybrid|full8|B20|ridge=0.01|nonneg=False",
+    "hybrid|full8|B20|ridge=0.1|nonneg=False",
+    "hybrid|full8|B40|ridge=0.0001|nonneg=False",
+    "hybrid|full8|B40|ridge=0.001|nonneg=False",
+    "hybrid|full8|B40|ridge=0.01|nonneg=False",
+    "hybrid|full8|B40|ridge=0.1|nonneg=False",
+    "learned_quadratic|content6|B10|ridge=0.0001|nonneg=False",
+    "learned_quadratic|content6|B10|ridge=0.001|nonneg=False",
+    "learned_quadratic|content6|B10|ridge=0.01|nonneg=False",
+    "learned_quadratic|content6|B10|ridge=0.1|nonneg=False",
+    "learned_quadratic|content6|B20|ridge=0.0001|nonneg=False",
+    "learned_quadratic|content6|B20|ridge=0.001|nonneg=False",
+    "learned_quadratic|content6|B20|ridge=0.01|nonneg=False",
+    "learned_quadratic|content6|B20|ridge=0.1|nonneg=False",
+    "learned_quadratic|content6|B40|ridge=0.0001|nonneg=False",
+    "learned_quadratic|content6|B40|ridge=0.001|nonneg=False",
+    "learned_quadratic|content6|B40|ridge=0.01|nonneg=False",
+    "learned_quadratic|content6|B40|ridge=0.1|nonneg=False",
+    "learned_quadratic|full8|B10|ridge=0.0001|nonneg=False",
+    "learned_quadratic|full8|B10|ridge=0.001|nonneg=False",
+    "learned_quadratic|full8|B10|ridge=0.01|nonneg=False",
+    "learned_quadratic|full8|B10|ridge=0.1|nonneg=False",
+    "learned_quadratic|full8|B20|ridge=0.0001|nonneg=False",
+    "learned_quadratic|full8|B20|ridge=0.001|nonneg=False",
+    "learned_quadratic|full8|B20|ridge=0.01|nonneg=False",
+    "learned_quadratic|full8|B20|ridge=0.1|nonneg=False",
+    "learned_quadratic|full8|B40|ridge=0.0001|nonneg=False",
+    "learned_quadratic|full8|B40|ridge=0.001|nonneg=False",
+    "learned_quadratic|full8|B40|ridge=0.01|nonneg=False",
+    "learned_quadratic|full8|B40|ridge=0.1|nonneg=False"
+  ],
+  "code_sha256": {
+    "data.py": "6715e2df7cba0b86b9aecbe2db5bd97f6a0e833a76c5b1796b6ea26cff7eba79",
+    "models.py": "a07239c00a4739947ef58b4ab72eeab558ec229920d4b9258aefa15df95db2db",
+    "hybrid_models.py": "eea37c8d4de3b25d75abc1e256997e655a13054709c6a320f4c23cdddf5ab317",
+    "evaluate.py": "dad16147093cb57c75365160ee1e75fc48fa39b290b2079a83099975e1878664",
+    "background_training.py": "0473847fafad93d59392a5d649b4d392a1cb8f3ec942ebcb1d1a173589b11ab7",
+    "training.py": "a6d82af8b24fdefb978d5338aba813095136fa9443058960604b89fe4d56347f",
+    "official_models.py": "86d0b85f51c748eff7c8fb928a0d01507485b8d9c6ccff16bbf1d4c2513f1567",
+    "experiments.py": "d6bb69b9e6eaeee28891a9180835042acd8ad7a12d84336359e6258f370efdb7",
+    "experiment_e1.py": "e38ff4134fb8c5f64a23e890c5862130bb252fae160bfb75239a8ec45cbd4d58",
+    "experiment_e2.py": "490390fc8209596f946596f2367ff1a85e92b517d90b8bee32931b15a44d2faa"
+  },
+  "replaces_original_freeze": {
+    "file": "frozen_config.json",
+    "sha256": "d655ea99f79c80fb44bc9d5d60bb0a9d8f573a7a1dbd17c2f7e311917f566d91",
+    "coefficients_sha256": "4dc2286788e4370262085d085d10c52fcb8e9bff339e31c7409bb84e202159fc"
+  },
+  "training_config": {
+    "n_folds": 5,
+    "fold_seed": 2027,
+    "support_seed": 2028,
+    "budgets": [
+      10,
+      20,
+      40
+    ],
+    "min_query_pos": 1,
+    "min_query_neg": 1
+  },
+  "budget_policy": "separate coefficients per budget",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "main_budget": 20,
+  "budgets": [
+    10,
+    20,
+    40
+  ],
+  "lq_lambda_grid": [
+    0.0001,
+    0.001,
+    0.01,
+    0.1
+  ],
+  "hybrid_lambda": 0.001,
+  "selection_rule": "max user-level mean validation AUC at L20 (rounded to 6 decimals); ties -> earlier distance set (full8 first) / smaller lambda",
+  "selection_scores": {
+    "hybrid content6": 0.6885655898108173,
+    "hybrid content7": 0.7017663596863445,
+    "hybrid full8": 0.7065518764180321,
+    "hybrid full8 lam=0.0001 (diagnostic)": 0.7066221029282067,
+    "hybrid full8 lam=0.001 (diagnostic)": 0.7065518764180321,
+    "hybrid full8 lam=0.01 (diagnostic)": 0.7060465199545074,
+    "hybrid full8 lam=0.1 (diagnostic)": 0.7063460245171636,
+    "lq lam=0.0001": 0.7085574941071208,
+    "lq lam=0.001": 0.7098236015022354,
+    "lq lam=0.01": 0.7127793471619063,
+    "lq lam=0.1": 0.7047456786466333
+  },
+  "selected": {
+    "hybrid_distance": "full8",
+    "hybrid_lambda": 0.001,
+    "learned_quadratic_lambda": 0.01
+  },
+  "acceptance": {
+    "rule": "accept iff S_pw(LQ selected) >= S_orig(LQ) and S_pw(Hybrid selected) >= S_orig(Hybrid); full-precision validation mean AUC at L20",
+    "pairwise_lq": 0.7127793471619063,
+    "original_lq": 0.7145802688566542,
+    "lq_ok": false,
+    "pairwise_hybrid": 0.7065518764180321,
+    "original_hybrid": 0.7064664141312119,
+    "hybrid_ok": true,
+    "original_frozen_values": {
+      "hybrid": 0.7064664141312119,
+      "lq": 0.7145802688566543
+    },
+    "accepted": false
+  },
+  "e1_users": "all users of the role eligible at L20",
+  "e2_users": "users of the role eligible at L40 (matched across budgets)",
+  "primary_contrasts": [
+    "Hybrid full8+q - Quality (mean_rating)",
+    "LearnedQuad full8+q - Hybrid full8+q"
+  ]
+}

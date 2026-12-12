@@ -1,0 +1,15 @@
+catalogue_movies : 9742
+missing_imdbId : 0
+missing_tmdbId : 8
+duplicate_imdbId_groups : (0, [])
+duplicate_tmdbId_groups : (2, [{'movieId': 6003, 'title': 'Confessions of a Dangerous Mind (2002)', 'tmdbId': 4912}, {'movieId': 144606, 'title': 'Confessions of a Dangerous Mind (2002)', 'tmdbId': 4912}])
+missing_year_in_title : 13
+same_title_different_year_groups : 251
+titles_with_aka_or_alternate_name : 1073
+no_genres_listed : 34
+background_query_movies_B20 : 4107
+background_rated_movies : 5934
+background_support_movies_B20_note : Support movies are background users' first 20 liked movies; included via all rated
+validation_L20_history_movies_union_seeds : 1587
+validation_L20_heldout_movies_union_seeds : 3374
+movies_needed_for_L20_training_and_validation : 6742

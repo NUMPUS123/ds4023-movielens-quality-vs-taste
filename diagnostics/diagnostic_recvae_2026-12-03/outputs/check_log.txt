@@ -1,0 +1,32 @@
+check_01_training_users_background_only
+   final matrix: 317 users, all background (none of 286 evaluation users); all 12 checkpoints store this user list and vocabulary; each fold matrix excludes its own fold's users
+   PASS
+check_02_eval_ratings_never_enter_training
+   permuting every validation/test user's ratings leaves the training matrix, users and vocabulary bit-identical
+   PASS
+check_03_inputs_are_permitted_history_only
+   201 user×seed inputs equal the indicator of L20 history ∩ vocabulary exactly; no candidate column is ever set; adding a supported candidate to the history changes the input (201 cases)
+   PASS
+check_04_heldout_labels_and_ratings_do_not_matter
+   flipped held-out labels and changed held-out rating values (labels kept): all 201 prediction vectors bit-identical
+   PASS
+check_05_id_mappings
+   3674 items / 317 users sorted and bijective; rebuild identical; matrix entries equal the 16,958 (user, liked movie) pairs exactly; checkpoint vocabularies identical
+   PASS
+check_06_candidate_alignment
+   201 user×seed candidate lists and labels equal the verified export row-for-row (same order); users, seeds and roles match the saved ItemKNN per-user×seed results
+   PASS
+check_07_finite_and_fallback
+   all scores finite for 12 models × 201 user×seeds; repeated scoring identical; every fallback score = b0 + b1·q exactly; real empty histories: 0; a synthetic all-unsupported history reproduces the Quality AUC exactly
+   PASS
+check_08_deterministic_inference_and_training
+   eval mode, z = posterior mean (log_pi == log_softmax(decoder(mu))); repeated and reloaded inference bit-identical; two 3-epoch retrainings with the same seed give bit-identical weights
+   PASS
+check_09_loss_terms_and_masking
+   multinomial log-likelihood, Gaussian log-densities, composite-prior log-mixture (3/20, 3/4, 1/10; log σ²=10; old posterior on clean input) and β=γ|x| match a float64 re-computation (mll -507.3559 vs -507.3559, kld 1.71867 vs 1.71867); dropout 0.5 only in encoder passes (prior always 0); encoder pass changes only encoder weights, decoder pass only decoder weights; encoder_old == encoder after update
+   PASS
+check_10_baselines_reproduce
+   recomputed with the original code / verified export: Blend α=0.5 0.7210831725819501 (|Δ| 0.0e+00); Original LQ λ=100 (frozen) 0.7145802688566542 (|Δ| 0.0e+00); Quality (mean_rating) 0.6869521981428919 (|Δ| 0.0e+00); 603 per-user×seed AUCs within 1e-12
+   PASS
+
+10 passed, 0 failed

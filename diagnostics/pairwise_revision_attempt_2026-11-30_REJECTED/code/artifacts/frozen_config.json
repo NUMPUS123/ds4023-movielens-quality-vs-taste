@@ -1,0 +1,70 @@
+{
+  "frozen_at": "2026-11-19 17:56:37",
+  "stage": "maintenance revision of an already evaluated study; original selection and coefficients retained",
+  "data_fingerprint": "93d9532b9bce1f8c",
+  "coefficients_sha256": "4dc2286788e4370262085d085d10c52fcb8e9bff339e31c7409bb84e202159fc",
+  "code_sha256": {
+    "data.py": "6715e2df7cba0b86b9aecbe2db5bd97f6a0e833a76c5b1796b6ea26cff7eba79",
+    "models.py": "a07239c00a4739947ef58b4ab72eeab558ec229920d4b9258aefa15df95db2db",
+    "hybrid_models.py": "eea37c8d4de3b25d75abc1e256997e655a13054709c6a320f4c23cdddf5ab317",
+    "evaluate.py": "dad16147093cb57c75365160ee1e75fc48fa39b290b2079a83099975e1878664",
+    "background_training.py": "0473847fafad93d59392a5d649b4d392a1cb8f3ec942ebcb1d1a173589b11ab7",
+    "training.py": "d344f9f1d318935ee6a0899339f82a451b67fd764af43c46fa34f2d4c460930f",
+    "official_models.py": "78e26ed910b608066fc551412793ec08b0de9aa56fbef678d624942a38d117c1",
+    "experiments.py": "ac1dcefd724100bc7a13fb35bc40a65ae4298b3700c690fe047965de15c2d845",
+    "experiment_e1.py": "e86cda43c382726e8ab5e274254cc7f24350313e1a856c55138d8c42cdac5911",
+    "experiment_e2.py": "7d4e2b91e77dec3e2859b2d76c97cbcf41ef2b7d702b283a2b02164d77223382"
+  },
+  "training_config": {
+    "n_folds": 5,
+    "fold_seed": 2027,
+    "support_seed": 2028,
+    "budgets": [
+      10,
+      20,
+      40
+    ],
+    "min_query_pos": 1,
+    "min_query_neg": 1
+  },
+  "budget_policy": "separate coefficients per budget",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "main_budget": 20,
+  "budgets": [
+    10,
+    20,
+    40
+  ],
+  "selection_rule": "max user-level mean validation AUC at L20; ties -> original/simpler option",
+  "selection_scores": {
+    "hybrid content6": 0.689272702736201,
+    "hybrid content7": 0.7032011361136827,
+    "hybrid full8": 0.7064664141312119,
+    "lq ridge=0": 0.7133098186753402,
+    "lq ridge=10": 0.7136450009742543,
+    "lq ridge=100": 0.7145802688566543,
+    "lq ridge=1000": 0.7116223828808321
+  },
+  "selected": {
+    "hybrid_distance": "full8",
+    "learned_quadratic_ridge": 100.0
+  },
+  "e1_users": "all users of the role eligible at L20",
+  "e2_users": "users of the role eligible at L40 (matched across budgets)",
+  "primary_contrasts": [
+    "Hybrid full8+q - Quality (mean_rating)",
+    "LearnedQuad full8+q - Hybrid full8+q"
+  ],
+  "maintenance_revision": {
+    "date": "2026-11-24",
+    "reason": "Remove historical PCA model and dependent exploration; retain selected models and coefficients.",
+    "original_freeze_file": "original_frozen_config.json",
+    "original_freeze_sha256": "578f8b7a2207c3dcf6d6cfaf827d7af96a3f664eb7846bd572773d358719d89b",
+    "selection_repeated": false,
+    "coefficients_retrained": false
+  }
+}

@@ -1,0 +1,26 @@
+check_1_alpha0_reproduces_original
+   α=0 scores == official LQ λ=100 scores bit-for-bit (201 user×seed); mean AUC 0.7145802688566542 vs frozen 0.7145802688566543 (|Δ| 1.1e-16)
+   PASS
+check_2_no_eval_ratings_in_training_matrix
+   matrix users (323) = background users with ≥1 like, none of the 286 evaluation users; permuting all validation/test ratings leaves matrix, similarities and scales identical
+   PASS
+check_3_oof_excludes_target_fold
+   every fold-f matrix has no fold-f user; permuting fold-f users' ratings leaves it unchanged (5 folds); calibration rows recomputed identically
+   PASS
+check_4_profiles_use_only_history
+   cf equals a direct sum over the L20 history only (3386 known candidates, |Δ| ≤ 1e-15); unknown candidates score 0; the pipeline's cf equals the score from u.history(20) for all 67 users; adding further liked movies to the history argument changes cf for 65 users (the argument matters, and only L20 is passed); background rows use Support only (asserted disjoint from Query in calibrate.py)
+   PASS
+check_5_heldout_labels_do_not_matter
+   flipping held-out labels in place, and changing held-out rating values with labels kept: every score (Quality, LQ, cf, all blends) identical
+   PASS
+check_6_missing_coverage_gives_lq
+   unknown history -> cf 0 -> every blend == LQ exactly; unknown candidate -> 0; on real data all 8014 zero-cf candidates keep the exact LQ score at every α; zero-variance guard -> ratio 0 -> LQ
+   PASS
+check_7_matches_original_evaluation
+   67 users × seeds 0-2; per-user LQ and Quality AUCs and positive/negative counts equal reports/e1_validation_per_user.csv exactly (402 rows)
+   PASS
+check_8_deterministic
+   two complete rebuilds (matrix, similarities, all scores) bit-identical; all scores finite
+   PASS
+
+8 passed, 0 failed

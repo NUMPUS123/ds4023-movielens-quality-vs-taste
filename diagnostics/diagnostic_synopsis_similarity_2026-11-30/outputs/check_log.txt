@@ -1,0 +1,28 @@
+check_1_original_inputs_unchanged
+   Quality and original LQ λ=100 per-user AUCs and test counts equal reports/e1_validation_per_user.csv (402 rows); 67 users at every seed; features equal a fresh build
+   PASS
+check_2_support_query_and_profiles
+   130 background users: Support ∩ Query = ∅ and rows = Query; validation history ∩ held-out = ∅ at every seed
+   PASS
+check_3_no_evaluation_ratings_in_training
+   permuting all validation/test ratings: partition, features, rows incl. sim, coefficients bit-identical
+   PASS
+check_4_heldout_rating_values_do_not_matter
+   changing every held-out rating value (labels kept): features, items, labels, sims and predictions identical
+   PASS
+check_5_missing_text_finite_and_reproducible
+   no-text profile -> sim 0, finite; partial text finite and reproducible; real data all finite
+   PASS
+check_6_eta_zero_reproduces_original
+   η=0 + original coefficients == LearnedQuadraticModel.score exactly; solver without sim == fit_coefficients == stored coefficients, bit for bit, at every λ
+   PASS
+check_7_windows_pooling_reproducible
+Fetching 11 files:   0%|          | 0/11 [00:00<?, ?it/s]Fetching 11 files: 100%|██████████| 11/11 [00:00<00:00, 4307.07it/s]
+W1130 18:16:09.950000 29710 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 23167.98it/s]
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 21007.21it/s]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (1141 > 512). Running this sequence through the model will result in indexing errors
+   windows ≤254 tokens, full coverage, overlap exactly 64; single-window pooling == SentenceTransformer (cos > 0.99999); 15 random cached embeddings recomputed (atol 1e-6); all unit norm
+   PASS
+
+7 passed, 0 failed

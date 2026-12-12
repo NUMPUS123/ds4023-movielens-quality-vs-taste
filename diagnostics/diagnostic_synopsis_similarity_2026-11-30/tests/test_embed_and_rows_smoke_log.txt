@@ -1,0 +1,9 @@
+Fetching 30 files:   0%|          | 0/30 [00:00<?, ?it/s]Fetching 30 files:   3%|▎         | 1/30 [00:00<00:14,  1.97it/s]Fetching 30 files:   7%|▋         | 2/30 [00:00<00:09,  2.85it/s]Fetching 30 files:  10%|█         | 3/30 [00:00<00:08,  3.31it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 30 files:  13%|█▎        | 4/30 [00:01<00:12,  2.03it/s]Fetching 30 files:  17%|█▋        | 5/30 [00:02<00:10,  2.49it/s]Fetching 30 files:  23%|██▎       | 7/30 [00:02<00:06,  3.72it/s]Fetching 30 files:  30%|███       | 9/30 [00:13<00:50,  2.42s/it]Fetching 30 files:  33%|███▎      | 10/30 [00:19<01:07,  3.37s/it]Fetching 30 files:  37%|███▋      | 11/30 [00:21<00:59,  3.12s/it]Fetching 30 files:  40%|████      | 12/30 [00:22<00:45,  2.53s/it]Fetching 30 files:  50%|█████     | 15/30 [00:22<00:18,  1.22s/it]Fetching 30 files:  53%|█████▎    | 16/30 [00:23<00:15,  1.14s/it]Fetching 30 files:  63%|██████▎   | 19/30 [00:24<00:07,  1.39it/s]Fetching 30 files:  73%|███████▎  | 22/30 [00:25<00:05,  1.60it/s]Fetching 30 files:  80%|████████  | 24/30 [00:27<00:03,  1.59it/s]Fetching 30 files:  83%|████████▎ | 25/30 [00:32<00:07,  1.41s/it]Fetching 30 files:  87%|████████▋ | 26/30 [00:33<00:05,  1.35s/it]Fetching 30 files:  90%|█████████ | 27/30 [00:35<00:04,  1.41s/it]Fetching 30 files:  93%|█████████▎| 28/30 [00:40<00:04,  2.35s/it]Fetching 30 files: 100%|██████████| 30/30 [00:40<00:00,  1.36s/it]
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+tokens  12  cos(mine, ST) = 1.00000000
+tokens 136  cos(mine, ST) = 1.00000000
+tokens 178  cos(mine, ST) = 1.00000012
+25 synopses in 1.0s; tokens median 755, windows [2, 3, 4, 5, 6]
+deterministic re-embedding and unit norm: ok
+rows 12517, users 130, sim nonzero 13, coef shapes [(11,), (11,), (11,), (11,)], finite True

@@ -1,0 +1,222 @@
+{
+  "source": "data/ml-latest-small",
+  "config": {
+    "pos_threshold": 4.0,
+    "neg_threshold": 2.0,
+    "test_pos_frac": 0.2,
+    "min_test_pos": 5,
+    "min_test_neg": 3,
+    "budgets": [
+      10,
+      20,
+      40
+    ],
+    "background_frac": 0.2,
+    "val_frac": 0.3,
+    "partition_seed": 2026,
+    "mean_smoothing": 5.0
+  },
+  "n_movies": 9742,
+  "n_rated_movies": 9724,
+  "n_users": 610,
+  "n_ratings": 100836,
+  "rating_histogram": {
+    "0.5": 1370,
+    "1.0": 2811,
+    "1.5": 1791,
+    "2.0": 7551,
+    "2.5": 5550,
+    "3.0": 20047,
+    "3.5": 13136,
+    "4.0": 26818,
+    "4.5": 8551,
+    "5.0": 13211
+  },
+  "n_liked": 48580,
+  "n_low_rated": 13523,
+  "n_neutral_excluded": 38733,
+  "liked_per_user_quantiles": {
+    "10": 13.0,
+    "25": 21.0,
+    "50": 40.0,
+    "75": 91.75,
+    "90": 200.20000000000005
+  },
+  "low_rated_per_user_quantiles": {
+    "10": 0.0,
+    "25": 2.0,
+    "50": 6.0,
+    "75": 18.0,
+    "90": 47.10000000000002
+  },
+  "users_with_zero_low_ratings": 84,
+  "missing_year_movies": 12,
+  "no_genre_listed_movies": 34,
+  "movies_in_no_genre_group": 446,
+  "genre_group_share": {
+    "action_adventure": 0.2546704988708684,
+    "scifi_fantasy": 0.1687538493122562,
+    "drama_romance": 0.5156025456785054,
+    "comedy_animation_children": 0.4369739273249846,
+    "crime_mystery_thriller_horror": 0.32508725107780745
+  },
+  "sensitivity_neg_le_3": {
+    "users_with_>=3_ratings_le_3": 582
+  },
+  "splits": [
+    {
+      "seed": 0,
+      "n_background_users": 324,
+      "n_evaluation_users": 286,
+      "validation": {
+        "L10": 86,
+        "L20": 67,
+        "L40": 50
+      },
+      "test": {
+        "L10": 200,
+        "L20": 173,
+        "L40": 122
+      },
+      "exclusions": {
+        "users_total": 610,
+        "users_without_labels": 0,
+        "ineligible_fewer_than_3_negatives": 195,
+        "ineligible_fewer_than_10_training_positives": 58,
+        "eligible": 357,
+        "eligible_moved_to_background": 71,
+        "background_users": 324,
+        "validation_users": 86,
+        "test_users": 200
+      }
+    },
+    {
+      "seed": 1,
+      "n_background_users": 324,
+      "n_evaluation_users": 286,
+      "validation": {
+        "L10": 86,
+        "L20": 67,
+        "L40": 50
+      },
+      "test": {
+        "L10": 200,
+        "L20": 173,
+        "L40": 122
+      },
+      "exclusions": {
+        "users_total": 610,
+        "users_without_labels": 0,
+        "ineligible_fewer_than_3_negatives": 195,
+        "ineligible_fewer_than_10_training_positives": 58,
+        "eligible": 357,
+        "eligible_moved_to_background": 71,
+        "background_users": 324,
+        "validation_users": 86,
+        "test_users": 200
+      }
+    },
+    {
+      "seed": 2,
+      "n_background_users": 324,
+      "n_evaluation_users": 286,
+      "validation": {
+        "L10": 86,
+        "L20": 67,
+        "L40": 50
+      },
+      "test": {
+        "L10": 200,
+        "L20": 173,
+        "L40": 122
+      },
+      "exclusions": {
+        "users_total": 610,
+        "users_without_labels": 0,
+        "ineligible_fewer_than_3_negatives": 195,
+        "ineligible_fewer_than_10_training_positives": 58,
+        "eligible": 357,
+        "eligible_moved_to_background": 71,
+        "background_users": 324,
+        "validation_users": 86,
+        "test_users": 200
+      }
+    }
+  ],
+  "background": {
+    "users": 324,
+    "ratings": 33203,
+    "movies_with_background_rating": 5934,
+    "eval_labelled_ratings_on_covered_movies": 0.913,
+    "background_mean_rating": 3.571,
+    "evaluation_mean_rating": 3.467,
+    "evaluation_ratings_in_background": 0
+  },
+  "labels_by_role": {
+    "validation": {
+      "users": 86,
+      "training_positive_pool": 7855,
+      "test_liked": 1987,
+      "test_low_rated": 2863,
+      "test_liked_share": 0.41
+    },
+    "test": {
+      "users": 200,
+      "training_positive_pool": 17385,
+      "test_liked": 4377,
+      "test_low_rated": 6768,
+      "test_liked_share": 0.393
+    }
+  },
+  "feature_nan_count": 0,
+  "feature_scaling": {
+    "action_adventure": {
+      "background_mean": 0.306,
+      "background_std": 0.461,
+      "eval_movies_mean": 0.269,
+      "eval_movies_std": 0.443
+    },
+    "scifi_fantasy": {
+      "background_mean": 0.206,
+      "background_std": 0.405,
+      "eval_movies_mean": 0.177,
+      "eval_movies_std": 0.382
+    },
+    "drama_romance": {
+      "background_mean": 0.508,
+      "background_std": 0.5,
+      "eval_movies_mean": 0.514,
+      "eval_movies_std": 0.5
+    },
+    "comedy_animation_children": {
+      "background_mean": 0.427,
+      "background_std": 0.495,
+      "eval_movies_mean": 0.454,
+      "eval_movies_std": 0.498
+    },
+    "crime_mystery_thriller_horror": {
+      "background_mean": 0.349,
+      "background_std": 0.477,
+      "eval_movies_mean": 0.326,
+      "eval_movies_std": 0.469
+    },
+    "release_year": {
+      "background_mean": -0.0,
+      "background_std": 1.0,
+      "eval_movies_mean": -0.042,
+      "eval_movies_std": 1.097
+    },
+    "popularity": {
+      "background_mean": 0.0,
+      "background_std": 1.0,
+      "eval_movies_mean": -0.451,
+      "eval_movies_std": 1.232
+    },
+    "mean_rating": {
+      "background_mean": -0.0,
+      "background_std": 1.0,
+      "eval_movies_mean": 0.109,
+      "eval_movies_std": 0.857
+    }
+  }
+}

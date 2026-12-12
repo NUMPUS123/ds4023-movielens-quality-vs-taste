@@ -1,0 +1,1810 @@
+seed,userId,role,budget,label,auc,n_test_pos,n_test_neg
+0,4,validation,20,Quality (mean_rating),0.5259026687598116,26,49
+0,4,validation,20,Original LQ λ=0,0.5839874411302983,26,49
+0,4,validation,20,Original LQ λ=10,0.5816326530612245,26,49
+0,4,validation,20,Original LQ λ=100,0.5894819466248038,26,49
+0,4,validation,20,Original LQ λ=1000,0.5824175824175825,26,49
+0,4,validation,20,Augmented LQ+synopsis λ=0,0.5824175824175825,26,49
+0,4,validation,20,Augmented LQ+synopsis λ=10,0.5824175824175825,26,49
+0,4,validation,20,Augmented LQ+synopsis λ=100,0.5863422291993721,26,49
+0,4,validation,20,Augmented LQ+synopsis λ=1000,0.5832025117739403,26,49
+0,11,validation,20,Quality (mean_rating),0.825,8,5
+0,11,validation,20,Original LQ λ=0,0.775,8,5
+0,11,validation,20,Original LQ λ=10,0.775,8,5
+0,11,validation,20,Original LQ λ=100,0.775,8,5
+0,11,validation,20,Original LQ λ=1000,0.775,8,5
+0,11,validation,20,Augmented LQ+synopsis λ=0,0.775,8,5
+0,11,validation,20,Augmented LQ+synopsis λ=10,0.775,8,5
+0,11,validation,20,Augmented LQ+synopsis λ=100,0.775,8,5
+0,11,validation,20,Augmented LQ+synopsis λ=1000,0.775,8,5
+0,20,validation,20,Quality (mean_rating),0.767578125,24,32
+0,20,validation,20,Original LQ λ=0,0.7473958333333334,24,32
+0,20,validation,20,Original LQ λ=10,0.7513020833333334,24,32
+0,20,validation,20,Original LQ λ=100,0.7473958333333334,24,32
+0,20,validation,20,Original LQ λ=1000,0.7604166666666666,24,32
+0,20,validation,20,Augmented LQ+synopsis λ=0,0.7486979166666666,24,32
+0,20,validation,20,Augmented LQ+synopsis λ=10,0.7486979166666666,24,32
+0,20,validation,20,Augmented LQ+synopsis λ=100,0.7473958333333334,24,32
+0,20,validation,20,Augmented LQ+synopsis λ=1000,0.7604166666666666,24,32
+0,21,validation,20,Quality (mean_rating),0.518336070060208,29,63
+0,21,validation,20,Original LQ λ=0,0.6781609195402298,29,63
+0,21,validation,20,Original LQ λ=10,0.6787082649151615,29,63
+0,21,validation,20,Original LQ λ=100,0.6819923371647509,29,63
+0,21,validation,20,Original LQ λ=1000,0.6732348111658456,29,63
+0,21,validation,20,Augmented LQ+synopsis λ=0,0.6825396825396826,29,63
+0,21,validation,20,Augmented LQ+synopsis λ=10,0.6847290640394089,29,63
+0,21,validation,20,Augmented LQ+synopsis λ=100,0.6836343732895457,29,63
+0,21,validation,20,Augmented LQ+synopsis λ=1000,0.6732348111658456,29,63
+0,22,validation,20,Quality (mean_rating),0.7113702623906706,7,49
+0,22,validation,20,Original LQ λ=0,0.7259475218658892,7,49
+0,22,validation,20,Original LQ λ=10,0.7230320699708455,7,49
+0,22,validation,20,Original LQ λ=100,0.7346938775510204,7,49
+0,22,validation,20,Original LQ λ=1000,0.7521865889212828,7,49
+0,22,validation,20,Augmented LQ+synopsis λ=0,0.7113702623906706,7,49
+0,22,validation,20,Augmented LQ+synopsis λ=10,0.7113702623906706,7,49
+0,22,validation,20,Augmented LQ+synopsis λ=100,0.7230320699708455,7,49
+0,22,validation,20,Augmented LQ+synopsis λ=1000,0.7463556851311953,7,49
+0,28,validation,20,Quality (mean_rating),0.7120406189555126,22,94
+0,28,validation,20,Original LQ λ=0,0.6329787234042553,22,94
+0,28,validation,20,Original LQ λ=10,0.6329787234042553,22,94
+0,28,validation,20,Original LQ λ=100,0.6329787234042553,22,94
+0,28,validation,20,Original LQ λ=1000,0.6179883945841392,22,94
+0,28,validation,20,Augmented LQ+synopsis λ=0,0.6349129593810445,22,94
+0,28,validation,20,Augmented LQ+synopsis λ=10,0.6339458413926499,22,94
+0,28,validation,20,Augmented LQ+synopsis λ=100,0.6320116054158608,22,94
+0,28,validation,20,Augmented LQ+synopsis λ=1000,0.6189555125725339,22,94
+0,31,validation,20,Quality (mean_rating),0.5714285714285714,7,5
+0,31,validation,20,Original LQ λ=0,0.5428571428571428,7,5
+0,31,validation,20,Original LQ λ=10,0.5428571428571428,7,5
+0,31,validation,20,Original LQ λ=100,0.5428571428571428,7,5
+0,31,validation,20,Original LQ λ=1000,0.5428571428571428,7,5
+0,31,validation,20,Augmented LQ+synopsis λ=0,0.5428571428571428,7,5
+0,31,validation,20,Augmented LQ+synopsis λ=10,0.5428571428571428,7,5
+0,31,validation,20,Augmented LQ+synopsis λ=100,0.5428571428571428,7,5
+0,31,validation,20,Augmented LQ+synopsis λ=1000,0.5428571428571428,7,5
+0,45,validation,20,Quality (mean_rating),0.8148148148148148,54,33
+0,45,validation,20,Original LQ λ=0,0.8619528619528619,54,33
+0,45,validation,20,Original LQ λ=10,0.8613916947250281,54,33
+0,45,validation,20,Original LQ λ=100,0.8630751964085297,54,33
+0,45,validation,20,Original LQ λ=1000,0.8619528619528619,54,33
+0,45,validation,20,Augmented LQ+synopsis λ=0,0.8630751964085297,54,33
+0,45,validation,20,Augmented LQ+synopsis λ=10,0.8636363636363636,54,33
+0,45,validation,20,Augmented LQ+synopsis λ=100,0.8647586980920314,54,33
+0,45,validation,20,Augmented LQ+synopsis λ=1000,0.8613916947250281,54,33
+0,51,validation,20,Quality (mean_rating),0.6798780487804879,41,40
+0,51,validation,20,Original LQ λ=0,0.6969512195121951,41,40
+0,51,validation,20,Original LQ λ=10,0.6957317073170731,41,40
+0,51,validation,20,Original LQ λ=100,0.6926829268292682,41,40
+0,51,validation,20,Original LQ λ=1000,0.6835365853658537,41,40
+0,51,validation,20,Augmented LQ+synopsis λ=0,0.6969512195121951,41,40
+0,51,validation,20,Augmented LQ+synopsis λ=10,0.697560975609756,41,40
+0,51,validation,20,Augmented LQ+synopsis λ=100,0.6926829268292682,41,40
+0,51,validation,20,Augmented LQ+synopsis λ=1000,0.6859756097560976,41,40
+0,59,validation,20,Quality (mean_rating),0.6666666666666666,18,6
+0,59,validation,20,Original LQ λ=0,0.8518518518518519,18,6
+0,59,validation,20,Original LQ λ=10,0.8518518518518519,18,6
+0,59,validation,20,Original LQ λ=100,0.8333333333333334,18,6
+0,59,validation,20,Original LQ λ=1000,0.7592592592592593,18,6
+0,59,validation,20,Augmented LQ+synopsis λ=0,0.8518518518518519,18,6
+0,59,validation,20,Augmented LQ+synopsis λ=10,0.8518518518518519,18,6
+0,59,validation,20,Augmented LQ+synopsis λ=100,0.8240740740740741,18,6
+0,59,validation,20,Augmented LQ+synopsis λ=1000,0.7592592592592593,18,6
+0,63,validation,20,Quality (mean_rating),0.736231884057971,30,23
+0,63,validation,20,Original LQ λ=0,0.6347826086956522,30,23
+0,63,validation,20,Original LQ λ=10,0.636231884057971,30,23
+0,63,validation,20,Original LQ λ=100,0.6376811594202898,30,23
+0,63,validation,20,Original LQ λ=1000,0.6405797101449275,30,23
+0,63,validation,20,Augmented LQ+synopsis λ=0,0.6318840579710145,30,23
+0,63,validation,20,Augmented LQ+synopsis λ=10,0.6318840579710145,30,23
+0,63,validation,20,Augmented LQ+synopsis λ=100,0.636231884057971,30,23
+0,63,validation,20,Augmented LQ+synopsis λ=1000,0.6405797101449275,30,23
+0,68,validation,20,Quality (mean_rating),0.614204081632653,70,175
+0,68,validation,20,Original LQ λ=0,0.5663673469387756,70,175
+0,68,validation,20,Original LQ λ=10,0.566530612244898,70,175
+0,68,validation,20,Original LQ λ=100,0.5696326530612245,70,175
+0,68,validation,20,Original LQ λ=1000,0.5860408163265306,70,175
+0,68,validation,20,Augmented LQ+synopsis λ=0,0.561469387755102,70,175
+0,68,validation,20,Augmented LQ+synopsis λ=10,0.5615510204081633,70,175
+0,68,validation,20,Augmented LQ+synopsis λ=100,0.566204081632653,70,175
+0,68,validation,20,Augmented LQ+synopsis λ=1000,0.5847346938775511,70,175
+0,73,validation,20,Quality (mean_rating),0.7069943289224953,23,23
+0,73,validation,20,Original LQ λ=0,0.720226843100189,23,23
+0,73,validation,20,Original LQ λ=10,0.724007561436673,23,23
+0,73,validation,20,Original LQ λ=100,0.7145557655954632,23,23
+0,73,validation,20,Original LQ λ=1000,0.7277882797731569,23,23
+0,73,validation,20,Augmented LQ+synopsis λ=0,0.720226843100189,23,23
+0,73,validation,20,Augmented LQ+synopsis λ=10,0.722117202268431,23,23
+0,73,validation,20,Augmented LQ+synopsis λ=100,0.7088846880907372,23,23
+0,73,validation,20,Augmented LQ+synopsis λ=1000,0.724007561436673,23,23
+0,79,validation,20,Quality (mean_rating),0.5227272727272727,11,4
+0,79,validation,20,Original LQ λ=0,0.5681818181818182,11,4
+0,79,validation,20,Original LQ λ=10,0.5681818181818182,11,4
+0,79,validation,20,Original LQ λ=100,0.5681818181818182,11,4
+0,79,validation,20,Original LQ λ=1000,0.5909090909090909,11,4
+0,79,validation,20,Augmented LQ+synopsis λ=0,0.5909090909090909,11,4
+0,79,validation,20,Augmented LQ+synopsis λ=10,0.5909090909090909,11,4
+0,79,validation,20,Augmented LQ+synopsis λ=100,0.5909090909090909,11,4
+0,79,validation,20,Augmented LQ+synopsis λ=1000,0.5909090909090909,11,4
+0,84,validation,20,Quality (mean_rating),0.8651960784313726,34,6
+0,84,validation,20,Original LQ λ=0,0.8725490196078431,34,6
+0,84,validation,20,Original LQ λ=10,0.8725490196078431,34,6
+0,84,validation,20,Original LQ λ=100,0.8725490196078431,34,6
+0,84,validation,20,Original LQ λ=1000,0.8774509803921569,34,6
+0,84,validation,20,Augmented LQ+synopsis λ=0,0.8627450980392157,34,6
+0,84,validation,20,Augmented LQ+synopsis λ=10,0.8676470588235294,34,6
+0,84,validation,20,Augmented LQ+synopsis λ=100,0.8725490196078431,34,6
+0,84,validation,20,Augmented LQ+synopsis λ=1000,0.8774509803921569,34,6
+0,89,validation,20,Quality (mean_rating),0.4264867237217468,49,93
+0,89,validation,20,Original LQ λ=0,0.7441299100285276,49,93
+0,89,validation,20,Original LQ λ=10,0.7445687952600395,49,93
+0,89,validation,20,Original LQ λ=100,0.7518104015799868,49,93
+0,89,validation,20,Original LQ λ=1000,0.7812157120912882,49,93
+0,89,validation,20,Augmented LQ+synopsis λ=0,0.7379855167873601,49,93
+0,89,validation,20,Augmented LQ+synopsis λ=10,0.7397410577134079,49,93
+0,89,validation,20,Augmented LQ+synopsis λ=100,0.750054860653939,49,93
+0,89,validation,20,Augmented LQ+synopsis λ=1000,0.7798990563967523,49,93
+0,108,validation,20,Quality (mean_rating),0.7571428571428571,10,7
+0,108,validation,20,Original LQ λ=0,0.8,10,7
+0,108,validation,20,Original LQ λ=10,0.8,10,7
+0,108,validation,20,Original LQ λ=100,0.8,10,7
+0,108,validation,20,Original LQ λ=1000,0.7285714285714285,10,7
+0,108,validation,20,Augmented LQ+synopsis λ=0,0.8142857142857143,10,7
+0,108,validation,20,Augmented LQ+synopsis λ=10,0.8142857142857143,10,7
+0,108,validation,20,Augmented LQ+synopsis λ=100,0.8142857142857143,10,7
+0,108,validation,20,Augmented LQ+synopsis λ=1000,0.7428571428571429,10,7
+0,111,validation,20,Quality (mean_rating),0.570169640890064,51,89
+0,111,validation,20,Original LQ λ=0,0.6514650804141882,51,89
+0,111,validation,20,Original LQ λ=10,0.6525666446353823,51,89
+0,111,validation,20,Original LQ λ=100,0.6492619519717999,51,89
+0,111,validation,20,Original LQ λ=1000,0.624807226261291,51,89
+0,111,validation,20,Augmented LQ+synopsis λ=0,0.6493721083939193,51,89
+0,111,validation,20,Augmented LQ+synopsis λ=10,0.6502533597708746,51,89
+0,111,validation,20,Augmented LQ+synopsis λ=100,0.6489314827054418,51,89
+0,111,validation,20,Augmented LQ+synopsis λ=1000,0.626679885437321,51,89
+0,116,validation,20,Quality (mean_rating),0.46153846153846156,8,13
+0,116,validation,20,Original LQ λ=0,0.5096153846153846,8,13
+0,116,validation,20,Original LQ λ=10,0.5096153846153846,8,13
+0,116,validation,20,Original LQ λ=100,0.5096153846153846,8,13
+0,116,validation,20,Original LQ λ=1000,0.4807692307692308,8,13
+0,116,validation,20,Augmented LQ+synopsis λ=0,0.5192307692307693,8,13
+0,116,validation,20,Augmented LQ+synopsis λ=10,0.5192307692307693,8,13
+0,116,validation,20,Augmented LQ+synopsis λ=100,0.5096153846153846,8,13
+0,116,validation,20,Augmented LQ+synopsis λ=1000,0.4807692307692308,8,13
+0,135,validation,20,Quality (mean_rating),0.8679442508710802,35,41
+0,135,validation,20,Original LQ λ=0,0.8620209059233449,35,41
+0,135,validation,20,Original LQ λ=10,0.8613240418118467,35,41
+0,135,validation,20,Original LQ λ=100,0.8599303135888502,35,41
+0,135,validation,20,Original LQ λ=1000,0.8578397212543554,35,41
+0,135,validation,20,Augmented LQ+synopsis λ=0,0.8662020905923344,35,41
+0,135,validation,20,Augmented LQ+synopsis λ=10,0.8655052264808363,35,41
+0,135,validation,20,Augmented LQ+synopsis λ=100,0.8606271777003485,35,41
+0,135,validation,20,Augmented LQ+synopsis λ=1000,0.8578397212543554,35,41
+0,143,validation,20,Quality (mean_rating),0.23308270676691728,7,19
+0,143,validation,20,Original LQ λ=0,0.3007518796992481,7,19
+0,143,validation,20,Original LQ λ=10,0.3007518796992481,7,19
+0,143,validation,20,Original LQ λ=100,0.2706766917293233,7,19
+0,143,validation,20,Original LQ λ=1000,0.2556390977443609,7,19
+0,143,validation,20,Augmented LQ+synopsis λ=0,0.3007518796992481,7,19
+0,143,validation,20,Augmented LQ+synopsis λ=10,0.3007518796992481,7,19
+0,143,validation,20,Augmented LQ+synopsis λ=100,0.2706766917293233,7,19
+0,143,validation,20,Augmented LQ+synopsis λ=1000,0.2556390977443609,7,19
+0,144,validation,20,Quality (mean_rating),0.7878787878787878,11,3
+0,144,validation,20,Original LQ λ=0,0.9393939393939394,11,3
+0,144,validation,20,Original LQ λ=10,0.9393939393939394,11,3
+0,144,validation,20,Original LQ λ=100,0.9393939393939394,11,3
+0,144,validation,20,Original LQ λ=1000,0.8181818181818182,11,3
+0,144,validation,20,Augmented LQ+synopsis λ=0,0.9393939393939394,11,3
+0,144,validation,20,Augmented LQ+synopsis λ=10,0.9393939393939394,11,3
+0,144,validation,20,Augmented LQ+synopsis λ=100,0.9393939393939394,11,3
+0,144,validation,20,Augmented LQ+synopsis λ=1000,0.8484848484848485,11,3
+0,156,validation,20,Quality (mean_rating),0.7630312750601443,43,29
+0,156,validation,20,Original LQ λ=0,0.673616680032077,43,29
+0,156,validation,20,Original LQ λ=10,0.6744186046511628,43,29
+0,156,validation,20,Original LQ λ=100,0.6760224538893344,43,29
+0,156,validation,20,Original LQ λ=1000,0.6792301523656776,43,29
+0,156,validation,20,Augmented LQ+synopsis λ=0,0.6768243785084203,43,29
+0,156,validation,20,Augmented LQ+synopsis λ=10,0.6760224538893344,43,29
+0,156,validation,20,Augmented LQ+synopsis λ=100,0.6752205292702486,43,29
+0,156,validation,20,Augmented LQ+synopsis λ=1000,0.6800320769847634,43,29
+0,159,validation,20,Quality (mean_rating),0.5357142857142857,8,21
+0,159,validation,20,Original LQ λ=0,0.47023809523809523,8,21
+0,159,validation,20,Original LQ λ=10,0.47023809523809523,8,21
+0,159,validation,20,Original LQ λ=100,0.4642857142857143,8,21
+0,159,validation,20,Original LQ λ=1000,0.49404761904761907,8,21
+0,159,validation,20,Augmented LQ+synopsis λ=0,0.4642857142857143,8,21
+0,159,validation,20,Augmented LQ+synopsis λ=10,0.4642857142857143,8,21
+0,159,validation,20,Augmented LQ+synopsis λ=100,0.4642857142857143,8,21
+0,159,validation,20,Augmented LQ+synopsis λ=1000,0.4880952380952381,8,21
+0,183,validation,20,Quality (mean_rating),0.65625,8,4
+0,183,validation,20,Original LQ λ=0,0.59375,8,4
+0,183,validation,20,Original LQ λ=10,0.59375,8,4
+0,183,validation,20,Original LQ λ=100,0.59375,8,4
+0,183,validation,20,Original LQ λ=1000,0.59375,8,4
+0,183,validation,20,Augmented LQ+synopsis λ=0,0.59375,8,4
+0,183,validation,20,Augmented LQ+synopsis λ=10,0.59375,8,4
+0,183,validation,20,Augmented LQ+synopsis λ=100,0.59375,8,4
+0,183,validation,20,Augmented LQ+synopsis λ=1000,0.59375,8,4
+0,195,validation,20,Quality (mean_rating),0.6590909090909091,22,25
+0,195,validation,20,Original LQ λ=0,0.6618181818181819,22,25
+0,195,validation,20,Original LQ λ=10,0.6618181818181819,22,25
+0,195,validation,20,Original LQ λ=100,0.6618181818181819,22,25
+0,195,validation,20,Original LQ λ=1000,0.6581818181818182,22,25
+0,195,validation,20,Augmented LQ+synopsis λ=0,0.66,22,25
+0,195,validation,20,Augmented LQ+synopsis λ=10,0.66,22,25
+0,195,validation,20,Augmented LQ+synopsis λ=100,0.6618181818181819,22,25
+0,195,validation,20,Augmented LQ+synopsis λ=1000,0.6581818181818182,22,25
+0,198,validation,20,Quality (mean_rating),0.6920289855072463,24,46
+0,198,validation,20,Original LQ λ=0,0.6820652173913043,24,46
+0,198,validation,20,Original LQ λ=10,0.6820652173913043,24,46
+0,198,validation,20,Original LQ λ=100,0.6820652173913043,24,46
+0,198,validation,20,Original LQ λ=1000,0.6811594202898551,24,46
+0,198,validation,20,Augmented LQ+synopsis λ=0,0.6820652173913043,24,46
+0,198,validation,20,Augmented LQ+synopsis λ=10,0.6820652173913043,24,46
+0,198,validation,20,Augmented LQ+synopsis λ=100,0.6793478260869565,24,46
+0,198,validation,20,Augmented LQ+synopsis λ=1000,0.6820652173913043,24,46
+0,203,validation,20,Quality (mean_rating),0.6666666666666666,5,3
+0,203,validation,20,Original LQ λ=0,0.6,5,3
+0,203,validation,20,Original LQ λ=10,0.6,5,3
+0,203,validation,20,Original LQ λ=100,0.6,5,3
+0,203,validation,20,Original LQ λ=1000,0.6,5,3
+0,203,validation,20,Augmented LQ+synopsis λ=0,0.6,5,3
+0,203,validation,20,Augmented LQ+synopsis λ=10,0.6,5,3
+0,203,validation,20,Augmented LQ+synopsis λ=100,0.6,5,3
+0,203,validation,20,Augmented LQ+synopsis λ=1000,0.6,5,3
+0,210,validation,20,Quality (mean_rating),0.6714975845410628,23,9
+0,210,validation,20,Original LQ λ=0,0.8792270531400966,23,9
+0,210,validation,20,Original LQ λ=10,0.8792270531400966,23,9
+0,210,validation,20,Original LQ λ=100,0.8647342995169082,23,9
+0,210,validation,20,Original LQ λ=1000,0.8309178743961353,23,9
+0,210,validation,20,Augmented LQ+synopsis λ=0,0.8888888888888888,23,9
+0,210,validation,20,Augmented LQ+synopsis λ=10,0.8792270531400966,23,9
+0,210,validation,20,Augmented LQ+synopsis λ=100,0.8792270531400966,23,9
+0,210,validation,20,Augmented LQ+synopsis λ=1000,0.8309178743961353,23,9
+0,234,validation,20,Quality (mean_rating),0.7738095238095238,21,36
+0,234,validation,20,Original LQ λ=0,0.7023809523809523,21,36
+0,234,validation,20,Original LQ λ=10,0.7037037037037037,21,36
+0,234,validation,20,Original LQ λ=100,0.7248677248677249,21,36
+0,234,validation,20,Original LQ λ=1000,0.7592592592592593,21,36
+0,234,validation,20,Augmented LQ+synopsis λ=0,0.6997354497354498,21,36
+0,234,validation,20,Augmented LQ+synopsis λ=10,0.701058201058201,21,36
+0,234,validation,20,Augmented LQ+synopsis λ=100,0.7235449735449735,21,36
+0,234,validation,20,Augmented LQ+synopsis λ=1000,0.7579365079365079,21,36
+0,240,validation,20,Quality (mean_rating),0.22916666666666666,16,3
+0,240,validation,20,Original LQ λ=0,0.5625,16,3
+0,240,validation,20,Original LQ λ=10,0.5625,16,3
+0,240,validation,20,Original LQ λ=100,0.5,16,3
+0,240,validation,20,Original LQ λ=1000,0.4791666666666667,16,3
+0,240,validation,20,Augmented LQ+synopsis λ=0,0.5625,16,3
+0,240,validation,20,Augmented LQ+synopsis λ=10,0.5625,16,3
+0,240,validation,20,Augmented LQ+synopsis λ=100,0.5,16,3
+0,240,validation,20,Augmented LQ+synopsis λ=1000,0.4791666666666667,16,3
+0,282,validation,20,Quality (mean_rating),0.833976833976834,37,7
+0,282,validation,20,Original LQ λ=0,0.8803088803088803,37,7
+0,282,validation,20,Original LQ λ=10,0.8803088803088803,37,7
+0,282,validation,20,Original LQ λ=100,0.8803088803088803,37,7
+0,282,validation,20,Original LQ λ=1000,0.8918918918918919,37,7
+0,282,validation,20,Augmented LQ+synopsis λ=0,0.8803088803088803,37,7
+0,282,validation,20,Augmented LQ+synopsis λ=10,0.8803088803088803,37,7
+0,282,validation,20,Augmented LQ+synopsis λ=100,0.8803088803088803,37,7
+0,282,validation,20,Augmented LQ+synopsis λ=1000,0.8918918918918919,37,7
+0,294,validation,20,Quality (mean_rating),0.741198752228164,22,204
+0,294,validation,20,Original LQ λ=0,0.6700089126559715,22,204
+0,294,validation,20,Original LQ λ=10,0.6744652406417112,22,204
+0,294,validation,20,Original LQ λ=100,0.7018716577540107,22,204
+0,294,validation,20,Original LQ λ=1000,0.7337344028520499,22,204
+0,294,validation,20,Augmented LQ+synopsis λ=0,0.6682263814616756,22,204
+0,294,validation,20,Augmented LQ+synopsis λ=10,0.6724598930481284,22,204
+0,294,validation,20,Augmented LQ+synopsis λ=100,0.7007575757575758,22,204
+0,294,validation,20,Augmented LQ+synopsis λ=1000,0.7332887700534759,22,204
+0,295,validation,20,Quality (mean_rating),0.85,5,8
+0,295,validation,20,Original LQ λ=0,0.85,5,8
+0,295,validation,20,Original LQ λ=10,0.85,5,8
+0,295,validation,20,Original LQ λ=100,0.85,5,8
+0,295,validation,20,Original LQ λ=1000,0.9,5,8
+0,295,validation,20,Augmented LQ+synopsis λ=0,0.85,5,8
+0,295,validation,20,Augmented LQ+synopsis λ=10,0.85,5,8
+0,295,validation,20,Augmented LQ+synopsis λ=100,0.85,5,8
+0,295,validation,20,Augmented LQ+synopsis λ=1000,0.9,5,8
+0,304,validation,20,Quality (mean_rating),0.5099431818181818,32,22
+0,304,validation,20,Original LQ λ=0,0.5568181818181818,32,22
+0,304,validation,20,Original LQ λ=10,0.5568181818181818,32,22
+0,304,validation,20,Original LQ λ=100,0.5553977272727273,32,22
+0,304,validation,20,Original LQ λ=1000,0.5497159090909091,32,22
+0,304,validation,20,Augmented LQ+synopsis λ=0,0.5539772727272727,32,22
+0,304,validation,20,Augmented LQ+synopsis λ=10,0.5539772727272727,32,22
+0,304,validation,20,Augmented LQ+synopsis λ=100,0.5568181818181818,32,22
+0,304,validation,20,Augmented LQ+synopsis λ=1000,0.5511363636363636,32,22
+0,317,validation,20,Quality (mean_rating),0.6590909090909091,22,23
+0,317,validation,20,Original LQ λ=0,0.6284584980237155,22,23
+0,317,validation,20,Original LQ λ=10,0.6284584980237155,22,23
+0,317,validation,20,Original LQ λ=100,0.6304347826086957,22,23
+0,317,validation,20,Original LQ λ=1000,0.6383399209486166,22,23
+0,317,validation,20,Augmented LQ+synopsis λ=0,0.6324110671936759,22,23
+0,317,validation,20,Augmented LQ+synopsis λ=10,0.6324110671936759,22,23
+0,317,validation,20,Augmented LQ+synopsis λ=100,0.6304347826086957,22,23
+0,317,validation,20,Augmented LQ+synopsis λ=1000,0.6363636363636364,22,23
+0,339,validation,20,Quality (mean_rating),0.4669811320754717,53,4
+0,339,validation,20,Original LQ λ=0,0.7971698113207547,53,4
+0,339,validation,20,Original LQ λ=10,0.7971698113207547,53,4
+0,339,validation,20,Original LQ λ=100,0.7452830188679245,53,4
+0,339,validation,20,Original LQ λ=1000,0.5990566037735849,53,4
+0,339,validation,20,Augmented LQ+synopsis λ=0,0.8018867924528302,53,4
+0,339,validation,20,Augmented LQ+synopsis λ=10,0.8018867924528302,53,4
+0,339,validation,20,Augmented LQ+synopsis λ=100,0.7547169811320755,53,4
+0,339,validation,20,Augmented LQ+synopsis λ=1000,0.5990566037735849,53,4
+0,356,validation,20,Quality (mean_rating),0.85,38,5
+0,356,validation,20,Original LQ λ=0,0.7526315789473684,38,5
+0,356,validation,20,Original LQ λ=10,0.7473684210526316,38,5
+0,356,validation,20,Original LQ λ=100,0.7473684210526316,38,5
+0,356,validation,20,Original LQ λ=1000,0.7894736842105263,38,5
+0,356,validation,20,Augmented LQ+synopsis λ=0,0.7526315789473684,38,5
+0,356,validation,20,Augmented LQ+synopsis λ=10,0.7526315789473684,38,5
+0,356,validation,20,Augmented LQ+synopsis λ=100,0.7473684210526316,38,5
+0,356,validation,20,Augmented LQ+synopsis λ=1000,0.7842105263157895,38,5
+0,367,validation,20,Quality (mean_rating),0.5978260869565217,26,23
+0,367,validation,20,Original LQ λ=0,0.6304347826086957,26,23
+0,367,validation,20,Original LQ λ=10,0.6321070234113713,26,23
+0,367,validation,20,Original LQ λ=100,0.6287625418060201,26,23
+0,367,validation,20,Original LQ λ=1000,0.6304347826086957,26,23
+0,367,validation,20,Augmented LQ+synopsis λ=0,0.6304347826086957,26,23
+0,367,validation,20,Augmented LQ+synopsis λ=10,0.6287625418060201,26,23
+0,367,validation,20,Augmented LQ+synopsis λ=100,0.6254180602006689,26,23
+0,367,validation,20,Augmented LQ+synopsis λ=1000,0.6304347826086957,26,23
+0,368,validation,20,Quality (mean_rating),0.9362068965517242,16,145
+0,368,validation,20,Original LQ λ=0,0.9849137931034483,16,145
+0,368,validation,20,Original LQ λ=10,0.9849137931034483,16,145
+0,368,validation,20,Original LQ λ=100,0.9831896551724137,16,145
+0,368,validation,20,Original LQ λ=1000,0.9741379310344828,16,145
+0,368,validation,20,Augmented LQ+synopsis λ=0,0.9844827586206897,16,145
+0,368,validation,20,Augmented LQ+synopsis λ=10,0.9844827586206897,16,145
+0,368,validation,20,Augmented LQ+synopsis λ=100,0.9836206896551725,16,145
+0,368,validation,20,Augmented LQ+synopsis λ=1000,0.9741379310344828,16,145
+0,377,validation,20,Quality (mean_rating),0.6428571428571429,17,7
+0,377,validation,20,Original LQ λ=0,0.47058823529411764,17,7
+0,377,validation,20,Original LQ λ=10,0.47058823529411764,17,7
+0,377,validation,20,Original LQ λ=100,0.47058823529411764,17,7
+0,377,validation,20,Original LQ λ=1000,0.42857142857142855,17,7
+0,377,validation,20,Augmented LQ+synopsis λ=0,0.47058823529411764,17,7
+0,377,validation,20,Augmented LQ+synopsis λ=10,0.47058823529411764,17,7
+0,377,validation,20,Augmented LQ+synopsis λ=100,0.46218487394957986,17,7
+0,377,validation,20,Augmented LQ+synopsis λ=1000,0.42857142857142855,17,7
+0,381,validation,20,Quality (mean_rating),0.649269875608437,43,43
+0,381,validation,20,Original LQ λ=0,0.6765819361817198,43,43
+0,381,validation,20,Original LQ λ=10,0.6755002704164413,43,43
+0,381,validation,20,Original LQ λ=100,0.6733369388858843,43,43
+0,381,validation,20,Original LQ λ=1000,0.6614386154678205,43,43
+0,381,validation,20,Augmented LQ+synopsis λ=0,0.672796106003245,43,43
+0,381,validation,20,Augmented LQ+synopsis λ=10,0.6722552731206057,43,43
+0,381,validation,20,Augmented LQ+synopsis λ=100,0.6733369388858843,43,43
+0,381,validation,20,Augmented LQ+synopsis λ=1000,0.6625202812330989,43,43
+0,382,validation,20,Quality (mean_rating),0.8517316017316018,22,42
+0,382,validation,20,Original LQ λ=0,0.9837662337662337,22,42
+0,382,validation,20,Original LQ λ=10,0.9837662337662337,22,42
+0,382,validation,20,Original LQ λ=100,0.9880952380952381,22,42
+0,382,validation,20,Original LQ λ=1000,0.9913419913419913,22,42
+0,382,validation,20,Augmented LQ+synopsis λ=0,0.9837662337662337,22,42
+0,382,validation,20,Augmented LQ+synopsis λ=10,0.9826839826839827,22,42
+0,382,validation,20,Augmented LQ+synopsis λ=100,0.9891774891774892,22,42
+0,382,validation,20,Augmented LQ+synopsis λ=1000,0.9913419913419913,22,42
+0,398,validation,20,Quality (mean_rating),0.8095238095238095,7,3
+0,398,validation,20,Original LQ λ=0,0.7619047619047619,7,3
+0,398,validation,20,Original LQ λ=10,0.7142857142857143,7,3
+0,398,validation,20,Original LQ λ=100,0.6666666666666666,7,3
+0,398,validation,20,Original LQ λ=1000,0.7142857142857143,7,3
+0,398,validation,20,Augmented LQ+synopsis λ=0,0.7619047619047619,7,3
+0,398,validation,20,Augmented LQ+synopsis λ=10,0.7619047619047619,7,3
+0,398,validation,20,Augmented LQ+synopsis λ=100,0.6666666666666666,7,3
+0,398,validation,20,Augmented LQ+synopsis λ=1000,0.7142857142857143,7,3
+0,408,validation,20,Quality (mean_rating),0.48412698412698413,21,3
+0,408,validation,20,Original LQ λ=0,0.38095238095238093,21,3
+0,408,validation,20,Original LQ λ=10,0.38095238095238093,21,3
+0,408,validation,20,Original LQ λ=100,0.4126984126984127,21,3
+0,408,validation,20,Original LQ λ=1000,0.42857142857142855,21,3
+0,408,validation,20,Augmented LQ+synopsis λ=0,0.38095238095238093,21,3
+0,408,validation,20,Augmented LQ+synopsis λ=10,0.38095238095238093,21,3
+0,408,validation,20,Augmented LQ+synopsis λ=100,0.3968253968253968,21,3
+0,408,validation,20,Augmented LQ+synopsis λ=1000,0.42857142857142855,21,3
+0,414,validation,20,Quality (mean_rating),0.7656707127295362,245,459
+0,414,validation,20,Original LQ λ=0,0.7363612111511271,245,459
+0,414,validation,20,Original LQ λ=10,0.7372282246231826,245,459
+0,414,validation,20,Original LQ λ=100,0.7441287626161576,245,459
+0,414,validation,20,Original LQ λ=1000,0.7682228446934329,245,459
+0,414,validation,20,Augmented LQ+synopsis λ=0,0.7342759325952604,245,459
+0,414,validation,20,Augmented LQ+synopsis λ=10,0.7352541016406563,245,459
+0,414,validation,20,Augmented LQ+synopsis λ=100,0.743355119825708,245,459
+0,414,validation,20,Augmented LQ+synopsis λ=1000,0.7680494419990218,245,459
+0,424,validation,20,Quality (mean_rating),0.6018518518518519,12,9
+0,424,validation,20,Original LQ λ=0,0.7129629629629629,12,9
+0,424,validation,20,Original LQ λ=10,0.7129629629629629,12,9
+0,424,validation,20,Original LQ λ=100,0.7222222222222222,12,9
+0,424,validation,20,Original LQ λ=1000,0.7129629629629629,12,9
+0,424,validation,20,Augmented LQ+synopsis λ=0,0.7129629629629629,12,9
+0,424,validation,20,Augmented LQ+synopsis λ=10,0.7129629629629629,12,9
+0,424,validation,20,Augmented LQ+synopsis λ=100,0.7037037037037037,12,9
+0,424,validation,20,Augmented LQ+synopsis λ=1000,0.7129629629629629,12,9
+0,427,validation,20,Quality (mean_rating),0.8789473684210526,5,19
+0,427,validation,20,Original LQ λ=0,0.8526315789473684,5,19
+0,427,validation,20,Original LQ λ=10,0.8526315789473684,5,19
+0,427,validation,20,Original LQ λ=100,0.8526315789473684,5,19
+0,427,validation,20,Original LQ λ=1000,0.8526315789473684,5,19
+0,427,validation,20,Augmented LQ+synopsis λ=0,0.8526315789473684,5,19
+0,427,validation,20,Augmented LQ+synopsis λ=10,0.8526315789473684,5,19
+0,427,validation,20,Augmented LQ+synopsis λ=100,0.8631578947368421,5,19
+0,427,validation,20,Augmented LQ+synopsis λ=1000,0.8526315789473684,5,19
+0,437,validation,20,Quality (mean_rating),0.8866666666666667,15,10
+0,437,validation,20,Original LQ λ=0,0.8733333333333333,15,10
+0,437,validation,20,Original LQ λ=10,0.8666666666666667,15,10
+0,437,validation,20,Original LQ λ=100,0.88,15,10
+0,437,validation,20,Original LQ λ=1000,0.9066666666666666,15,10
+0,437,validation,20,Augmented LQ+synopsis λ=0,0.86,15,10
+0,437,validation,20,Augmented LQ+synopsis λ=10,0.8666666666666667,15,10
+0,437,validation,20,Augmented LQ+synopsis λ=100,0.88,15,10
+0,437,validation,20,Augmented LQ+synopsis λ=1000,0.9066666666666666,15,10
+0,446,validation,20,Quality (mean_rating),1.0,5,11
+0,446,validation,20,Original LQ λ=0,0.9272727272727272,5,11
+0,446,validation,20,Original LQ λ=10,0.9272727272727272,5,11
+0,446,validation,20,Original LQ λ=100,0.9454545454545454,5,11
+0,446,validation,20,Original LQ λ=1000,0.9454545454545454,5,11
+0,446,validation,20,Augmented LQ+synopsis λ=0,0.9272727272727272,5,11
+0,446,validation,20,Augmented LQ+synopsis λ=10,0.9272727272727272,5,11
+0,446,validation,20,Augmented LQ+synopsis λ=100,0.9454545454545454,5,11
+0,446,validation,20,Augmented LQ+synopsis λ=1000,0.9454545454545454,5,11
+0,462,validation,20,Quality (mean_rating),0.5560253699788583,43,77
+0,462,validation,20,Original LQ λ=0,0.792358803986711,43,77
+0,462,validation,20,Original LQ λ=10,0.7920567804288734,43,77
+0,462,validation,20,Original LQ λ=100,0.792358803986711,43,77
+0,462,validation,20,Original LQ λ=1000,0.7754454847478103,43,77
+0,462,validation,20,Augmented LQ+synopsis λ=0,0.7891875566294171,43,77
+0,462,validation,20,Augmented LQ+synopsis λ=10,0.7888855330715796,43,77
+0,462,validation,20,Augmented LQ+synopsis λ=100,0.7882814859559045,43,77
+0,462,validation,20,Augmented LQ+synopsis λ=1000,0.772576260948354,43,77
+0,464,validation,20,Quality (mean_rating),0.8235294117647058,16,17
+0,464,validation,20,Original LQ λ=0,0.9044117647058824,16,17
+0,464,validation,20,Original LQ λ=10,0.9044117647058824,16,17
+0,464,validation,20,Original LQ λ=100,0.9044117647058824,16,17
+0,464,validation,20,Original LQ λ=1000,0.8860294117647058,16,17
+0,464,validation,20,Augmented LQ+synopsis λ=0,0.9044117647058824,16,17
+0,464,validation,20,Augmented LQ+synopsis λ=10,0.9044117647058824,16,17
+0,464,validation,20,Augmented LQ+synopsis λ=100,0.9044117647058824,16,17
+0,464,validation,20,Augmented LQ+synopsis λ=1000,0.8860294117647058,16,17
+0,466,validation,20,Quality (mean_rating),0.4888888888888889,15,3
+0,466,validation,20,Original LQ λ=0,0.4666666666666667,15,3
+0,466,validation,20,Original LQ λ=10,0.4888888888888889,15,3
+0,466,validation,20,Original LQ λ=100,0.5111111111111111,15,3
+0,466,validation,20,Original LQ λ=1000,0.5555555555555556,15,3
+0,466,validation,20,Augmented LQ+synopsis λ=0,0.5333333333333333,15,3
+0,466,validation,20,Augmented LQ+synopsis λ=10,0.5333333333333333,15,3
+0,466,validation,20,Augmented LQ+synopsis λ=100,0.5111111111111111,15,3
+0,466,validation,20,Augmented LQ+synopsis λ=1000,0.5555555555555556,15,3
+0,482,validation,20,Quality (mean_rating),0.6160714285714286,14,24
+0,482,validation,20,Original LQ λ=0,0.8392857142857143,14,24
+0,482,validation,20,Original LQ λ=10,0.8422619047619048,14,24
+0,482,validation,20,Original LQ λ=100,0.8422619047619048,14,24
+0,482,validation,20,Original LQ λ=1000,0.8422619047619048,14,24
+0,482,validation,20,Augmented LQ+synopsis λ=0,0.8452380952380952,14,24
+0,482,validation,20,Augmented LQ+synopsis λ=10,0.8452380952380952,14,24
+0,482,validation,20,Augmented LQ+synopsis λ=100,0.8422619047619048,14,24
+0,482,validation,20,Augmented LQ+synopsis λ=1000,0.8452380952380952,14,24
+0,486,validation,20,Quality (mean_rating),0.8095238095238095,7,3
+0,486,validation,20,Original LQ λ=0,0.8571428571428571,7,3
+0,486,validation,20,Original LQ λ=10,0.8571428571428571,7,3
+0,486,validation,20,Original LQ λ=100,0.8571428571428571,7,3
+0,486,validation,20,Original LQ λ=1000,0.8571428571428571,7,3
+0,486,validation,20,Augmented LQ+synopsis λ=0,0.8571428571428571,7,3
+0,486,validation,20,Augmented LQ+synopsis λ=10,0.8571428571428571,7,3
+0,486,validation,20,Augmented LQ+synopsis λ=100,0.8571428571428571,7,3
+0,486,validation,20,Augmented LQ+synopsis λ=1000,0.8571428571428571,7,3
+0,490,validation,20,Quality (mean_rating),0.957983193277311,7,17
+0,490,validation,20,Original LQ λ=0,0.9915966386554622,7,17
+0,490,validation,20,Original LQ λ=10,0.9915966386554622,7,17
+0,490,validation,20,Original LQ λ=100,0.9915966386554622,7,17
+0,490,validation,20,Original LQ λ=1000,1.0,7,17
+0,490,validation,20,Augmented LQ+synopsis λ=0,0.9915966386554622,7,17
+0,490,validation,20,Augmented LQ+synopsis λ=10,0.9915966386554622,7,17
+0,490,validation,20,Augmented LQ+synopsis λ=100,0.9915966386554622,7,17
+0,490,validation,20,Augmented LQ+synopsis λ=1000,1.0,7,17
+0,497,validation,20,Quality (mean_rating),0.52,5,10
+0,497,validation,20,Original LQ λ=0,0.7,5,10
+0,497,validation,20,Original LQ λ=10,0.7,5,10
+0,497,validation,20,Original LQ λ=100,0.68,5,10
+0,497,validation,20,Original LQ λ=1000,0.62,5,10
+0,497,validation,20,Augmented LQ+synopsis λ=0,0.7,5,10
+0,497,validation,20,Augmented LQ+synopsis λ=10,0.7,5,10
+0,497,validation,20,Augmented LQ+synopsis λ=100,0.7,5,10
+0,497,validation,20,Augmented LQ+synopsis λ=1000,0.62,5,10
+0,510,validation,20,Quality (mean_rating),0.944,5,25
+0,510,validation,20,Original LQ λ=0,0.928,5,25
+0,510,validation,20,Original LQ λ=10,0.928,5,25
+0,510,validation,20,Original LQ λ=100,0.928,5,25
+0,510,validation,20,Original LQ λ=1000,0.92,5,25
+0,510,validation,20,Augmented LQ+synopsis λ=0,0.928,5,25
+0,510,validation,20,Augmented LQ+synopsis λ=10,0.928,5,25
+0,510,validation,20,Augmented LQ+synopsis λ=100,0.928,5,25
+0,510,validation,20,Augmented LQ+synopsis λ=1000,0.92,5,25
+0,522,validation,20,Quality (mean_rating),0.8504273504273504,26,18
+0,522,validation,20,Original LQ λ=0,0.8162393162393162,26,18
+0,522,validation,20,Original LQ λ=10,0.8162393162393162,26,18
+0,522,validation,20,Original LQ λ=100,0.8162393162393162,26,18
+0,522,validation,20,Original LQ λ=1000,0.8247863247863247,26,18
+0,522,validation,20,Augmented LQ+synopsis λ=0,0.8141025641025641,26,18
+0,522,validation,20,Augmented LQ+synopsis λ=10,0.8183760683760684,26,18
+0,522,validation,20,Augmented LQ+synopsis λ=100,0.8162393162393162,26,18
+0,522,validation,20,Augmented LQ+synopsis λ=1000,0.8247863247863247,26,18
+0,527,validation,20,Quality (mean_rating),0.5238095238095238,28,9
+0,527,validation,20,Original LQ λ=0,0.6865079365079365,28,9
+0,527,validation,20,Original LQ λ=10,0.6865079365079365,28,9
+0,527,validation,20,Original LQ λ=100,0.6825396825396826,28,9
+0,527,validation,20,Original LQ λ=1000,0.6507936507936508,28,9
+0,527,validation,20,Augmented LQ+synopsis λ=0,0.6865079365079365,28,9
+0,527,validation,20,Augmented LQ+synopsis λ=10,0.6865079365079365,28,9
+0,527,validation,20,Augmented LQ+synopsis λ=100,0.6825396825396826,28,9
+0,527,validation,20,Augmented LQ+synopsis λ=1000,0.6547619047619048,28,9
+0,537,validation,20,Quality (mean_rating),0.5,7,4
+0,537,validation,20,Original LQ λ=0,0.4642857142857143,7,4
+0,537,validation,20,Original LQ λ=10,0.4642857142857143,7,4
+0,537,validation,20,Original LQ λ=100,0.5,7,4
+0,537,validation,20,Original LQ λ=1000,0.5,7,4
+0,537,validation,20,Augmented LQ+synopsis λ=0,0.5357142857142857,7,4
+0,537,validation,20,Augmented LQ+synopsis λ=10,0.5,7,4
+0,537,validation,20,Augmented LQ+synopsis λ=100,0.5,7,4
+0,537,validation,20,Augmented LQ+synopsis λ=1000,0.5,7,4
+0,561,validation,20,Quality (mean_rating),0.7449494949494949,36,55
+0,561,validation,20,Original LQ λ=0,0.7752525252525253,36,55
+0,561,validation,20,Original LQ λ=10,0.7762626262626262,36,55
+0,561,validation,20,Original LQ λ=100,0.7813131313131313,36,55
+0,561,validation,20,Original LQ λ=1000,0.793939393939394,36,55
+0,561,validation,20,Augmented LQ+synopsis λ=0,0.7762626262626262,36,55
+0,561,validation,20,Augmented LQ+synopsis λ=10,0.7757575757575758,36,55
+0,561,validation,20,Augmented LQ+synopsis λ=100,0.7772727272727272,36,55
+0,561,validation,20,Augmented LQ+synopsis λ=1000,0.7929292929292929,36,55
+0,570,validation,20,Quality (mean_rating),0.945054945054945,13,7
+0,570,validation,20,Original LQ λ=0,0.9340659340659341,13,7
+0,570,validation,20,Original LQ λ=10,0.9340659340659341,13,7
+0,570,validation,20,Original LQ λ=100,0.9340659340659341,13,7
+0,570,validation,20,Original LQ λ=1000,0.9340659340659341,13,7
+0,570,validation,20,Augmented LQ+synopsis λ=0,0.9340659340659341,13,7
+0,570,validation,20,Augmented LQ+synopsis λ=10,0.9340659340659341,13,7
+0,570,validation,20,Augmented LQ+synopsis λ=100,0.9340659340659341,13,7
+0,570,validation,20,Augmented LQ+synopsis λ=1000,0.9340659340659341,13,7
+0,572,validation,20,Quality (mean_rating),0.8205128205128205,24,13
+0,572,validation,20,Original LQ λ=0,0.8269230769230769,24,13
+0,572,validation,20,Original LQ λ=10,0.8269230769230769,24,13
+0,572,validation,20,Original LQ λ=100,0.8365384615384616,24,13
+0,572,validation,20,Original LQ λ=1000,0.8141025641025641,24,13
+0,572,validation,20,Augmented LQ+synopsis λ=0,0.8237179487179487,24,13
+0,572,validation,20,Augmented LQ+synopsis λ=10,0.8269230769230769,24,13
+0,572,validation,20,Augmented LQ+synopsis λ=100,0.8365384615384616,24,13
+0,572,validation,20,Augmented LQ+synopsis λ=1000,0.8173076923076923,24,13
+0,603,validation,20,Quality (mean_rating),0.5837566109860187,113,169
+0,603,validation,20,Original LQ λ=0,0.5866104623762894,113,169
+0,603,validation,20,Original LQ λ=10,0.5866628266219825,113,169
+0,603,validation,20,Original LQ λ=100,0.5848824422684191,113,169
+0,603,validation,20,Original LQ λ=1000,0.5683877048751113,113,169
+0,603,validation,20,Augmented LQ+synopsis λ=0,0.5832591506519349,113,169
+0,603,validation,20,Augmented LQ+synopsis λ=10,0.5829449651777766,113,169
+0,603,validation,20,Augmented LQ+synopsis λ=100,0.5807456668586689,113,169
+0,603,validation,20,Augmented LQ+synopsis λ=1000,0.5671309629784783,113,169
+0,607,validation,20,Quality (mean_rating),0.6118881118881119,22,13
+0,607,validation,20,Original LQ λ=0,0.6748251748251748,22,13
+0,607,validation,20,Original LQ λ=10,0.6748251748251748,22,13
+0,607,validation,20,Original LQ λ=100,0.6468531468531469,22,13
+0,607,validation,20,Original LQ λ=1000,0.5769230769230769,22,13
+0,607,validation,20,Augmented LQ+synopsis λ=0,0.6713286713286714,22,13
+0,607,validation,20,Augmented LQ+synopsis λ=10,0.6713286713286714,22,13
+0,607,validation,20,Augmented LQ+synopsis λ=100,0.6398601398601399,22,13
+0,607,validation,20,Augmented LQ+synopsis λ=1000,0.5804195804195804,22,13
+0,610,validation,20,Quality (mean_rating),0.8450571462236361,123,69
+0,610,validation,20,Original LQ λ=0,0.7893837634028514,123,69
+0,610,validation,20,Original LQ λ=10,0.7900907269942264,123,69
+0,610,validation,20,Original LQ λ=100,0.7929185813597266,123,69
+0,610,validation,20,Original LQ λ=1000,0.799281253682102,123,69
+0,610,validation,20,Augmented LQ+synopsis λ=0,0.7882644043831742,123,69
+0,610,validation,20,Augmented LQ+synopsis λ=10,0.7893248497702369,123,69
+0,610,validation,20,Augmented LQ+synopsis λ=100,0.7933309767880288,123,69
+0,610,validation,20,Augmented LQ+synopsis λ=1000,0.7993401673147166,123,69
+1,4,validation,20,Quality (mean_rating),0.5137362637362637,26,49
+1,4,validation,20,Original LQ λ=0,0.5596546310832025,26,49
+1,4,validation,20,Original LQ λ=10,0.5588697017268446,26,49
+1,4,validation,20,Original LQ λ=100,0.5580847723704867,26,49
+1,4,validation,20,Original LQ λ=1000,0.5478806907378336,26,49
+1,4,validation,20,Augmented LQ+synopsis λ=0,0.5627943485086342,26,49
+1,4,validation,20,Augmented LQ+synopsis λ=10,0.5612244897959183,26,49
+1,4,validation,20,Augmented LQ+synopsis λ=100,0.5565149136577708,26,49
+1,4,validation,20,Augmented LQ+synopsis λ=1000,0.5478806907378336,26,49
+1,11,validation,20,Quality (mean_rating),0.875,8,5
+1,11,validation,20,Original LQ λ=0,0.925,8,5
+1,11,validation,20,Original LQ λ=10,0.925,8,5
+1,11,validation,20,Original LQ λ=100,0.925,8,5
+1,11,validation,20,Original LQ λ=1000,0.925,8,5
+1,11,validation,20,Augmented LQ+synopsis λ=0,0.925,8,5
+1,11,validation,20,Augmented LQ+synopsis λ=10,0.925,8,5
+1,11,validation,20,Augmented LQ+synopsis λ=100,0.925,8,5
+1,11,validation,20,Augmented LQ+synopsis λ=1000,0.925,8,5
+1,20,validation,20,Quality (mean_rating),0.6920572916666666,24,32
+1,20,validation,20,Original LQ λ=0,0.7109375,24,32
+1,20,validation,20,Original LQ λ=10,0.7096354166666666,24,32
+1,20,validation,20,Original LQ λ=100,0.7057291666666666,24,32
+1,20,validation,20,Original LQ λ=1000,0.6888020833333334,24,32
+1,20,validation,20,Augmented LQ+synopsis λ=0,0.7109375,24,32
+1,20,validation,20,Augmented LQ+synopsis λ=10,0.7096354166666666,24,32
+1,20,validation,20,Augmented LQ+synopsis λ=100,0.7057291666666666,24,32
+1,20,validation,20,Augmented LQ+synopsis λ=1000,0.6875,24,32
+1,21,validation,20,Quality (mean_rating),0.5571975916803503,29,63
+1,21,validation,20,Original LQ λ=0,0.7077175697865353,29,63
+1,21,validation,20,Original LQ λ=10,0.7066228790366721,29,63
+1,21,validation,20,Original LQ λ=100,0.7006020799124247,29,63
+1,21,validation,20,Original LQ λ=1000,0.6715927750410509,29,63
+1,21,validation,20,Augmented LQ+synopsis λ=0,0.7082649151614668,29,63
+1,21,validation,20,Augmented LQ+synopsis λ=10,0.7071702244116037,29,63
+1,21,validation,20,Augmented LQ+synopsis λ=100,0.7000547345374931,29,63
+1,21,validation,20,Augmented LQ+synopsis λ=1000,0.6721401204159825,29,63
+1,22,validation,20,Quality (mean_rating),0.6151603498542274,7,49
+1,22,validation,20,Original LQ λ=0,0.6064139941690962,7,49
+1,22,validation,20,Original LQ λ=10,0.6064139941690962,7,49
+1,22,validation,20,Original LQ λ=100,0.6064139941690962,7,49
+1,22,validation,20,Original LQ λ=1000,0.5947521865889213,7,49
+1,22,validation,20,Augmented LQ+synopsis λ=0,0.60932944606414,7,49
+1,22,validation,20,Augmented LQ+synopsis λ=10,0.6064139941690962,7,49
+1,22,validation,20,Augmented LQ+synopsis λ=100,0.6034985422740525,7,49
+1,22,validation,20,Augmented LQ+synopsis λ=1000,0.5947521865889213,7,49
+1,28,validation,20,Quality (mean_rating),0.6895551257253385,22,94
+1,28,validation,20,Original LQ λ=0,0.6503868471953579,22,94
+1,28,validation,20,Original LQ λ=10,0.6494197292069632,22,94
+1,28,validation,20,Original LQ λ=100,0.6503868471953579,22,94
+1,28,validation,20,Original LQ λ=1000,0.6590909090909091,22,94
+1,28,validation,20,Augmented LQ+synopsis λ=0,0.6513539651837524,22,94
+1,28,validation,20,Augmented LQ+synopsis λ=10,0.6513539651837524,22,94
+1,28,validation,20,Augmented LQ+synopsis λ=100,0.652321083172147,22,94
+1,28,validation,20,Augmented LQ+synopsis λ=1000,0.660541586073501,22,94
+1,31,validation,20,Quality (mean_rating),0.6714285714285714,7,5
+1,31,validation,20,Original LQ λ=0,0.6,7,5
+1,31,validation,20,Original LQ λ=10,0.6,7,5
+1,31,validation,20,Original LQ λ=100,0.6285714285714286,7,5
+1,31,validation,20,Original LQ λ=1000,0.6857142857142857,7,5
+1,31,validation,20,Augmented LQ+synopsis λ=0,0.6,7,5
+1,31,validation,20,Augmented LQ+synopsis λ=10,0.6,7,5
+1,31,validation,20,Augmented LQ+synopsis λ=100,0.6285714285714286,7,5
+1,31,validation,20,Augmented LQ+synopsis λ=1000,0.6857142857142857,7,5
+1,45,validation,20,Quality (mean_rating),0.8066778900112234,54,33
+1,45,validation,20,Original LQ λ=0,0.8428731762065096,54,33
+1,45,validation,20,Original LQ λ=10,0.845679012345679,54,33
+1,45,validation,20,Original LQ λ=100,0.8552188552188552,54,33
+1,45,validation,20,Original LQ λ=1000,0.8591470258136925,54,33
+1,45,validation,20,Augmented LQ+synopsis λ=0,0.8406285072951739,54,33
+1,45,validation,20,Augmented LQ+synopsis λ=10,0.8411896745230079,54,33
+1,45,validation,20,Augmented LQ+synopsis λ=100,0.8569023569023569,54,33
+1,45,validation,20,Augmented LQ+synopsis λ=1000,0.8608305274971941,54,33
+1,51,validation,20,Quality (mean_rating),0.6253048780487804,41,40
+1,51,validation,20,Original LQ λ=0,0.6670731707317074,41,40
+1,51,validation,20,Original LQ λ=10,0.6664634146341464,41,40
+1,51,validation,20,Original LQ λ=100,0.6658536585365854,41,40
+1,51,validation,20,Original LQ λ=1000,0.6628048780487805,41,40
+1,51,validation,20,Augmented LQ+synopsis λ=0,0.6725609756097561,41,40
+1,51,validation,20,Augmented LQ+synopsis λ=10,0.6707317073170732,41,40
+1,51,validation,20,Augmented LQ+synopsis λ=100,0.6719512195121952,41,40
+1,51,validation,20,Augmented LQ+synopsis λ=1000,0.6646341463414634,41,40
+1,59,validation,20,Quality (mean_rating),0.6203703703703703,18,6
+1,59,validation,20,Original LQ λ=0,0.9074074074074074,18,6
+1,59,validation,20,Original LQ λ=10,0.9074074074074074,18,6
+1,59,validation,20,Original LQ λ=100,0.9074074074074074,18,6
+1,59,validation,20,Original LQ λ=1000,0.8611111111111112,18,6
+1,59,validation,20,Augmented LQ+synopsis λ=0,0.9074074074074074,18,6
+1,59,validation,20,Augmented LQ+synopsis λ=10,0.9074074074074074,18,6
+1,59,validation,20,Augmented LQ+synopsis λ=100,0.8981481481481481,18,6
+1,59,validation,20,Augmented LQ+synopsis λ=1000,0.8611111111111112,18,6
+1,63,validation,20,Quality (mean_rating),0.7405797101449275,30,23
+1,63,validation,20,Original LQ λ=0,0.663768115942029,30,23
+1,63,validation,20,Original LQ λ=10,0.6652173913043479,30,23
+1,63,validation,20,Original LQ λ=100,0.6623188405797101,30,23
+1,63,validation,20,Original LQ λ=1000,0.6811594202898551,30,23
+1,63,validation,20,Augmented LQ+synopsis λ=0,0.6565217391304348,30,23
+1,63,validation,20,Augmented LQ+synopsis λ=10,0.6565217391304348,30,23
+1,63,validation,20,Augmented LQ+synopsis λ=100,0.6623188405797101,30,23
+1,63,validation,20,Augmented LQ+synopsis λ=1000,0.6811594202898551,30,23
+1,68,validation,20,Quality (mean_rating),0.5518367346938775,70,175
+1,68,validation,20,Original LQ λ=0,0.561795918367347,70,175
+1,68,validation,20,Original LQ λ=10,0.5613877551020409,70,175
+1,68,validation,20,Original LQ λ=100,0.5613061224489796,70,175
+1,68,validation,20,Original LQ λ=1000,0.5612244897959183,70,175
+1,68,validation,20,Augmented LQ+synopsis λ=0,0.5589387755102041,70,175
+1,68,validation,20,Augmented LQ+synopsis λ=10,0.5591836734693878,70,175
+1,68,validation,20,Augmented LQ+synopsis λ=100,0.5603265306122449,70,175
+1,68,validation,20,Augmented LQ+synopsis λ=1000,0.5608979591836735,70,175
+1,73,validation,20,Quality (mean_rating),0.6578449905482041,23,23
+1,73,validation,20,Original LQ λ=0,0.6994328922495274,23,23
+1,73,validation,20,Original LQ λ=10,0.6994328922495274,23,23
+1,73,validation,20,Original LQ λ=100,0.7107750472589792,23,23
+1,73,validation,20,Original LQ λ=1000,0.7353497164461248,23,23
+1,73,validation,20,Augmented LQ+synopsis λ=0,0.7032136105860114,23,23
+1,73,validation,20,Augmented LQ+synopsis λ=10,0.7013232514177694,23,23
+1,73,validation,20,Augmented LQ+synopsis λ=100,0.7069943289224953,23,23
+1,73,validation,20,Augmented LQ+synopsis λ=1000,0.7315689981096408,23,23
+1,79,validation,20,Quality (mean_rating),0.6590909090909091,11,4
+1,79,validation,20,Original LQ λ=0,0.6136363636363636,11,4
+1,79,validation,20,Original LQ λ=10,0.6136363636363636,11,4
+1,79,validation,20,Original LQ λ=100,0.6136363636363636,11,4
+1,79,validation,20,Original LQ λ=1000,0.6136363636363636,11,4
+1,79,validation,20,Augmented LQ+synopsis λ=0,0.6136363636363636,11,4
+1,79,validation,20,Augmented LQ+synopsis λ=10,0.6136363636363636,11,4
+1,79,validation,20,Augmented LQ+synopsis λ=100,0.6136363636363636,11,4
+1,79,validation,20,Augmented LQ+synopsis λ=1000,0.6136363636363636,11,4
+1,84,validation,20,Quality (mean_rating),0.8259803921568627,34,6
+1,84,validation,20,Original LQ λ=0,0.8823529411764706,34,6
+1,84,validation,20,Original LQ λ=10,0.8823529411764706,34,6
+1,84,validation,20,Original LQ λ=100,0.8774509803921569,34,6
+1,84,validation,20,Original LQ λ=1000,0.8725490196078431,34,6
+1,84,validation,20,Augmented LQ+synopsis λ=0,0.8578431372549019,34,6
+1,84,validation,20,Augmented LQ+synopsis λ=10,0.8578431372549019,34,6
+1,84,validation,20,Augmented LQ+synopsis λ=100,0.8627450980392157,34,6
+1,84,validation,20,Augmented LQ+synopsis λ=1000,0.8676470588235294,34,6
+1,89,validation,20,Quality (mean_rating),0.413320166776388,49,93
+1,89,validation,20,Original LQ λ=0,0.7220759271450515,49,93
+1,89,validation,20,Original LQ λ=10,0.7231731402238315,49,93
+1,89,validation,20,Original LQ λ=100,0.7332675005486066,49,93
+1,89,validation,20,Original LQ λ=1000,0.7705727452271232,49,93
+1,89,validation,20,Augmented LQ+synopsis λ=0,0.7198815009874918,49,93
+1,89,validation,20,Augmented LQ+synopsis λ=10,0.7205398288347598,49,93
+1,89,validation,20,Augmented LQ+synopsis λ=100,0.7330480579328505,49,93
+1,89,validation,20,Augmented LQ+synopsis λ=1000,0.7703533026113671,49,93
+1,108,validation,20,Quality (mean_rating),0.8714285714285714,10,7
+1,108,validation,20,Original LQ λ=0,0.6571428571428571,10,7
+1,108,validation,20,Original LQ λ=10,0.6571428571428571,10,7
+1,108,validation,20,Original LQ λ=100,0.6857142857142857,10,7
+1,108,validation,20,Original LQ λ=1000,0.7,10,7
+1,108,validation,20,Augmented LQ+synopsis λ=0,0.6571428571428571,10,7
+1,108,validation,20,Augmented LQ+synopsis λ=10,0.6571428571428571,10,7
+1,108,validation,20,Augmented LQ+synopsis λ=100,0.6857142857142857,10,7
+1,108,validation,20,Augmented LQ+synopsis λ=1000,0.7,10,7
+1,111,validation,20,Quality (mean_rating),0.6061907909231108,51,89
+1,111,validation,20,Original LQ λ=0,0.5931923331130204,51,89
+1,111,validation,20,Original LQ λ=10,0.593853271645737,51,89
+1,111,validation,20,Original LQ λ=100,0.6037673496364838,51,89
+1,111,validation,20,Original LQ λ=1000,0.6022251597268121,51,89
+1,111,validation,20,Augmented LQ+synopsis λ=0,0.5902181097157965,51,89
+1,111,validation,20,Augmented LQ+synopsis λ=10,0.5915399867812293,51,89
+1,111,validation,20,Augmented LQ+synopsis λ=100,0.6001321877065433,51,89
+1,111,validation,20,Augmented LQ+synopsis λ=1000,0.5990306234853492,51,89
+1,116,validation,20,Quality (mean_rating),0.49038461538461536,8,13
+1,116,validation,20,Original LQ λ=0,0.40384615384615385,8,13
+1,116,validation,20,Original LQ λ=10,0.40384615384615385,8,13
+1,116,validation,20,Original LQ λ=100,0.4230769230769231,8,13
+1,116,validation,20,Original LQ λ=1000,0.47115384615384615,8,13
+1,116,validation,20,Augmented LQ+synopsis λ=0,0.40384615384615385,8,13
+1,116,validation,20,Augmented LQ+synopsis λ=10,0.40384615384615385,8,13
+1,116,validation,20,Augmented LQ+synopsis λ=100,0.4230769230769231,8,13
+1,116,validation,20,Augmented LQ+synopsis λ=1000,0.47115384615384615,8,13
+1,135,validation,20,Quality (mean_rating),0.8599303135888502,35,41
+1,135,validation,20,Original LQ λ=0,0.8745644599303136,35,41
+1,135,validation,20,Original LQ λ=10,0.8738675958188153,35,41
+1,135,validation,20,Original LQ λ=100,0.8745644599303136,35,41
+1,135,validation,20,Original LQ λ=1000,0.8606271777003485,35,41
+1,135,validation,20,Augmented LQ+synopsis λ=0,0.8766550522648083,35,41
+1,135,validation,20,Augmented LQ+synopsis λ=10,0.8752613240418119,35,41
+1,135,validation,20,Augmented LQ+synopsis λ=100,0.8717770034843205,35,41
+1,135,validation,20,Augmented LQ+synopsis λ=1000,0.8620209059233449,35,41
+1,143,validation,20,Quality (mean_rating),0.4924812030075188,7,19
+1,143,validation,20,Original LQ λ=0,0.5037593984962406,7,19
+1,143,validation,20,Original LQ λ=10,0.49624060150375937,7,19
+1,143,validation,20,Original LQ λ=100,0.5037593984962406,7,19
+1,143,validation,20,Original LQ λ=1000,0.44360902255639095,7,19
+1,143,validation,20,Augmented LQ+synopsis λ=0,0.5112781954887218,7,19
+1,143,validation,20,Augmented LQ+synopsis λ=10,0.5112781954887218,7,19
+1,143,validation,20,Augmented LQ+synopsis λ=100,0.5037593984962406,7,19
+1,143,validation,20,Augmented LQ+synopsis λ=1000,0.44360902255639095,7,19
+1,144,validation,20,Quality (mean_rating),0.6666666666666666,11,3
+1,144,validation,20,Original LQ λ=0,0.7878787878787878,11,3
+1,144,validation,20,Original LQ λ=10,0.7878787878787878,11,3
+1,144,validation,20,Original LQ λ=100,0.7878787878787878,11,3
+1,144,validation,20,Original LQ λ=1000,0.7575757575757576,11,3
+1,144,validation,20,Augmented LQ+synopsis λ=0,0.7878787878787878,11,3
+1,144,validation,20,Augmented LQ+synopsis λ=10,0.7878787878787878,11,3
+1,144,validation,20,Augmented LQ+synopsis λ=100,0.7878787878787878,11,3
+1,144,validation,20,Augmented LQ+synopsis λ=1000,0.7575757575757576,11,3
+1,156,validation,20,Quality (mean_rating),0.7369687249398557,43,29
+1,156,validation,20,Original LQ λ=0,0.6591820368885325,43,29
+1,156,validation,20,Original LQ λ=10,0.6607858861267041,43,29
+1,156,validation,20,Original LQ λ=100,0.6631916599839615,43,29
+1,156,validation,20,Original LQ λ=1000,0.6784282277465918,43,29
+1,156,validation,20,Augmented LQ+synopsis λ=0,0.6623897353648757,43,29
+1,156,validation,20,Augmented LQ+synopsis λ=10,0.6639935846030474,43,29
+1,156,validation,20,Augmented LQ+synopsis λ=100,0.6631916599839615,43,29
+1,156,validation,20,Augmented LQ+synopsis λ=1000,0.681635926222935,43,29
+1,159,validation,20,Quality (mean_rating),0.5892857142857143,8,21
+1,159,validation,20,Original LQ λ=0,0.5119047619047619,8,21
+1,159,validation,20,Original LQ λ=10,0.5178571428571429,8,21
+1,159,validation,20,Original LQ λ=100,0.5059523809523809,8,21
+1,159,validation,20,Original LQ λ=1000,0.5238095238095238,8,21
+1,159,validation,20,Augmented LQ+synopsis λ=0,0.5119047619047619,8,21
+1,159,validation,20,Augmented LQ+synopsis λ=10,0.5119047619047619,8,21
+1,159,validation,20,Augmented LQ+synopsis λ=100,0.5059523809523809,8,21
+1,159,validation,20,Augmented LQ+synopsis λ=1000,0.5178571428571429,8,21
+1,183,validation,20,Quality (mean_rating),0.53125,8,4
+1,183,validation,20,Original LQ λ=0,0.53125,8,4
+1,183,validation,20,Original LQ λ=10,0.53125,8,4
+1,183,validation,20,Original LQ λ=100,0.53125,8,4
+1,183,validation,20,Original LQ λ=1000,0.53125,8,4
+1,183,validation,20,Augmented LQ+synopsis λ=0,0.53125,8,4
+1,183,validation,20,Augmented LQ+synopsis λ=10,0.53125,8,4
+1,183,validation,20,Augmented LQ+synopsis λ=100,0.53125,8,4
+1,183,validation,20,Augmented LQ+synopsis λ=1000,0.53125,8,4
+1,195,validation,20,Quality (mean_rating),0.6445454545454545,22,25
+1,195,validation,20,Original LQ λ=0,0.6581818181818182,22,25
+1,195,validation,20,Original LQ λ=10,0.66,22,25
+1,195,validation,20,Original LQ λ=100,0.6636363636363637,22,25
+1,195,validation,20,Original LQ λ=1000,0.6436363636363637,22,25
+1,195,validation,20,Augmented LQ+synopsis λ=0,0.66,22,25
+1,195,validation,20,Augmented LQ+synopsis λ=10,0.6618181818181819,22,25
+1,195,validation,20,Augmented LQ+synopsis λ=100,0.6636363636363637,22,25
+1,195,validation,20,Augmented LQ+synopsis λ=1000,0.6418181818181818,22,25
+1,198,validation,20,Quality (mean_rating),0.7563405797101449,24,46
+1,198,validation,20,Original LQ λ=0,0.7355072463768116,24,46
+1,198,validation,20,Original LQ λ=10,0.7336956521739131,24,46
+1,198,validation,20,Original LQ λ=100,0.740036231884058,24,46
+1,198,validation,20,Original LQ λ=1000,0.7391304347826086,24,46
+1,198,validation,20,Augmented LQ+synopsis λ=0,0.7355072463768116,24,46
+1,198,validation,20,Augmented LQ+synopsis λ=10,0.7364130434782609,24,46
+1,198,validation,20,Augmented LQ+synopsis λ=100,0.740036231884058,24,46
+1,198,validation,20,Augmented LQ+synopsis λ=1000,0.7382246376811594,24,46
+1,203,validation,20,Quality (mean_rating),0.6666666666666666,5,3
+1,203,validation,20,Original LQ λ=0,0.8,5,3
+1,203,validation,20,Original LQ λ=10,0.8,5,3
+1,203,validation,20,Original LQ λ=100,0.8,5,3
+1,203,validation,20,Original LQ λ=1000,0.8,5,3
+1,203,validation,20,Augmented LQ+synopsis λ=0,0.8,5,3
+1,203,validation,20,Augmented LQ+synopsis λ=10,0.8,5,3
+1,203,validation,20,Augmented LQ+synopsis λ=100,0.8,5,3
+1,203,validation,20,Augmented LQ+synopsis λ=1000,0.8,5,3
+1,210,validation,20,Quality (mean_rating),0.7342995169082126,23,9
+1,210,validation,20,Original LQ λ=0,0.8647342995169082,23,9
+1,210,validation,20,Original LQ λ=10,0.8647342995169082,23,9
+1,210,validation,20,Original LQ λ=100,0.8502415458937198,23,9
+1,210,validation,20,Original LQ λ=1000,0.8405797101449275,23,9
+1,210,validation,20,Augmented LQ+synopsis λ=0,0.855072463768116,23,9
+1,210,validation,20,Augmented LQ+synopsis λ=10,0.855072463768116,23,9
+1,210,validation,20,Augmented LQ+synopsis λ=100,0.8502415458937198,23,9
+1,210,validation,20,Augmented LQ+synopsis λ=1000,0.8405797101449275,23,9
+1,234,validation,20,Quality (mean_rating),0.7876984126984127,21,36
+1,234,validation,20,Original LQ λ=0,0.75,21,36
+1,234,validation,20,Original LQ λ=10,0.7566137566137566,21,36
+1,234,validation,20,Original LQ λ=100,0.7619047619047619,21,36
+1,234,validation,20,Original LQ λ=1000,0.7817460317460317,21,36
+1,234,validation,20,Augmented LQ+synopsis λ=0,0.7552910052910053,21,36
+1,234,validation,20,Augmented LQ+synopsis λ=10,0.7579365079365079,21,36
+1,234,validation,20,Augmented LQ+synopsis λ=100,0.7619047619047619,21,36
+1,234,validation,20,Augmented LQ+synopsis λ=1000,0.7791005291005291,21,36
+1,240,validation,20,Quality (mean_rating),0.3333333333333333,16,3
+1,240,validation,20,Original LQ λ=0,0.6666666666666666,16,3
+1,240,validation,20,Original LQ λ=10,0.6666666666666666,16,3
+1,240,validation,20,Original LQ λ=100,0.625,16,3
+1,240,validation,20,Original LQ λ=1000,0.5833333333333334,16,3
+1,240,validation,20,Augmented LQ+synopsis λ=0,0.6666666666666666,16,3
+1,240,validation,20,Augmented LQ+synopsis λ=10,0.6666666666666666,16,3
+1,240,validation,20,Augmented LQ+synopsis λ=100,0.625,16,3
+1,240,validation,20,Augmented LQ+synopsis λ=1000,0.6041666666666666,16,3
+1,282,validation,20,Quality (mean_rating),0.806949806949807,37,7
+1,282,validation,20,Original LQ λ=0,0.833976833976834,37,7
+1,282,validation,20,Original LQ λ=10,0.833976833976834,37,7
+1,282,validation,20,Original LQ λ=100,0.8378378378378378,37,7
+1,282,validation,20,Original LQ λ=1000,0.8571428571428571,37,7
+1,282,validation,20,Augmented LQ+synopsis λ=0,0.8416988416988417,37,7
+1,282,validation,20,Augmented LQ+synopsis λ=10,0.8378378378378378,37,7
+1,282,validation,20,Augmented LQ+synopsis λ=100,0.8416988416988417,37,7
+1,282,validation,20,Augmented LQ+synopsis λ=1000,0.8532818532818532,37,7
+1,294,validation,20,Quality (mean_rating),0.6422682709447415,22,204
+1,294,validation,20,Original LQ λ=0,0.6651069518716578,22,204
+1,294,validation,20,Original LQ λ=10,0.6655525846702317,22,204
+1,294,validation,20,Original LQ λ=100,0.6709001782531194,22,204
+1,294,validation,20,Original LQ λ=1000,0.67825311942959,22,204
+1,294,validation,20,Augmented LQ+synopsis λ=0,0.6642156862745098,22,204
+1,294,validation,20,Augmented LQ+synopsis λ=10,0.6644385026737968,22,204
+1,294,validation,20,Augmented LQ+synopsis λ=100,0.6702317290552585,22,204
+1,294,validation,20,Augmented LQ+synopsis λ=1000,0.6778074866310161,22,204
+1,295,validation,20,Quality (mean_rating),0.8,5,8
+1,295,validation,20,Original LQ λ=0,0.875,5,8
+1,295,validation,20,Original LQ λ=10,0.875,5,8
+1,295,validation,20,Original LQ λ=100,0.875,5,8
+1,295,validation,20,Original LQ λ=1000,0.8,5,8
+1,295,validation,20,Augmented LQ+synopsis λ=0,0.875,5,8
+1,295,validation,20,Augmented LQ+synopsis λ=10,0.875,5,8
+1,295,validation,20,Augmented LQ+synopsis λ=100,0.875,5,8
+1,295,validation,20,Augmented LQ+synopsis λ=1000,0.8,5,8
+1,304,validation,20,Quality (mean_rating),0.5973011363636364,32,22
+1,304,validation,20,Original LQ λ=0,0.5880681818181818,32,22
+1,304,validation,20,Original LQ λ=10,0.5894886363636364,32,22
+1,304,validation,20,Original LQ λ=100,0.5923295454545454,32,22
+1,304,validation,20,Original LQ λ=1000,0.6079545454545454,32,22
+1,304,validation,20,Augmented LQ+synopsis λ=0,0.5909090909090909,32,22
+1,304,validation,20,Augmented LQ+synopsis λ=10,0.5909090909090909,32,22
+1,304,validation,20,Augmented LQ+synopsis λ=100,0.59375,32,22
+1,304,validation,20,Augmented LQ+synopsis λ=1000,0.6079545454545454,32,22
+1,317,validation,20,Quality (mean_rating),0.6818181818181818,22,23
+1,317,validation,20,Original LQ λ=0,0.6561264822134387,22,23
+1,317,validation,20,Original LQ λ=10,0.6521739130434783,22,23
+1,317,validation,20,Original LQ λ=100,0.6620553359683794,22,23
+1,317,validation,20,Original LQ λ=1000,0.6620553359683794,22,23
+1,317,validation,20,Augmented LQ+synopsis λ=0,0.6482213438735178,22,23
+1,317,validation,20,Augmented LQ+synopsis λ=10,0.6482213438735178,22,23
+1,317,validation,20,Augmented LQ+synopsis λ=100,0.6620553359683794,22,23
+1,317,validation,20,Augmented LQ+synopsis λ=1000,0.6620553359683794,22,23
+1,339,validation,20,Quality (mean_rating),0.4009433962264151,53,4
+1,339,validation,20,Original LQ λ=0,0.330188679245283,53,4
+1,339,validation,20,Original LQ λ=10,0.33490566037735847,53,4
+1,339,validation,20,Original LQ λ=100,0.3443396226415094,53,4
+1,339,validation,20,Original LQ λ=1000,0.33962264150943394,53,4
+1,339,validation,20,Augmented LQ+synopsis λ=0,0.32547169811320753,53,4
+1,339,validation,20,Augmented LQ+synopsis λ=10,0.32547169811320753,53,4
+1,339,validation,20,Augmented LQ+synopsis λ=100,0.33962264150943394,53,4
+1,339,validation,20,Augmented LQ+synopsis λ=1000,0.33962264150943394,53,4
+1,356,validation,20,Quality (mean_rating),0.8315789473684211,38,5
+1,356,validation,20,Original LQ λ=0,0.7842105263157895,38,5
+1,356,validation,20,Original LQ λ=10,0.7842105263157895,38,5
+1,356,validation,20,Original LQ λ=100,0.7894736842105263,38,5
+1,356,validation,20,Original LQ λ=1000,0.8052631578947368,38,5
+1,356,validation,20,Augmented LQ+synopsis λ=0,0.7789473684210526,38,5
+1,356,validation,20,Augmented LQ+synopsis λ=10,0.7789473684210526,38,5
+1,356,validation,20,Augmented LQ+synopsis λ=100,0.7842105263157895,38,5
+1,356,validation,20,Augmented LQ+synopsis λ=1000,0.8052631578947368,38,5
+1,367,validation,20,Quality (mean_rating),0.5518394648829431,26,23
+1,367,validation,20,Original LQ λ=0,0.4916387959866221,26,23
+1,367,validation,20,Original LQ λ=10,0.49331103678929766,26,23
+1,367,validation,20,Original LQ λ=100,0.5,26,23
+1,367,validation,20,Original LQ λ=1000,0.5167224080267558,26,23
+1,367,validation,20,Augmented LQ+synopsis λ=0,0.49498327759197325,26,23
+1,367,validation,20,Augmented LQ+synopsis λ=10,0.4916387959866221,26,23
+1,367,validation,20,Augmented LQ+synopsis λ=100,0.5016722408026756,26,23
+1,367,validation,20,Augmented LQ+synopsis λ=1000,0.5183946488294314,26,23
+1,368,validation,20,Quality (mean_rating),0.9344827586206896,16,145
+1,368,validation,20,Original LQ λ=0,0.9573275862068965,16,145
+1,368,validation,20,Original LQ λ=10,0.9573275862068965,16,145
+1,368,validation,20,Original LQ λ=100,0.9564655172413793,16,145
+1,368,validation,20,Original LQ λ=1000,0.9383620689655172,16,145
+1,368,validation,20,Augmented LQ+synopsis λ=0,0.9568965517241379,16,145
+1,368,validation,20,Augmented LQ+synopsis λ=10,0.9568965517241379,16,145
+1,368,validation,20,Augmented LQ+synopsis λ=100,0.9551724137931035,16,145
+1,368,validation,20,Augmented LQ+synopsis λ=1000,0.9383620689655172,16,145
+1,377,validation,20,Quality (mean_rating),0.6218487394957983,17,7
+1,377,validation,20,Original LQ λ=0,0.5546218487394958,17,7
+1,377,validation,20,Original LQ λ=10,0.5546218487394958,17,7
+1,377,validation,20,Original LQ λ=100,0.5546218487394958,17,7
+1,377,validation,20,Original LQ λ=1000,0.5378151260504201,17,7
+1,377,validation,20,Augmented LQ+synopsis λ=0,0.5462184873949579,17,7
+1,377,validation,20,Augmented LQ+synopsis λ=10,0.5462184873949579,17,7
+1,377,validation,20,Augmented LQ+synopsis λ=100,0.5462184873949579,17,7
+1,377,validation,20,Augmented LQ+synopsis λ=1000,0.5378151260504201,17,7
+1,381,validation,20,Quality (mean_rating),0.7266089778258518,43,43
+1,381,validation,20,Original LQ λ=0,0.7571660356949702,43,43
+1,381,validation,20,Original LQ λ=10,0.7560843699296917,43,43
+1,381,validation,20,Original LQ λ=100,0.7528393726338561,43,43
+1,381,validation,20,Original LQ λ=1000,0.7425635478637101,43,43
+1,381,validation,20,Augmented LQ+synopsis λ=0,0.7593293672255274,43,43
+1,381,validation,20,Augmented LQ+synopsis λ=10,0.7587885343428881,43,43
+1,381,validation,20,Augmented LQ+synopsis λ=100,0.7533802055164954,43,43
+1,381,validation,20,Augmented LQ+synopsis λ=1000,0.7441860465116279,43,43
+1,382,validation,20,Quality (mean_rating),0.8896103896103896,22,42
+1,382,validation,20,Original LQ λ=0,0.9956709956709957,22,42
+1,382,validation,20,Original LQ λ=10,0.9956709956709957,22,42
+1,382,validation,20,Original LQ λ=100,0.9956709956709957,22,42
+1,382,validation,20,Original LQ λ=1000,0.9956709956709957,22,42
+1,382,validation,20,Augmented LQ+synopsis λ=0,0.9956709956709957,22,42
+1,382,validation,20,Augmented LQ+synopsis λ=10,0.9956709956709957,22,42
+1,382,validation,20,Augmented LQ+synopsis λ=100,0.9956709956709957,22,42
+1,382,validation,20,Augmented LQ+synopsis λ=1000,0.9956709956709957,22,42
+1,398,validation,20,Quality (mean_rating),0.9523809523809523,7,3
+1,398,validation,20,Original LQ λ=0,0.8571428571428571,7,3
+1,398,validation,20,Original LQ λ=10,0.8571428571428571,7,3
+1,398,validation,20,Original LQ λ=100,0.8571428571428571,7,3
+1,398,validation,20,Original LQ λ=1000,0.9047619047619048,7,3
+1,398,validation,20,Augmented LQ+synopsis λ=0,0.8571428571428571,7,3
+1,398,validation,20,Augmented LQ+synopsis λ=10,0.8571428571428571,7,3
+1,398,validation,20,Augmented LQ+synopsis λ=100,0.8571428571428571,7,3
+1,398,validation,20,Augmented LQ+synopsis λ=1000,0.9047619047619048,7,3
+1,408,validation,20,Quality (mean_rating),0.6190476190476191,21,3
+1,408,validation,20,Original LQ λ=0,0.4444444444444444,21,3
+1,408,validation,20,Original LQ λ=10,0.4444444444444444,21,3
+1,408,validation,20,Original LQ λ=100,0.4444444444444444,21,3
+1,408,validation,20,Original LQ λ=1000,0.49206349206349204,21,3
+1,408,validation,20,Augmented LQ+synopsis λ=0,0.4444444444444444,21,3
+1,408,validation,20,Augmented LQ+synopsis λ=10,0.4444444444444444,21,3
+1,408,validation,20,Augmented LQ+synopsis λ=100,0.4444444444444444,21,3
+1,408,validation,20,Augmented LQ+synopsis λ=1000,0.49206349206349204,21,3
+1,414,validation,20,Quality (mean_rating),0.780916811168912,245,459
+1,414,validation,20,Original LQ λ=0,0.7887688408696812,245,459
+1,414,validation,20,Original LQ λ=10,0.7894980214307945,245,459
+1,414,validation,20,Original LQ λ=100,0.7919256591525499,245,459
+1,414,validation,20,Original LQ λ=1000,0.7951269396647548,245,459
+1,414,validation,20,Augmented LQ+synopsis λ=0,0.7877639944866835,245,459
+1,414,validation,20,Augmented LQ+synopsis λ=10,0.788155262104842,245,459
+1,414,validation,20,Augmented LQ+synopsis λ=100,0.791063091903428,245,459
+1,414,validation,20,Augmented LQ+synopsis λ=1000,0.7945933929127207,245,459
+1,424,validation,20,Quality (mean_rating),0.6666666666666666,12,9
+1,424,validation,20,Original LQ λ=0,0.7777777777777778,12,9
+1,424,validation,20,Original LQ λ=10,0.7777777777777778,12,9
+1,424,validation,20,Original LQ λ=100,0.7685185185185185,12,9
+1,424,validation,20,Original LQ λ=1000,0.7592592592592593,12,9
+1,424,validation,20,Augmented LQ+synopsis λ=0,0.7777777777777778,12,9
+1,424,validation,20,Augmented LQ+synopsis λ=10,0.7777777777777778,12,9
+1,424,validation,20,Augmented LQ+synopsis λ=100,0.7685185185185185,12,9
+1,424,validation,20,Augmented LQ+synopsis λ=1000,0.7592592592592593,12,9
+1,427,validation,20,Quality (mean_rating),0.9473684210526315,5,19
+1,427,validation,20,Original LQ λ=0,0.8842105263157894,5,19
+1,427,validation,20,Original LQ λ=10,0.8842105263157894,5,19
+1,427,validation,20,Original LQ λ=100,0.9052631578947369,5,19
+1,427,validation,20,Original LQ λ=1000,0.9157894736842105,5,19
+1,427,validation,20,Augmented LQ+synopsis λ=0,0.8947368421052632,5,19
+1,427,validation,20,Augmented LQ+synopsis λ=10,0.8947368421052632,5,19
+1,427,validation,20,Augmented LQ+synopsis λ=100,0.9052631578947369,5,19
+1,427,validation,20,Augmented LQ+synopsis λ=1000,0.9157894736842105,5,19
+1,437,validation,20,Quality (mean_rating),0.8733333333333333,15,10
+1,437,validation,20,Original LQ λ=0,0.8266666666666667,15,10
+1,437,validation,20,Original LQ λ=10,0.8333333333333334,15,10
+1,437,validation,20,Original LQ λ=100,0.8333333333333334,15,10
+1,437,validation,20,Original LQ λ=1000,0.84,15,10
+1,437,validation,20,Augmented LQ+synopsis λ=0,0.8266666666666667,15,10
+1,437,validation,20,Augmented LQ+synopsis λ=10,0.8333333333333334,15,10
+1,437,validation,20,Augmented LQ+synopsis λ=100,0.8333333333333334,15,10
+1,437,validation,20,Augmented LQ+synopsis λ=1000,0.84,15,10
+1,446,validation,20,Quality (mean_rating),1.0,5,11
+1,446,validation,20,Original LQ λ=0,0.9636363636363636,5,11
+1,446,validation,20,Original LQ λ=10,0.9636363636363636,5,11
+1,446,validation,20,Original LQ λ=100,0.9818181818181818,5,11
+1,446,validation,20,Original LQ λ=1000,0.9818181818181818,5,11
+1,446,validation,20,Augmented LQ+synopsis λ=0,0.9636363636363636,5,11
+1,446,validation,20,Augmented LQ+synopsis λ=10,0.9818181818181818,5,11
+1,446,validation,20,Augmented LQ+synopsis λ=100,0.9818181818181818,5,11
+1,446,validation,20,Augmented LQ+synopsis λ=1000,0.9818181818181818,5,11
+1,462,validation,20,Quality (mean_rating),0.5063424947145877,43,77
+1,462,validation,20,Original LQ λ=0,0.6951072183630324,43,77
+1,462,validation,20,Original LQ λ=10,0.6957112654787073,43,77
+1,462,validation,20,Original LQ λ=100,0.6932950770160072,43,77
+1,462,validation,20,Original LQ λ=1000,0.6603745092117185,43,77
+1,462,validation,20,Augmented LQ+synopsis λ=0,0.6913319238900634,43,77
+1,462,validation,20,Augmented LQ+synopsis λ=10,0.6907278767743884,43,77
+1,462,validation,20,Augmented LQ+synopsis λ=100,0.6895197825430384,43,77
+1,462,validation,20,Augmented LQ+synopsis λ=1000,0.6596194503171248,43,77
+1,464,validation,20,Quality (mean_rating),0.8143382352941176,16,17
+1,464,validation,20,Original LQ λ=0,0.8455882352941176,16,17
+1,464,validation,20,Original LQ λ=10,0.8455882352941176,16,17
+1,464,validation,20,Original LQ λ=100,0.8419117647058824,16,17
+1,464,validation,20,Original LQ λ=1000,0.8235294117647058,16,17
+1,464,validation,20,Augmented LQ+synopsis λ=0,0.8492647058823529,16,17
+1,464,validation,20,Augmented LQ+synopsis λ=10,0.8492647058823529,16,17
+1,464,validation,20,Augmented LQ+synopsis λ=100,0.8492647058823529,16,17
+1,464,validation,20,Augmented LQ+synopsis λ=1000,0.8235294117647058,16,17
+1,466,validation,20,Quality (mean_rating),0.4444444444444444,15,3
+1,466,validation,20,Original LQ λ=0,0.4444444444444444,15,3
+1,466,validation,20,Original LQ λ=10,0.4444444444444444,15,3
+1,466,validation,20,Original LQ λ=100,0.4444444444444444,15,3
+1,466,validation,20,Original LQ λ=1000,0.4888888888888889,15,3
+1,466,validation,20,Augmented LQ+synopsis λ=0,0.4444444444444444,15,3
+1,466,validation,20,Augmented LQ+synopsis λ=10,0.4444444444444444,15,3
+1,466,validation,20,Augmented LQ+synopsis λ=100,0.4444444444444444,15,3
+1,466,validation,20,Augmented LQ+synopsis λ=1000,0.4888888888888889,15,3
+1,482,validation,20,Quality (mean_rating),0.6696428571428571,14,24
+1,482,validation,20,Original LQ λ=0,0.8571428571428571,14,24
+1,482,validation,20,Original LQ λ=10,0.8601190476190477,14,24
+1,482,validation,20,Original LQ λ=100,0.8601190476190477,14,24
+1,482,validation,20,Original LQ λ=1000,0.8571428571428571,14,24
+1,482,validation,20,Augmented LQ+synopsis λ=0,0.8630952380952381,14,24
+1,482,validation,20,Augmented LQ+synopsis λ=10,0.8660714285714286,14,24
+1,482,validation,20,Augmented LQ+synopsis λ=100,0.8601190476190477,14,24
+1,482,validation,20,Augmented LQ+synopsis λ=1000,0.8571428571428571,14,24
+1,486,validation,20,Quality (mean_rating),0.8095238095238095,7,3
+1,486,validation,20,Original LQ λ=0,0.8095238095238095,7,3
+1,486,validation,20,Original LQ λ=10,0.8095238095238095,7,3
+1,486,validation,20,Original LQ λ=100,0.8095238095238095,7,3
+1,486,validation,20,Original LQ λ=1000,0.8571428571428571,7,3
+1,486,validation,20,Augmented LQ+synopsis λ=0,0.8095238095238095,7,3
+1,486,validation,20,Augmented LQ+synopsis λ=10,0.8095238095238095,7,3
+1,486,validation,20,Augmented LQ+synopsis λ=100,0.8095238095238095,7,3
+1,486,validation,20,Augmented LQ+synopsis λ=1000,0.8571428571428571,7,3
+1,490,validation,20,Quality (mean_rating),0.9831932773109243,7,17
+1,490,validation,20,Original LQ λ=0,1.0,7,17
+1,490,validation,20,Original LQ λ=10,1.0,7,17
+1,490,validation,20,Original LQ λ=100,1.0,7,17
+1,490,validation,20,Original LQ λ=1000,1.0,7,17
+1,490,validation,20,Augmented LQ+synopsis λ=0,1.0,7,17
+1,490,validation,20,Augmented LQ+synopsis λ=10,1.0,7,17
+1,490,validation,20,Augmented LQ+synopsis λ=100,1.0,7,17
+1,490,validation,20,Augmented LQ+synopsis λ=1000,1.0,7,17
+1,497,validation,20,Quality (mean_rating),0.6,5,10
+1,497,validation,20,Original LQ λ=0,0.64,5,10
+1,497,validation,20,Original LQ λ=10,0.64,5,10
+1,497,validation,20,Original LQ λ=100,0.64,5,10
+1,497,validation,20,Original LQ λ=1000,0.64,5,10
+1,497,validation,20,Augmented LQ+synopsis λ=0,0.62,5,10
+1,497,validation,20,Augmented LQ+synopsis λ=10,0.64,5,10
+1,497,validation,20,Augmented LQ+synopsis λ=100,0.64,5,10
+1,497,validation,20,Augmented LQ+synopsis λ=1000,0.64,5,10
+1,510,validation,20,Quality (mean_rating),0.92,5,25
+1,510,validation,20,Original LQ λ=0,0.928,5,25
+1,510,validation,20,Original LQ λ=10,0.928,5,25
+1,510,validation,20,Original LQ λ=100,0.928,5,25
+1,510,validation,20,Original LQ λ=1000,0.904,5,25
+1,510,validation,20,Augmented LQ+synopsis λ=0,0.92,5,25
+1,510,validation,20,Augmented LQ+synopsis λ=10,0.92,5,25
+1,510,validation,20,Augmented LQ+synopsis λ=100,0.92,5,25
+1,510,validation,20,Augmented LQ+synopsis λ=1000,0.904,5,25
+1,522,validation,20,Quality (mean_rating),0.8290598290598291,26,18
+1,522,validation,20,Original LQ λ=0,0.8012820512820513,26,18
+1,522,validation,20,Original LQ λ=10,0.8034188034188035,26,18
+1,522,validation,20,Original LQ λ=100,0.8076923076923077,26,18
+1,522,validation,20,Original LQ λ=1000,0.7991452991452992,26,18
+1,522,validation,20,Augmented LQ+synopsis λ=0,0.8098290598290598,26,18
+1,522,validation,20,Augmented LQ+synopsis λ=10,0.8076923076923077,26,18
+1,522,validation,20,Augmented LQ+synopsis λ=100,0.8055555555555556,26,18
+1,522,validation,20,Augmented LQ+synopsis λ=1000,0.8012820512820513,26,18
+1,527,validation,20,Quality (mean_rating),0.4523809523809524,28,9
+1,527,validation,20,Original LQ λ=0,0.5873015873015873,28,9
+1,527,validation,20,Original LQ λ=10,0.5873015873015873,28,9
+1,527,validation,20,Original LQ λ=100,0.5873015873015873,28,9
+1,527,validation,20,Original LQ λ=1000,0.5912698412698413,28,9
+1,527,validation,20,Augmented LQ+synopsis λ=0,0.5912698412698413,28,9
+1,527,validation,20,Augmented LQ+synopsis λ=10,0.5912698412698413,28,9
+1,527,validation,20,Augmented LQ+synopsis λ=100,0.5952380952380952,28,9
+1,527,validation,20,Augmented LQ+synopsis λ=1000,0.5952380952380952,28,9
+1,537,validation,20,Quality (mean_rating),0.35714285714285715,7,4
+1,537,validation,20,Original LQ λ=0,0.4642857142857143,7,4
+1,537,validation,20,Original LQ λ=10,0.4642857142857143,7,4
+1,537,validation,20,Original LQ λ=100,0.4642857142857143,7,4
+1,537,validation,20,Original LQ λ=1000,0.42857142857142855,7,4
+1,537,validation,20,Augmented LQ+synopsis λ=0,0.4642857142857143,7,4
+1,537,validation,20,Augmented LQ+synopsis λ=10,0.4642857142857143,7,4
+1,537,validation,20,Augmented LQ+synopsis λ=100,0.4642857142857143,7,4
+1,537,validation,20,Augmented LQ+synopsis λ=1000,0.42857142857142855,7,4
+1,561,validation,20,Quality (mean_rating),0.818939393939394,36,55
+1,561,validation,20,Original LQ λ=0,0.8388888888888889,36,55
+1,561,validation,20,Original LQ λ=10,0.8388888888888889,36,55
+1,561,validation,20,Original LQ λ=100,0.8414141414141414,36,55
+1,561,validation,20,Original LQ λ=1000,0.848989898989899,36,55
+1,561,validation,20,Augmented LQ+synopsis λ=0,0.8404040404040404,36,55
+1,561,validation,20,Augmented LQ+synopsis λ=10,0.8398989898989899,36,55
+1,561,validation,20,Augmented LQ+synopsis λ=100,0.8414141414141414,36,55
+1,561,validation,20,Augmented LQ+synopsis λ=1000,0.85,36,55
+1,570,validation,20,Quality (mean_rating),0.9560439560439561,13,7
+1,570,validation,20,Original LQ λ=0,0.967032967032967,13,7
+1,570,validation,20,Original LQ λ=10,0.967032967032967,13,7
+1,570,validation,20,Original LQ λ=100,0.967032967032967,13,7
+1,570,validation,20,Original LQ λ=1000,0.967032967032967,13,7
+1,570,validation,20,Augmented LQ+synopsis λ=0,0.967032967032967,13,7
+1,570,validation,20,Augmented LQ+synopsis λ=10,0.967032967032967,13,7
+1,570,validation,20,Augmented LQ+synopsis λ=100,0.967032967032967,13,7
+1,570,validation,20,Augmented LQ+synopsis λ=1000,0.967032967032967,13,7
+1,572,validation,20,Quality (mean_rating),0.875,24,13
+1,572,validation,20,Original LQ λ=0,0.8044871794871795,24,13
+1,572,validation,20,Original LQ λ=10,0.8141025641025641,24,13
+1,572,validation,20,Original LQ λ=100,0.842948717948718,24,13
+1,572,validation,20,Original LQ λ=1000,0.8974358974358975,24,13
+1,572,validation,20,Augmented LQ+synopsis λ=0,0.8076923076923077,24,13
+1,572,validation,20,Augmented LQ+synopsis λ=10,0.8141025641025641,24,13
+1,572,validation,20,Augmented LQ+synopsis λ=100,0.8397435897435898,24,13
+1,572,validation,20,Augmented LQ+synopsis λ=1000,0.8974358974358975,24,13
+1,603,validation,20,Quality (mean_rating),0.6436351259360109,113,169
+1,603,validation,20,Original LQ λ=0,0.6269047494370844,113,169
+1,603,validation,20,Original LQ λ=10,0.6269571136827774,113,169
+1,603,validation,20,Original LQ λ=100,0.6296800544588155,113,169
+1,603,validation,20,Original LQ λ=1000,0.6245483583808975,113,169
+1,603,validation,20,Augmented LQ+synopsis λ=0,0.6298371471958947,113,169
+1,603,validation,20,Augmented LQ+synopsis λ=10,0.6298371471958947,113,169
+1,603,validation,20,Augmented LQ+synopsis λ=100,0.6312509818296067,113,169
+1,603,validation,20,Augmented LQ+synopsis λ=1000,0.6258574645232236,113,169
+1,607,validation,20,Quality (mean_rating),0.479020979020979,22,13
+1,607,validation,20,Original LQ λ=0,0.5804195804195804,22,13
+1,607,validation,20,Original LQ λ=10,0.5804195804195804,22,13
+1,607,validation,20,Original LQ λ=100,0.5629370629370629,22,13
+1,607,validation,20,Original LQ λ=1000,0.48951048951048953,22,13
+1,607,validation,20,Augmented LQ+synopsis λ=0,0.583916083916084,22,13
+1,607,validation,20,Augmented LQ+synopsis λ=10,0.583916083916084,22,13
+1,607,validation,20,Augmented LQ+synopsis λ=100,0.5629370629370629,22,13
+1,607,validation,20,Augmented LQ+synopsis λ=1000,0.493006993006993,22,13
+1,610,validation,20,Quality (mean_rating),0.8318015788853541,123,69
+1,610,validation,20,Original LQ λ=0,0.7403087074349004,123,69
+1,610,validation,20,Original LQ λ=10,0.7421939436785672,123,69
+1,610,validation,20,Original LQ λ=100,0.7485566160009426,123,69
+1,610,validation,20,Original LQ λ=1000,0.7690585601508189,123,69
+1,610,validation,20,Augmented LQ+synopsis λ=0,0.7384234711912336,123,69
+1,610,validation,20,Augmented LQ+synopsis λ=10,0.7399552256392129,123,69
+1,610,validation,20,Augmented LQ+synopsis λ=100,0.7493814068575468,123,69
+1,610,validation,20,Augmented LQ+synopsis λ=1000,0.7687050783551314,123,69
+2,4,validation,20,Quality (mean_rating),0.4215070643642072,26,49
+2,4,validation,20,Original LQ λ=0,0.49254317111459966,26,49
+2,4,validation,20,Original LQ λ=10,0.49411302982731553,26,49
+2,4,validation,20,Original LQ λ=100,0.49175824175824173,26,49
+2,4,validation,20,Original LQ λ=1000,0.48390894819466246,26,49
+2,4,validation,20,Augmented LQ+synopsis λ=0,0.4937205651491366,26,49
+2,4,validation,20,Augmented LQ+synopsis λ=10,0.4921507064364207,26,49
+2,4,validation,20,Augmented LQ+synopsis λ=100,0.49293563579277866,26,49
+2,4,validation,20,Augmented LQ+synopsis λ=1000,0.4850863422291994,26,49
+2,11,validation,20,Quality (mean_rating),0.65,8,5
+2,11,validation,20,Original LQ λ=0,0.575,8,5
+2,11,validation,20,Original LQ λ=10,0.575,8,5
+2,11,validation,20,Original LQ λ=100,0.575,8,5
+2,11,validation,20,Original LQ λ=1000,0.55,8,5
+2,11,validation,20,Augmented LQ+synopsis λ=0,0.6,8,5
+2,11,validation,20,Augmented LQ+synopsis λ=10,0.6,8,5
+2,11,validation,20,Augmented LQ+synopsis λ=100,0.575,8,5
+2,11,validation,20,Augmented LQ+synopsis λ=1000,0.55,8,5
+2,20,validation,20,Quality (mean_rating),0.7174479166666666,24,32
+2,20,validation,20,Original LQ λ=0,0.7942708333333334,24,32
+2,20,validation,20,Original LQ λ=10,0.79296875,24,32
+2,20,validation,20,Original LQ λ=100,0.7955729166666666,24,32
+2,20,validation,20,Original LQ λ=1000,0.7708333333333334,24,32
+2,20,validation,20,Augmented LQ+synopsis λ=0,0.79296875,24,32
+2,20,validation,20,Augmented LQ+synopsis λ=10,0.79296875,24,32
+2,20,validation,20,Augmented LQ+synopsis λ=100,0.7942708333333334,24,32
+2,20,validation,20,Augmented LQ+synopsis λ=1000,0.7708333333333334,24,32
+2,21,validation,20,Quality (mean_rating),0.5634920634920635,29,63
+2,21,validation,20,Original LQ λ=0,0.6978653530377669,29,63
+2,21,validation,20,Original LQ λ=10,0.6951286261631089,29,63
+2,21,validation,20,Original LQ λ=100,0.6929392446633826,29,63
+2,21,validation,20,Original LQ λ=1000,0.6770662287903667,29,63
+2,21,validation,20,Augmented LQ+synopsis λ=0,0.7006020799124247,29,63
+2,21,validation,20,Augmented LQ+synopsis λ=10,0.7000547345374931,29,63
+2,21,validation,20,Augmented LQ+synopsis λ=100,0.6962233169129721,29,63
+2,21,validation,20,Augmented LQ+synopsis λ=1000,0.6776135741652983,29,63
+2,22,validation,20,Quality (mean_rating),0.6574344023323615,7,49
+2,22,validation,20,Original LQ λ=0,0.5947521865889213,7,49
+2,22,validation,20,Original LQ λ=10,0.5947521865889213,7,49
+2,22,validation,20,Original LQ λ=100,0.60932944606414,7,49
+2,22,validation,20,Original LQ λ=1000,0.6588921282798834,7,49
+2,22,validation,20,Augmented LQ+synopsis λ=0,0.597667638483965,7,49
+2,22,validation,20,Augmented LQ+synopsis λ=10,0.597667638483965,7,49
+2,22,validation,20,Augmented LQ+synopsis λ=100,0.60932944606414,7,49
+2,22,validation,20,Augmented LQ+synopsis λ=1000,0.6559766763848397,7,49
+2,28,validation,20,Quality (mean_rating),0.7292069632495164,22,94
+2,28,validation,20,Original LQ λ=0,0.7325918762088974,22,94
+2,28,validation,20,Original LQ λ=10,0.7330754352030948,22,94
+2,28,validation,20,Original LQ λ=100,0.7325918762088974,22,94
+2,28,validation,20,Original LQ λ=1000,0.7311411992263056,22,94
+2,28,validation,20,Augmented LQ+synopsis λ=0,0.7335589941972921,22,94
+2,28,validation,20,Augmented LQ+synopsis λ=10,0.7325918762088974,22,94
+2,28,validation,20,Augmented LQ+synopsis λ=100,0.7335589941972921,22,94
+2,28,validation,20,Augmented LQ+synopsis λ=1000,0.7321083172147002,22,94
+2,31,validation,20,Quality (mean_rating),0.5714285714285714,7,5
+2,31,validation,20,Original LQ λ=0,0.5714285714285714,7,5
+2,31,validation,20,Original LQ λ=10,0.5714285714285714,7,5
+2,31,validation,20,Original LQ λ=100,0.5714285714285714,7,5
+2,31,validation,20,Original LQ λ=1000,0.6,7,5
+2,31,validation,20,Augmented LQ+synopsis λ=0,0.5714285714285714,7,5
+2,31,validation,20,Augmented LQ+synopsis λ=10,0.5714285714285714,7,5
+2,31,validation,20,Augmented LQ+synopsis λ=100,0.5714285714285714,7,5
+2,31,validation,20,Augmented LQ+synopsis λ=1000,0.6,7,5
+2,45,validation,20,Quality (mean_rating),0.8322109988776656,54,33
+2,45,validation,20,Original LQ λ=0,0.8692480359147026,54,33
+2,45,validation,20,Original LQ λ=10,0.8692480359147026,54,33
+2,45,validation,20,Original LQ λ=100,0.8742985409652076,54,33
+2,45,validation,20,Original LQ λ=1000,0.8759820426487093,54,33
+2,45,validation,20,Augmented LQ+synopsis λ=0,0.8686868686868687,54,33
+2,45,validation,20,Augmented LQ+synopsis λ=10,0.8692480359147026,54,33
+2,45,validation,20,Augmented LQ+synopsis λ=100,0.8726150392817059,54,33
+2,45,validation,20,Augmented LQ+synopsis λ=1000,0.8754208754208754,54,33
+2,51,validation,20,Quality (mean_rating),0.6990853658536585,41,40
+2,51,validation,20,Original LQ λ=0,0.7085365853658536,41,40
+2,51,validation,20,Original LQ λ=10,0.7103658536585366,41,40
+2,51,validation,20,Original LQ λ=100,0.7146341463414634,41,40
+2,51,validation,20,Original LQ λ=1000,0.7274390243902439,41,40
+2,51,validation,20,Augmented LQ+synopsis λ=0,0.7121951219512195,41,40
+2,51,validation,20,Augmented LQ+synopsis λ=10,0.7134146341463414,41,40
+2,51,validation,20,Augmented LQ+synopsis λ=100,0.7176829268292683,41,40
+2,51,validation,20,Augmented LQ+synopsis λ=1000,0.7298780487804878,41,40
+2,59,validation,20,Quality (mean_rating),0.6203703703703703,18,6
+2,59,validation,20,Original LQ λ=0,0.8055555555555556,18,6
+2,59,validation,20,Original LQ λ=10,0.8055555555555556,18,6
+2,59,validation,20,Original LQ λ=100,0.8055555555555556,18,6
+2,59,validation,20,Original LQ λ=1000,0.7685185185185185,18,6
+2,59,validation,20,Augmented LQ+synopsis λ=0,0.8148148148148148,18,6
+2,59,validation,20,Augmented LQ+synopsis λ=10,0.8148148148148148,18,6
+2,59,validation,20,Augmented LQ+synopsis λ=100,0.8055555555555556,18,6
+2,59,validation,20,Augmented LQ+synopsis λ=1000,0.7685185185185185,18,6
+2,63,validation,20,Quality (mean_rating),0.8043478260869565,30,23
+2,63,validation,20,Original LQ λ=0,0.7695652173913043,30,23
+2,63,validation,20,Original LQ λ=10,0.7695652173913043,30,23
+2,63,validation,20,Original LQ λ=100,0.7739130434782608,30,23
+2,63,validation,20,Original LQ λ=1000,0.7652173913043478,30,23
+2,63,validation,20,Augmented LQ+synopsis λ=0,0.7710144927536232,30,23
+2,63,validation,20,Augmented LQ+synopsis λ=10,0.7739130434782608,30,23
+2,63,validation,20,Augmented LQ+synopsis λ=100,0.7710144927536232,30,23
+2,63,validation,20,Augmented LQ+synopsis λ=1000,0.7652173913043478,30,23
+2,68,validation,20,Quality (mean_rating),0.6622857142857143,70,175
+2,68,validation,20,Original LQ λ=0,0.6486122448979592,70,175
+2,68,validation,20,Original LQ λ=10,0.6488571428571429,70,175
+2,68,validation,20,Original LQ λ=100,0.6487755102040816,70,175
+2,68,validation,20,Original LQ λ=1000,0.6446938775510204,70,175
+2,68,validation,20,Augmented LQ+synopsis λ=0,0.6437551020408163,70,175
+2,68,validation,20,Augmented LQ+synopsis λ=10,0.6441632653061224,70,175
+2,68,validation,20,Augmented LQ+synopsis λ=100,0.6455510204081633,70,175
+2,68,validation,20,Augmented LQ+synopsis λ=1000,0.643265306122449,70,175
+2,73,validation,20,Quality (mean_rating),0.6521739130434783,23,23
+2,73,validation,20,Original LQ λ=0,0.7032136105860114,23,23
+2,73,validation,20,Original LQ λ=10,0.7032136105860114,23,23
+2,73,validation,20,Original LQ λ=100,0.7107750472589792,23,23
+2,73,validation,20,Original LQ λ=1000,0.7145557655954632,23,23
+2,73,validation,20,Augmented LQ+synopsis λ=0,0.7013232514177694,23,23
+2,73,validation,20,Augmented LQ+synopsis λ=10,0.7032136105860114,23,23
+2,73,validation,20,Augmented LQ+synopsis λ=100,0.7088846880907372,23,23
+2,73,validation,20,Augmented LQ+synopsis λ=1000,0.7145557655954632,23,23
+2,79,validation,20,Quality (mean_rating),0.6363636363636364,11,4
+2,79,validation,20,Original LQ λ=0,0.75,11,4
+2,79,validation,20,Original LQ λ=10,0.75,11,4
+2,79,validation,20,Original LQ λ=100,0.7727272727272727,11,4
+2,79,validation,20,Original LQ λ=1000,0.7045454545454546,11,4
+2,79,validation,20,Augmented LQ+synopsis λ=0,0.7727272727272727,11,4
+2,79,validation,20,Augmented LQ+synopsis λ=10,0.7727272727272727,11,4
+2,79,validation,20,Augmented LQ+synopsis λ=100,0.7727272727272727,11,4
+2,79,validation,20,Augmented LQ+synopsis λ=1000,0.7045454545454546,11,4
+2,84,validation,20,Quality (mean_rating),0.8799019607843137,34,6
+2,84,validation,20,Original LQ λ=0,0.8284313725490197,34,6
+2,84,validation,20,Original LQ λ=10,0.8284313725490197,34,6
+2,84,validation,20,Original LQ λ=100,0.8235294117647058,34,6
+2,84,validation,20,Original LQ λ=1000,0.8235294117647058,34,6
+2,84,validation,20,Augmented LQ+synopsis λ=0,0.8284313725490197,34,6
+2,84,validation,20,Augmented LQ+synopsis λ=10,0.8284313725490197,34,6
+2,84,validation,20,Augmented LQ+synopsis λ=100,0.8235294117647058,34,6
+2,84,validation,20,Augmented LQ+synopsis λ=1000,0.8235294117647058,34,6
+2,89,validation,20,Quality (mean_rating),0.4192451174017994,49,93
+2,89,validation,20,Original LQ λ=0,0.6499890278692122,49,93
+2,89,validation,20,Original LQ λ=10,0.6495501426377003,49,93
+2,89,validation,20,Original LQ λ=100,0.6539389949528198,49,93
+2,89,validation,20,Original LQ λ=1000,0.6596445029624753,49,93
+2,89,validation,20,Augmented LQ+synopsis λ=0,0.6477946017116524,49,93
+2,89,validation,20,Augmented LQ+synopsis λ=10,0.6477946017116524,49,93
+2,89,validation,20,Augmented LQ+synopsis λ=100,0.652622339258284,49,93
+2,89,validation,20,Augmented LQ+synopsis λ=1000,0.6614000438885231,49,93
+2,108,validation,20,Quality (mean_rating),0.9,10,7
+2,108,validation,20,Original LQ λ=0,0.8428571428571429,10,7
+2,108,validation,20,Original LQ λ=10,0.8428571428571429,10,7
+2,108,validation,20,Original LQ λ=100,0.8428571428571429,10,7
+2,108,validation,20,Original LQ λ=1000,0.8714285714285714,10,7
+2,108,validation,20,Augmented LQ+synopsis λ=0,0.8428571428571429,10,7
+2,108,validation,20,Augmented LQ+synopsis λ=10,0.8428571428571429,10,7
+2,108,validation,20,Augmented LQ+synopsis λ=100,0.8428571428571429,10,7
+2,108,validation,20,Augmented LQ+synopsis λ=1000,0.8714285714285714,10,7
+2,111,validation,20,Quality (mean_rating),0.5819563780568408,51,89
+2,111,validation,20,Original LQ λ=0,0.6111478299184843,51,89
+2,111,validation,20,Original LQ λ=10,0.6098259528530513,51,89
+2,111,validation,20,Original LQ λ=100,0.6071821987221855,51,89
+2,111,validation,20,Original LQ λ=1000,0.6049790702797974,51,89
+2,111,validation,20,Augmented LQ+synopsis λ=0,0.6003525005507822,51,89
+2,111,validation,20,Augmented LQ+synopsis λ=10,0.6023353161489314,51,89
+2,111,validation,20,Augmented LQ+synopsis λ=100,0.6018946904604539,51,89
+2,111,validation,20,Augmented LQ+synopsis λ=1000,0.6049790702797974,51,89
+2,116,validation,20,Quality (mean_rating),0.40384615384615385,8,13
+2,116,validation,20,Original LQ λ=0,0.4423076923076923,8,13
+2,116,validation,20,Original LQ λ=10,0.4519230769230769,8,13
+2,116,validation,20,Original LQ λ=100,0.46153846153846156,8,13
+2,116,validation,20,Original LQ λ=1000,0.47115384615384615,8,13
+2,116,validation,20,Augmented LQ+synopsis λ=0,0.4519230769230769,8,13
+2,116,validation,20,Augmented LQ+synopsis λ=10,0.4519230769230769,8,13
+2,116,validation,20,Augmented LQ+synopsis λ=100,0.49038461538461536,8,13
+2,116,validation,20,Augmented LQ+synopsis λ=1000,0.47115384615384615,8,13
+2,135,validation,20,Quality (mean_rating),0.8362369337979094,35,41
+2,135,validation,20,Original LQ λ=0,0.7993031358885018,35,41
+2,135,validation,20,Original LQ λ=10,0.7979094076655052,35,41
+2,135,validation,20,Original LQ λ=100,0.8062717770034843,35,41
+2,135,validation,20,Original LQ λ=1000,0.8167247386759582,35,41
+2,135,validation,20,Augmented LQ+synopsis λ=0,0.8020905923344948,35,41
+2,135,validation,20,Augmented LQ+synopsis λ=10,0.8020905923344948,35,41
+2,135,validation,20,Augmented LQ+synopsis λ=100,0.8104529616724738,35,41
+2,135,validation,20,Augmented LQ+synopsis λ=1000,0.8167247386759582,35,41
+2,143,validation,20,Quality (mean_rating),0.2744360902255639,7,19
+2,143,validation,20,Original LQ λ=0,0.2706766917293233,7,19
+2,143,validation,20,Original LQ λ=10,0.2631578947368421,7,19
+2,143,validation,20,Original LQ λ=100,0.24060150375939848,7,19
+2,143,validation,20,Original LQ λ=1000,0.22556390977443608,7,19
+2,143,validation,20,Augmented LQ+synopsis λ=0,0.2631578947368421,7,19
+2,143,validation,20,Augmented LQ+synopsis λ=10,0.2556390977443609,7,19
+2,143,validation,20,Augmented LQ+synopsis λ=100,0.22556390977443608,7,19
+2,143,validation,20,Augmented LQ+synopsis λ=1000,0.22556390977443608,7,19
+2,144,validation,20,Quality (mean_rating),0.7575757575757576,11,3
+2,144,validation,20,Original LQ λ=0,0.8787878787878788,11,3
+2,144,validation,20,Original LQ λ=10,0.8787878787878788,11,3
+2,144,validation,20,Original LQ λ=100,0.8787878787878788,11,3
+2,144,validation,20,Original LQ λ=1000,0.8181818181818182,11,3
+2,144,validation,20,Augmented LQ+synopsis λ=0,0.8787878787878788,11,3
+2,144,validation,20,Augmented LQ+synopsis λ=10,0.8787878787878788,11,3
+2,144,validation,20,Augmented LQ+synopsis λ=100,0.8787878787878788,11,3
+2,144,validation,20,Augmented LQ+synopsis λ=1000,0.8181818181818182,11,3
+2,156,validation,20,Quality (mean_rating),0.7365677626303128,43,29
+2,156,validation,20,Original LQ λ=0,0.7305533279871692,43,29
+2,156,validation,20,Original LQ λ=10,0.7289494787489976,43,29
+2,156,validation,20,Original LQ λ=100,0.7241379310344828,43,29
+2,156,validation,20,Original LQ λ=1000,0.702485966319166,43,29
+2,156,validation,20,Augmented LQ+synopsis λ=0,0.7353648757016841,43,29
+2,156,validation,20,Augmented LQ+synopsis λ=10,0.7345629510825983,43,29
+2,156,validation,20,Augmented LQ+synopsis λ=100,0.7273456295108259,43,29
+2,156,validation,20,Augmented LQ+synopsis λ=1000,0.7032878909382518,43,29
+2,159,validation,20,Quality (mean_rating),0.43154761904761907,8,21
+2,159,validation,20,Original LQ λ=0,0.39880952380952384,8,21
+2,159,validation,20,Original LQ λ=10,0.39880952380952384,8,21
+2,159,validation,20,Original LQ λ=100,0.40476190476190477,8,21
+2,159,validation,20,Original LQ λ=1000,0.4226190476190476,8,21
+2,159,validation,20,Augmented LQ+synopsis λ=0,0.3869047619047619,8,21
+2,159,validation,20,Augmented LQ+synopsis λ=10,0.3869047619047619,8,21
+2,159,validation,20,Augmented LQ+synopsis λ=100,0.40476190476190477,8,21
+2,159,validation,20,Augmented LQ+synopsis λ=1000,0.4166666666666667,8,21
+2,183,validation,20,Quality (mean_rating),0.6875,8,4
+2,183,validation,20,Original LQ λ=0,0.6875,8,4
+2,183,validation,20,Original LQ λ=10,0.6875,8,4
+2,183,validation,20,Original LQ λ=100,0.6875,8,4
+2,183,validation,20,Original LQ λ=1000,0.59375,8,4
+2,183,validation,20,Augmented LQ+synopsis λ=0,0.6875,8,4
+2,183,validation,20,Augmented LQ+synopsis λ=10,0.6875,8,4
+2,183,validation,20,Augmented LQ+synopsis λ=100,0.6875,8,4
+2,183,validation,20,Augmented LQ+synopsis λ=1000,0.59375,8,4
+2,195,validation,20,Quality (mean_rating),0.6436363636363637,22,25
+2,195,validation,20,Original LQ λ=0,0.6581818181818182,22,25
+2,195,validation,20,Original LQ λ=10,0.6581818181818182,22,25
+2,195,validation,20,Original LQ λ=100,0.6563636363636364,22,25
+2,195,validation,20,Original LQ λ=1000,0.6509090909090909,22,25
+2,195,validation,20,Augmented LQ+synopsis λ=0,0.6563636363636364,22,25
+2,195,validation,20,Augmented LQ+synopsis λ=10,0.6581818181818182,22,25
+2,195,validation,20,Augmented LQ+synopsis λ=100,0.6527272727272727,22,25
+2,195,validation,20,Augmented LQ+synopsis λ=1000,0.649090909090909,22,25
+2,198,validation,20,Quality (mean_rating),0.6684782608695652,24,46
+2,198,validation,20,Original LQ λ=0,0.7373188405797102,24,46
+2,198,validation,20,Original LQ λ=10,0.7391304347826086,24,46
+2,198,validation,20,Original LQ λ=100,0.7327898550724637,24,46
+2,198,validation,20,Original LQ λ=1000,0.7110507246376812,24,46
+2,198,validation,20,Augmented LQ+synopsis λ=0,0.7382246376811594,24,46
+2,198,validation,20,Augmented LQ+synopsis λ=10,0.7382246376811594,24,46
+2,198,validation,20,Augmented LQ+synopsis λ=100,0.7309782608695652,24,46
+2,198,validation,20,Augmented LQ+synopsis λ=1000,0.7110507246376812,24,46
+2,203,validation,20,Quality (mean_rating),0.7333333333333333,5,3
+2,203,validation,20,Original LQ λ=0,0.8,5,3
+2,203,validation,20,Original LQ λ=10,0.8,5,3
+2,203,validation,20,Original LQ λ=100,0.8,5,3
+2,203,validation,20,Original LQ λ=1000,0.8,5,3
+2,203,validation,20,Augmented LQ+synopsis λ=0,0.8,5,3
+2,203,validation,20,Augmented LQ+synopsis λ=10,0.8,5,3
+2,203,validation,20,Augmented LQ+synopsis λ=100,0.8,5,3
+2,203,validation,20,Augmented LQ+synopsis λ=1000,0.8,5,3
+2,210,validation,20,Quality (mean_rating),0.7198067632850241,23,9
+2,210,validation,20,Original LQ λ=0,0.7729468599033816,23,9
+2,210,validation,20,Original LQ λ=10,0.782608695652174,23,9
+2,210,validation,20,Original LQ λ=100,0.8019323671497585,23,9
+2,210,validation,20,Original LQ λ=1000,0.8260869565217391,23,9
+2,210,validation,20,Augmented LQ+synopsis λ=0,0.7971014492753623,23,9
+2,210,validation,20,Augmented LQ+synopsis λ=10,0.7971014492753623,23,9
+2,210,validation,20,Augmented LQ+synopsis λ=100,0.8115942028985508,23,9
+2,210,validation,20,Augmented LQ+synopsis λ=1000,0.8260869565217391,23,9
+2,234,validation,20,Quality (mean_rating),0.7559523809523809,21,36
+2,234,validation,20,Original LQ λ=0,0.7235449735449735,21,36
+2,234,validation,20,Original LQ λ=10,0.7248677248677249,21,36
+2,234,validation,20,Original LQ λ=100,0.7341269841269841,21,36
+2,234,validation,20,Original LQ λ=1000,0.7447089947089947,21,36
+2,234,validation,20,Augmented LQ+synopsis λ=0,0.7301587301587301,21,36
+2,234,validation,20,Augmented LQ+synopsis λ=10,0.7314814814814815,21,36
+2,234,validation,20,Augmented LQ+synopsis λ=100,0.7354497354497355,21,36
+2,234,validation,20,Augmented LQ+synopsis λ=1000,0.7447089947089947,21,36
+2,240,validation,20,Quality (mean_rating),0.22916666666666666,16,3
+2,240,validation,20,Original LQ λ=0,0.5416666666666666,16,3
+2,240,validation,20,Original LQ λ=10,0.5416666666666666,16,3
+2,240,validation,20,Original LQ λ=100,0.5208333333333334,16,3
+2,240,validation,20,Original LQ λ=1000,0.5208333333333334,16,3
+2,240,validation,20,Augmented LQ+synopsis λ=0,0.5416666666666666,16,3
+2,240,validation,20,Augmented LQ+synopsis λ=10,0.5416666666666666,16,3
+2,240,validation,20,Augmented LQ+synopsis λ=100,0.5208333333333334,16,3
+2,240,validation,20,Augmented LQ+synopsis λ=1000,0.5208333333333334,16,3
+2,282,validation,20,Quality (mean_rating),0.8243243243243243,37,7
+2,282,validation,20,Original LQ λ=0,0.8532818532818532,37,7
+2,282,validation,20,Original LQ λ=10,0.8532818532818532,37,7
+2,282,validation,20,Original LQ λ=100,0.861003861003861,37,7
+2,282,validation,20,Original LQ λ=1000,0.8687258687258688,37,7
+2,282,validation,20,Augmented LQ+synopsis λ=0,0.8494208494208494,37,7
+2,282,validation,20,Augmented LQ+synopsis λ=10,0.8494208494208494,37,7
+2,282,validation,20,Augmented LQ+synopsis λ=100,0.861003861003861,37,7
+2,282,validation,20,Augmented LQ+synopsis λ=1000,0.8687258687258688,37,7
+2,294,validation,20,Quality (mean_rating),0.7664884135472371,22,204
+2,294,validation,20,Original LQ λ=0,0.7542335115864528,22,204
+2,294,validation,20,Original LQ λ=10,0.7533422459893048,22,204
+2,294,validation,20,Original LQ λ=100,0.7524509803921569,22,204
+2,294,validation,20,Original LQ λ=1000,0.7491087344028521,22,204
+2,294,validation,20,Augmented LQ+synopsis λ=0,0.7526737967914439,22,204
+2,294,validation,20,Augmented LQ+synopsis λ=10,0.7520053475935828,22,204
+2,294,validation,20,Augmented LQ+synopsis λ=100,0.7520053475935828,22,204
+2,294,validation,20,Augmented LQ+synopsis λ=1000,0.7486631016042781,22,204
+2,295,validation,20,Quality (mean_rating),0.85,5,8
+2,295,validation,20,Original LQ λ=0,0.85,5,8
+2,295,validation,20,Original LQ λ=10,0.85,5,8
+2,295,validation,20,Original LQ λ=100,0.85,5,8
+2,295,validation,20,Original LQ λ=1000,0.85,5,8
+2,295,validation,20,Augmented LQ+synopsis λ=0,0.85,5,8
+2,295,validation,20,Augmented LQ+synopsis λ=10,0.85,5,8
+2,295,validation,20,Augmented LQ+synopsis λ=100,0.875,5,8
+2,295,validation,20,Augmented LQ+synopsis λ=1000,0.85,5,8
+2,304,validation,20,Quality (mean_rating),0.5809659090909091,32,22
+2,304,validation,20,Original LQ λ=0,0.5994318181818182,32,22
+2,304,validation,20,Original LQ λ=10,0.6036931818181818,32,22
+2,304,validation,20,Original LQ λ=100,0.6022727272727273,32,22
+2,304,validation,20,Original LQ λ=1000,0.6065340909090909,32,22
+2,304,validation,20,Augmented LQ+synopsis λ=0,0.5980113636363636,32,22
+2,304,validation,20,Augmented LQ+synopsis λ=10,0.6036931818181818,32,22
+2,304,validation,20,Augmented LQ+synopsis λ=100,0.5980113636363636,32,22
+2,304,validation,20,Augmented LQ+synopsis λ=1000,0.6065340909090909,32,22
+2,317,validation,20,Quality (mean_rating),0.7025691699604744,22,23
+2,317,validation,20,Original LQ λ=0,0.6413043478260869,22,23
+2,317,validation,20,Original LQ λ=10,0.6432806324110671,22,23
+2,317,validation,20,Original LQ λ=100,0.6393280632411067,22,23
+2,317,validation,20,Original LQ λ=1000,0.6294466403162056,22,23
+2,317,validation,20,Augmented LQ+synopsis λ=0,0.6442687747035574,22,23
+2,317,validation,20,Augmented LQ+synopsis λ=10,0.642292490118577,22,23
+2,317,validation,20,Augmented LQ+synopsis λ=100,0.6383399209486166,22,23
+2,317,validation,20,Augmented LQ+synopsis λ=1000,0.6324110671936759,22,23
+2,339,validation,20,Quality (mean_rating),0.3915094339622642,53,4
+2,339,validation,20,Original LQ λ=0,0.5707547169811321,53,4
+2,339,validation,20,Original LQ λ=10,0.5707547169811321,53,4
+2,339,validation,20,Original LQ λ=100,0.5471698113207547,53,4
+2,339,validation,20,Original LQ λ=1000,0.49056603773584906,53,4
+2,339,validation,20,Augmented LQ+synopsis λ=0,0.5613207547169812,53,4
+2,339,validation,20,Augmented LQ+synopsis λ=10,0.5613207547169812,53,4
+2,339,validation,20,Augmented LQ+synopsis λ=100,0.5471698113207547,53,4
+2,339,validation,20,Augmented LQ+synopsis λ=1000,0.49056603773584906,53,4
+2,356,validation,20,Quality (mean_rating),0.7210526315789474,38,5
+2,356,validation,20,Original LQ λ=0,0.6526315789473685,38,5
+2,356,validation,20,Original LQ λ=10,0.6526315789473685,38,5
+2,356,validation,20,Original LQ λ=100,0.6789473684210526,38,5
+2,356,validation,20,Original LQ λ=1000,0.7,38,5
+2,356,validation,20,Augmented LQ+synopsis λ=0,0.6526315789473685,38,5
+2,356,validation,20,Augmented LQ+synopsis λ=10,0.6526315789473685,38,5
+2,356,validation,20,Augmented LQ+synopsis λ=100,0.6789473684210526,38,5
+2,356,validation,20,Augmented LQ+synopsis λ=1000,0.7,38,5
+2,367,validation,20,Quality (mean_rating),0.5418060200668896,26,23
+2,367,validation,20,Original LQ λ=0,0.49498327759197325,26,23
+2,367,validation,20,Original LQ λ=10,0.49331103678929766,26,23
+2,367,validation,20,Original LQ λ=100,0.5,26,23
+2,367,validation,20,Original LQ λ=1000,0.5100334448160535,26,23
+2,367,validation,20,Augmented LQ+synopsis λ=0,0.49331103678929766,26,23
+2,367,validation,20,Augmented LQ+synopsis λ=10,0.49331103678929766,26,23
+2,367,validation,20,Augmented LQ+synopsis λ=100,0.5,26,23
+2,367,validation,20,Augmented LQ+synopsis λ=1000,0.5117056856187291,26,23
+2,368,validation,20,Quality (mean_rating),0.9168103448275862,16,145
+2,368,validation,20,Original LQ λ=0,0.9362068965517242,16,145
+2,368,validation,20,Original LQ λ=10,0.9362068965517242,16,145
+2,368,validation,20,Original LQ λ=100,0.9366379310344828,16,145
+2,368,validation,20,Original LQ λ=1000,0.9258620689655173,16,145
+2,368,validation,20,Augmented LQ+synopsis λ=0,0.9357758620689656,16,145
+2,368,validation,20,Augmented LQ+synopsis λ=10,0.9353448275862069,16,145
+2,368,validation,20,Augmented LQ+synopsis λ=100,0.9357758620689656,16,145
+2,368,validation,20,Augmented LQ+synopsis λ=1000,0.9258620689655173,16,145
+2,377,validation,20,Quality (mean_rating),0.634453781512605,17,7
+2,377,validation,20,Original LQ λ=0,0.5546218487394958,17,7
+2,377,validation,20,Original LQ λ=10,0.5546218487394958,17,7
+2,377,validation,20,Original LQ λ=100,0.5546218487394958,17,7
+2,377,validation,20,Original LQ λ=1000,0.5462184873949579,17,7
+2,377,validation,20,Augmented LQ+synopsis λ=0,0.5630252100840336,17,7
+2,377,validation,20,Augmented LQ+synopsis λ=10,0.5714285714285714,17,7
+2,377,validation,20,Augmented LQ+synopsis λ=100,0.5630252100840336,17,7
+2,377,validation,20,Augmented LQ+synopsis λ=1000,0.5546218487394958,17,7
+2,381,validation,20,Quality (mean_rating),0.7528393726338561,43,43
+2,381,validation,20,Original LQ λ=0,0.8047593293672255,43,43
+2,381,validation,20,Original LQ λ=10,0.803677663601947,43,43
+2,381,validation,20,Original LQ λ=100,0.7971876690102758,43,43
+2,381,validation,20,Original LQ λ=1000,0.7842076798269335,43,43
+2,381,validation,20,Augmented LQ+synopsis λ=0,0.8047593293672255,43,43
+2,381,validation,20,Augmented LQ+synopsis λ=10,0.8047593293672255,43,43
+2,381,validation,20,Augmented LQ+synopsis λ=100,0.7993510005408329,43,43
+2,381,validation,20,Augmented LQ+synopsis λ=1000,0.7831260140616549,43,43
+2,382,validation,20,Quality (mean_rating),0.8333333333333334,22,42
+2,382,validation,20,Original LQ λ=0,0.9913419913419913,22,42
+2,382,validation,20,Original LQ λ=10,0.9913419913419913,22,42
+2,382,validation,20,Original LQ λ=100,0.9913419913419913,22,42
+2,382,validation,20,Original LQ λ=1000,0.9902597402597403,22,42
+2,382,validation,20,Augmented LQ+synopsis λ=0,0.9913419913419913,22,42
+2,382,validation,20,Augmented LQ+synopsis λ=10,0.9913419913419913,22,42
+2,382,validation,20,Augmented LQ+synopsis λ=100,0.9913419913419913,22,42
+2,382,validation,20,Augmented LQ+synopsis λ=1000,0.9902597402597403,22,42
+2,398,validation,20,Quality (mean_rating),0.7857142857142857,7,3
+2,398,validation,20,Original LQ λ=0,0.8095238095238095,7,3
+2,398,validation,20,Original LQ λ=10,0.7619047619047619,7,3
+2,398,validation,20,Original LQ λ=100,0.7619047619047619,7,3
+2,398,validation,20,Original LQ λ=1000,0.7142857142857143,7,3
+2,398,validation,20,Augmented LQ+synopsis λ=0,0.8095238095238095,7,3
+2,398,validation,20,Augmented LQ+synopsis λ=10,0.7619047619047619,7,3
+2,398,validation,20,Augmented LQ+synopsis λ=100,0.7619047619047619,7,3
+2,398,validation,20,Augmented LQ+synopsis λ=1000,0.7142857142857143,7,3
+2,408,validation,20,Quality (mean_rating),0.3968253968253968,21,3
+2,408,validation,20,Original LQ λ=0,0.2857142857142857,21,3
+2,408,validation,20,Original LQ λ=10,0.2857142857142857,21,3
+2,408,validation,20,Original LQ λ=100,0.2857142857142857,21,3
+2,408,validation,20,Original LQ λ=1000,0.3492063492063492,21,3
+2,408,validation,20,Augmented LQ+synopsis λ=0,0.2698412698412698,21,3
+2,408,validation,20,Augmented LQ+synopsis λ=10,0.2698412698412698,21,3
+2,408,validation,20,Augmented LQ+synopsis λ=100,0.2698412698412698,21,3
+2,408,validation,20,Augmented LQ+synopsis λ=1000,0.3492063492063492,21,3
+2,414,validation,20,Quality (mean_rating),0.7486861411231159,245,459
+2,414,validation,20,Original LQ λ=0,0.7284247032146192,245,459
+2,414,validation,20,Original LQ λ=10,0.7296696456360322,245,459
+2,414,validation,20,Original LQ λ=100,0.7399759903961585,245,459
+2,414,validation,20,Original LQ λ=1000,0.7684851718465164,245,459
+2,414,validation,20,Augmented LQ+synopsis λ=0,0.728531412565026,245,459
+2,414,validation,20,Augmented LQ+synopsis λ=10,0.7301142679293939,245,459
+2,414,validation,20,Augmented LQ+synopsis λ=100,0.7399315281668223,245,459
+2,414,validation,20,Augmented LQ+synopsis λ=1000,0.7685563114134543,245,459
+2,424,validation,20,Quality (mean_rating),0.5833333333333334,12,9
+2,424,validation,20,Original LQ λ=0,0.6851851851851852,12,9
+2,424,validation,20,Original LQ λ=10,0.6759259259259259,12,9
+2,424,validation,20,Original LQ λ=100,0.6851851851851852,12,9
+2,424,validation,20,Original LQ λ=1000,0.6574074074074074,12,9
+2,424,validation,20,Augmented LQ+synopsis λ=0,0.6851851851851852,12,9
+2,424,validation,20,Augmented LQ+synopsis λ=10,0.6851851851851852,12,9
+2,424,validation,20,Augmented LQ+synopsis λ=100,0.6851851851851852,12,9
+2,424,validation,20,Augmented LQ+synopsis λ=1000,0.6666666666666666,12,9
+2,427,validation,20,Quality (mean_rating),0.8473684210526315,5,19
+2,427,validation,20,Original LQ λ=0,0.8315789473684211,5,19
+2,427,validation,20,Original LQ λ=10,0.8315789473684211,5,19
+2,427,validation,20,Original LQ λ=100,0.8315789473684211,5,19
+2,427,validation,20,Original LQ λ=1000,0.8421052631578947,5,19
+2,427,validation,20,Augmented LQ+synopsis λ=0,0.8315789473684211,5,19
+2,427,validation,20,Augmented LQ+synopsis λ=10,0.8315789473684211,5,19
+2,427,validation,20,Augmented LQ+synopsis λ=100,0.8315789473684211,5,19
+2,427,validation,20,Augmented LQ+synopsis λ=1000,0.8421052631578947,5,19
+2,437,validation,20,Quality (mean_rating),0.9133333333333333,15,10
+2,437,validation,20,Original LQ λ=0,0.8466666666666667,15,10
+2,437,validation,20,Original LQ λ=10,0.86,15,10
+2,437,validation,20,Original LQ λ=100,0.8666666666666667,15,10
+2,437,validation,20,Original LQ λ=1000,0.9,15,10
+2,437,validation,20,Augmented LQ+synopsis λ=0,0.8533333333333334,15,10
+2,437,validation,20,Augmented LQ+synopsis λ=10,0.8533333333333334,15,10
+2,437,validation,20,Augmented LQ+synopsis λ=100,0.8733333333333333,15,10
+2,437,validation,20,Augmented LQ+synopsis λ=1000,0.9066666666666666,15,10
+2,446,validation,20,Quality (mean_rating),0.8909090909090909,5,11
+2,446,validation,20,Original LQ λ=0,0.8909090909090909,5,11
+2,446,validation,20,Original LQ λ=10,0.8909090909090909,5,11
+2,446,validation,20,Original LQ λ=100,0.8909090909090909,5,11
+2,446,validation,20,Original LQ λ=1000,0.9090909090909091,5,11
+2,446,validation,20,Augmented LQ+synopsis λ=0,0.8909090909090909,5,11
+2,446,validation,20,Augmented LQ+synopsis λ=10,0.8909090909090909,5,11
+2,446,validation,20,Augmented LQ+synopsis λ=100,0.8909090909090909,5,11
+2,446,validation,20,Augmented LQ+synopsis λ=1000,0.9090909090909091,5,11
+2,462,validation,20,Quality (mean_rating),0.5634249471458774,43,77
+2,462,validation,20,Original LQ λ=0,0.6164300815463606,43,77
+2,462,validation,20,Original LQ λ=10,0.6188462700090607,43,77
+2,462,validation,20,Original LQ λ=100,0.626698882512836,43,77
+2,462,validation,20,Original LQ λ=1000,0.6291150709755361,43,77
+2,462,validation,20,Augmented LQ+synopsis λ=0,0.6091815161582603,43,77
+2,462,validation,20,Augmented LQ+synopsis λ=10,0.6112956810631229,43,77
+2,462,validation,20,Augmented LQ+synopsis λ=100,0.6245847176079734,43,77
+2,462,validation,20,Augmented LQ+synopsis λ=1000,0.6282090003020235,43,77
+2,464,validation,20,Quality (mean_rating),0.7647058823529411,16,17
+2,464,validation,20,Original LQ λ=0,0.7757352941176471,16,17
+2,464,validation,20,Original LQ λ=10,0.7757352941176471,16,17
+2,464,validation,20,Original LQ λ=100,0.7720588235294118,16,17
+2,464,validation,20,Original LQ λ=1000,0.7610294117647058,16,17
+2,464,validation,20,Augmented LQ+synopsis λ=0,0.7794117647058824,16,17
+2,464,validation,20,Augmented LQ+synopsis λ=10,0.7794117647058824,16,17
+2,464,validation,20,Augmented LQ+synopsis λ=100,0.7720588235294118,16,17
+2,464,validation,20,Augmented LQ+synopsis λ=1000,0.7610294117647058,16,17
+2,466,validation,20,Quality (mean_rating),0.5111111111111111,15,3
+2,466,validation,20,Original LQ λ=0,0.4666666666666667,15,3
+2,466,validation,20,Original LQ λ=10,0.4888888888888889,15,3
+2,466,validation,20,Original LQ λ=100,0.5111111111111111,15,3
+2,466,validation,20,Original LQ λ=1000,0.5111111111111111,15,3
+2,466,validation,20,Augmented LQ+synopsis λ=0,0.5333333333333333,15,3
+2,466,validation,20,Augmented LQ+synopsis λ=10,0.5333333333333333,15,3
+2,466,validation,20,Augmented LQ+synopsis λ=100,0.5111111111111111,15,3
+2,466,validation,20,Augmented LQ+synopsis λ=1000,0.5111111111111111,15,3
+2,482,validation,20,Quality (mean_rating),0.44345238095238093,14,24
+2,482,validation,20,Original LQ λ=0,0.8392857142857143,14,24
+2,482,validation,20,Original LQ λ=10,0.8392857142857143,14,24
+2,482,validation,20,Original LQ λ=100,0.8273809523809523,14,24
+2,482,validation,20,Original LQ λ=1000,0.8214285714285714,14,24
+2,482,validation,20,Augmented LQ+synopsis λ=0,0.8392857142857143,14,24
+2,482,validation,20,Augmented LQ+synopsis λ=10,0.8392857142857143,14,24
+2,482,validation,20,Augmented LQ+synopsis λ=100,0.8273809523809523,14,24
+2,482,validation,20,Augmented LQ+synopsis λ=1000,0.8184523809523809,14,24
+2,486,validation,20,Quality (mean_rating),1.0,7,3
+2,486,validation,20,Original LQ λ=0,1.0,7,3
+2,486,validation,20,Original LQ λ=10,1.0,7,3
+2,486,validation,20,Original LQ λ=100,1.0,7,3
+2,486,validation,20,Original LQ λ=1000,1.0,7,3
+2,486,validation,20,Augmented LQ+synopsis λ=0,0.9523809523809523,7,3
+2,486,validation,20,Augmented LQ+synopsis λ=10,1.0,7,3
+2,486,validation,20,Augmented LQ+synopsis λ=100,1.0,7,3
+2,486,validation,20,Augmented LQ+synopsis λ=1000,1.0,7,3
+2,490,validation,20,Quality (mean_rating),0.9495798319327731,7,17
+2,490,validation,20,Original LQ λ=0,0.9831932773109243,7,17
+2,490,validation,20,Original LQ λ=10,0.9831932773109243,7,17
+2,490,validation,20,Original LQ λ=100,0.9915966386554622,7,17
+2,490,validation,20,Original LQ λ=1000,0.9747899159663865,7,17
+2,490,validation,20,Augmented LQ+synopsis λ=0,0.9831932773109243,7,17
+2,490,validation,20,Augmented LQ+synopsis λ=10,0.9831932773109243,7,17
+2,490,validation,20,Augmented LQ+synopsis λ=100,0.9915966386554622,7,17
+2,490,validation,20,Augmented LQ+synopsis λ=1000,0.9747899159663865,7,17
+2,497,validation,20,Quality (mean_rating),0.36,5,10
+2,497,validation,20,Original LQ λ=0,0.48,5,10
+2,497,validation,20,Original LQ λ=10,0.5,5,10
+2,497,validation,20,Original LQ λ=100,0.5,5,10
+2,497,validation,20,Original LQ λ=1000,0.48,5,10
+2,497,validation,20,Augmented LQ+synopsis λ=0,0.5,5,10
+2,497,validation,20,Augmented LQ+synopsis λ=10,0.5,5,10
+2,497,validation,20,Augmented LQ+synopsis λ=100,0.5,5,10
+2,497,validation,20,Augmented LQ+synopsis λ=1000,0.48,5,10
+2,510,validation,20,Quality (mean_rating),0.784,5,25
+2,510,validation,20,Original LQ λ=0,0.728,5,25
+2,510,validation,20,Original LQ λ=10,0.728,5,25
+2,510,validation,20,Original LQ λ=100,0.728,5,25
+2,510,validation,20,Original LQ λ=1000,0.72,5,25
+2,510,validation,20,Augmented LQ+synopsis λ=0,0.728,5,25
+2,510,validation,20,Augmented LQ+synopsis λ=10,0.728,5,25
+2,510,validation,20,Augmented LQ+synopsis λ=100,0.728,5,25
+2,510,validation,20,Augmented LQ+synopsis λ=1000,0.72,5,25
+2,522,validation,20,Quality (mean_rating),0.9049145299145299,26,18
+2,522,validation,20,Original LQ λ=0,0.8076923076923077,26,18
+2,522,validation,20,Original LQ λ=10,0.8098290598290598,26,18
+2,522,validation,20,Original LQ λ=100,0.8141025641025641,26,18
+2,522,validation,20,Original LQ λ=1000,0.8418803418803419,26,18
+2,522,validation,20,Augmented LQ+synopsis λ=0,0.8055555555555556,26,18
+2,522,validation,20,Augmented LQ+synopsis λ=10,0.8076923076923077,26,18
+2,522,validation,20,Augmented LQ+synopsis λ=100,0.811965811965812,26,18
+2,522,validation,20,Augmented LQ+synopsis λ=1000,0.8418803418803419,26,18
+2,527,validation,20,Quality (mean_rating),0.5059523809523809,28,9
+2,527,validation,20,Original LQ λ=0,0.6190476190476191,28,9
+2,527,validation,20,Original LQ λ=10,0.6190476190476191,28,9
+2,527,validation,20,Original LQ λ=100,0.6190476190476191,28,9
+2,527,validation,20,Original LQ λ=1000,0.6071428571428571,28,9
+2,527,validation,20,Augmented LQ+synopsis λ=0,0.6150793650793651,28,9
+2,527,validation,20,Augmented LQ+synopsis λ=10,0.6150793650793651,28,9
+2,527,validation,20,Augmented LQ+synopsis λ=100,0.6111111111111112,28,9
+2,527,validation,20,Augmented LQ+synopsis λ=1000,0.6111111111111112,28,9
+2,537,validation,20,Quality (mean_rating),0.42857142857142855,7,4
+2,537,validation,20,Original LQ λ=0,0.4642857142857143,7,4
+2,537,validation,20,Original LQ λ=10,0.5,7,4
+2,537,validation,20,Original LQ λ=100,0.5,7,4
+2,537,validation,20,Original LQ λ=1000,0.5357142857142857,7,4
+2,537,validation,20,Augmented LQ+synopsis λ=0,0.5,7,4
+2,537,validation,20,Augmented LQ+synopsis λ=10,0.5,7,4
+2,537,validation,20,Augmented LQ+synopsis λ=100,0.5,7,4
+2,537,validation,20,Augmented LQ+synopsis λ=1000,0.5357142857142857,7,4
+2,561,validation,20,Quality (mean_rating),0.7616161616161616,36,55
+2,561,validation,20,Original LQ λ=0,0.7984848484848485,36,55
+2,561,validation,20,Original LQ λ=10,0.7984848484848485,36,55
+2,561,validation,20,Original LQ λ=100,0.797979797979798,36,55
+2,561,validation,20,Original LQ λ=1000,0.8025252525252525,36,55
+2,561,validation,20,Augmented LQ+synopsis λ=0,0.7984848484848485,36,55
+2,561,validation,20,Augmented LQ+synopsis λ=10,0.7984848484848485,36,55
+2,561,validation,20,Augmented LQ+synopsis λ=100,0.7974747474747474,36,55
+2,561,validation,20,Augmented LQ+synopsis λ=1000,0.8025252525252525,36,55
+2,570,validation,20,Quality (mean_rating),0.9560439560439561,13,7
+2,570,validation,20,Original LQ λ=0,0.967032967032967,13,7
+2,570,validation,20,Original LQ λ=10,0.967032967032967,13,7
+2,570,validation,20,Original LQ λ=100,0.967032967032967,13,7
+2,570,validation,20,Original LQ λ=1000,0.967032967032967,13,7
+2,570,validation,20,Augmented LQ+synopsis λ=0,0.967032967032967,13,7
+2,570,validation,20,Augmented LQ+synopsis λ=10,0.967032967032967,13,7
+2,570,validation,20,Augmented LQ+synopsis λ=100,0.967032967032967,13,7
+2,570,validation,20,Augmented LQ+synopsis λ=1000,0.967032967032967,13,7
+2,572,validation,20,Quality (mean_rating),0.7980769230769231,24,13
+2,572,validation,20,Original LQ λ=0,0.7788461538461539,24,13
+2,572,validation,20,Original LQ λ=10,0.7788461538461539,24,13
+2,572,validation,20,Original LQ λ=100,0.7756410256410257,24,13
+2,572,validation,20,Original LQ λ=1000,0.7724358974358975,24,13
+2,572,validation,20,Augmented LQ+synopsis λ=0,0.7756410256410257,24,13
+2,572,validation,20,Augmented LQ+synopsis λ=10,0.7756410256410257,24,13
+2,572,validation,20,Augmented LQ+synopsis λ=100,0.7756410256410257,24,13
+2,572,validation,20,Augmented LQ+synopsis λ=1000,0.7724358974358975,24,13
+2,603,validation,20,Quality (mean_rating),0.6667015761637953,113,169
+2,603,validation,20,Original LQ λ=0,0.6353615751165105,113,169
+2,603,validation,20,Original LQ λ=10,0.6354139393622035,113,169
+2,603,validation,20,Original LQ λ=100,0.6382416086296276,113,169
+2,603,validation,20,Original LQ λ=1000,0.6320626276378489,113,169
+2,603,validation,20,Augmented LQ+synopsis λ=0,0.6368015918730691,113,169
+2,603,validation,20,Augmented LQ+synopsis λ=10,0.6369586846101482,113,169
+2,603,validation,20,Augmented LQ+synopsis λ=100,0.6389485259464838,113,169
+2,603,validation,20,Augmented LQ+synopsis λ=1000,0.6322982667434676,113,169
+2,607,validation,20,Quality (mean_rating),0.534965034965035,22,13
+2,607,validation,20,Original LQ λ=0,0.548951048951049,22,13
+2,607,validation,20,Original LQ λ=10,0.548951048951049,22,13
+2,607,validation,20,Original LQ λ=100,0.5454545454545454,22,13
+2,607,validation,20,Original LQ λ=1000,0.5209790209790209,22,13
+2,607,validation,20,Augmented LQ+synopsis λ=0,0.548951048951049,22,13
+2,607,validation,20,Augmented LQ+synopsis λ=10,0.548951048951049,22,13
+2,607,validation,20,Augmented LQ+synopsis λ=100,0.541958041958042,22,13
+2,607,validation,20,Augmented LQ+synopsis λ=1000,0.5244755244755245,22,13
+2,610,validation,20,Quality (mean_rating),0.8401084010840109,123,69
+2,610,validation,20,Original LQ λ=0,0.7638741604807352,123,69
+2,610,validation,20,Original LQ λ=10,0.7646989513373394,123,69
+2,610,validation,20,Original LQ λ=100,0.7668198421114646,123,69
+2,610,validation,20,Original LQ λ=1000,0.7764816778602569,123,69
+2,610,validation,20,Augmented LQ+synopsis λ=0,0.7579827972192765,123,69
+2,610,validation,20,Augmented LQ+synopsis λ=10,0.7586897608106515,123,69
+2,610,validation,20,Augmented LQ+synopsis λ=100,0.7657593967244021,123,69
+2,610,validation,20,Augmented LQ+synopsis λ=1000,0.7760103687993402,123,69

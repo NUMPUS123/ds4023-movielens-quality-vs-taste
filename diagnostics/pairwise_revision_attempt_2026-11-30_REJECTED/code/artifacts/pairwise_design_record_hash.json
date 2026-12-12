@@ -1,0 +1,13 @@
+{
+  "original": {
+    "file": "docs/pairwise_revision_design.md",
+    "sha256": "da1f664d1776e4d9c4ba7093654918ce5a34f728433198b6309162c36a70582e",
+    "recorded_at": "2026-11-30 12:36:50",
+    "note": "recorded before the revised trainer was implemented or any revised model was trained or scored"
+  },
+  "amendment_1": {
+    "sha256": "cad71dd80f4d8a743ffd58db3e8f7cc8d411ddf8c5ca75f8eeb2541172c1f0a0",
+    "recorded_at": "2026-11-30 12:44:25",
+    "note": "numerical solver amendment after a training-time convergence failure; no revised model had been scored"
+  }
+}

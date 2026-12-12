@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "/Users/pengruichen/Desktop/STUDY/ML project/ds4023_no_pca/ds4023_project_hybrid/experiment_e1.py", line 274, in <module>
+    validation(a) if a.stage == "validation" else test(a)
+    ~~~~~~~~~~^^^
+  File "/Users/pengruichen/Desktop/STUDY/ML project/ds4023_no_pca/ds4023_project_hybrid/experiment_e1.py", line 85, in validation
+    store = X.get_store(movies, ratings, splits, retrain=args.retrain)
+  File "/Users/pengruichen/Desktop/STUDY/ML project/ds4023_no_pca/ds4023_project_hybrid/experiments.py", line 85, in get_store
+    store = train_official(movies, ratings, splits[SEEDS[0]], tcfg, specs=SPECS, budgets=BUDGETS,
+                           objective=OBJ_PAIRWISE)
+  File "/Users/pengruichen/Desktop/STUDY/ML project/ds4023_no_pca/ds4023_project_hybrid/training.py", line 323, in train_official
+    c, info = fit_pairwise(rows, kind, dist, lam=ridge)
+              ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/pengruichen/Desktop/STUDY/ML project/ds4023_no_pca/ds4023_project_hybrid/training.py", line 211, in fit_pairwise
+    raise RuntimeError(f"pairwise Newton did not converge ({kind} {distance} lam={lam}): {info}, {info2}")
+RuntimeError: pairwise Newton did not converge (hybrid content6 lam=0.001): {'iterations': 100, 'grad_norm': 1.322359414997032e-09, 'loss': 0.5810433741373344, 'converged': False, 'monotone': True}, {'iterations': 5, 'grad_norm': 1.58463657366677e-13, 'loss': 0.5810433741373346, 'converged': True, 'monotone': True}

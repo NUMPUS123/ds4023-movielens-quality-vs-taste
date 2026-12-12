@@ -1,0 +1,18 @@
+{
+  "e1_test": {
+    "quality_max_abs_diff": 0.0,
+    "n_users": 173
+  },
+  "e2_test": {
+    "quality_max_abs_diff": 0.0,
+    "n_users": 122
+  },
+  "e1_validation": {
+    "quality_max_abs_diff": 0.0,
+    "n_users": 67
+  },
+  "e2_validation": {
+    "quality_max_abs_diff": 0.0,
+    "n_users": 50
+  }
+}
